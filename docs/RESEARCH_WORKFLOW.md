@@ -14,7 +14,7 @@ ATLAS 2024 [paper](https://doi.org/10.1103/PhysRevLett.133.261803) and [Zenodo w
 
 1. Verify frozen [v1](../data/derived/phase7-v1) and [v2](../data/derived/phase7-v2) moments, published 2024 data DOI, input manifests and run IDs.
 2. Reconstruct four-cell fractions, low marginals, log odds and binary-indicator covariance D; separate **cell differences** from marginal sums.
-3. Inspect source covariance and normalized 4×4 rank-three structure, R−1 replica convention, network ensemble-of-mean scaling, shared-event paired moments and independent truth precision.
+3. Inspect source covariance and normalized 4×4 rank-three structure, R−1 replica convention, the helper network-ensemble sample-covariance `/R` convention (not a validation of the variance of ATLAS median weights), shared-event paired moments and independent truth precision.
 4. Apply fixed DD/Sherpa assumptions and record conditional SEs with the source-variance breakdown.
 5. Run relevant [source tests](../tests/test_phase7_kti_bundle.py) and [CI](../.github/workflows/atlas-phase7-lite.yml) on the actual changed PR head. The [version-one numerical release](../results/four-cell-v1/README.md) holds five CSV tables, four SVGs and SHA-256 manifest. Preserve the release bytes.
 

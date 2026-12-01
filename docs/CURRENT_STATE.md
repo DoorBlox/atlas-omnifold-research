@@ -29,7 +29,7 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     "candidate_revision": "de5acfe9992bbb35330a62e34a50e0b42cabaa33"
   },
   "purpose": "Independent descriptive four-cell secondary analysis of the 2024 ATLAS OmniFold Z+jets event-weight release.",
-  "objective": "Review the separately identified manuscript revision with the author/adviser, resolve declarations and the actual KTI brief; keep final presentation production deferred.",
+  "objective": "Review and rehearse the completed descriptive manuscript draft, English presentation and learning package for the imminent assessment; preserve the frozen results and scientific limits.",
   "selected_manuscript": {
     "filename": "ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx",
     "sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
@@ -46,16 +46,16 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     "G15": "NO-GO"
   },
   "next_action": {
-    "id": "W4-REVIEW",
-    "title": "Review the separately identified manuscript candidate with the author/adviser; resolve declarations and the current KTI brief before final presentation work",
-    "issue_url": "https://github.com/DoorBlox/atlas-omnifold-research/issues/9"
+    "id": "W7-REHEARSE",
+    "title": "Author reviews the completed manuscript and deck, practises the essential explanations and adapts the talk when timing is known",
+    "issue_url": "https://github.com/DoorBlox/atlas-omnifold-research/issues/10"
   },
   "blockers": [
     {
       "id": "MANUSCRIPT-ACCEPTANCE",
       "source_id": "manuscript-review-candidate",
-      "why": "The selected original has been recovered and audited; the separately identified revision is not yet accepted by the author or adviser.",
-      "unblock": "Author/adviser reviews the specific candidate and its edit ledger, then records any acceptance or requested changes."
+      "why": "The owner has authorized further drafting and presentation production. Actual acceptance of a specific revised manuscript or deck remains unrecorded; this does not block producing reviewable drafts.",
+      "unblock": "Author/adviser reviews the completed draft and records corrections or acceptance without treating software checks as scientific approval."
     },
     {
       "id": "AUTHOR-DECLARATIONS",
@@ -66,8 +66,8 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     {
       "id": "PRESENTATION-REQUIREMENTS",
       "source_id": "presentation-template",
-      "why": "The exact presentation template is now accessible and fully inspected. It does not state the actual talk/Q&A allocation, hard final slide cap, assessment rubric, deadline or submission format; author/adviser acceptance is also still pending.",
-      "unblock": "Confirm the missing timing and assessment/submission requirements when available. Use the inspected template for later planning, but keep final deck production deferred as requested."
+      "why": "The applicable assessment notice, class context, 3 December presentation date and spoken English preference are now established. Actual talk/Q&A duration, hard slide cap and submission mechanics remain unknown.",
+      "unblock": "Prepare a modular core and backup slides now; adapt the timed route once the school confirms the allocation and submission steps."
     }
   ],
   "open_issues": [
@@ -83,7 +83,7 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     },
     {
       "url": "https://github.com/DoorBlox/atlas-omnifold-research/issues/10",
-      "role": "Final presentation explicitly deferred pending review and actual KTI requirements",
+      "role": "English native deck created and all 21 slides visually checked; author review, unknown timing and rehearsal remain",
       "status": "open"
     },
     {
@@ -153,6 +153,42 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     {
       "label": "Independent published manuscript recovery",
       "path": "docs/reviews/2026-12-02-manuscript/PUBLISHED_RECOVERY.md"
+    },
+    {
+      "label": "Deadline assessment plan and scope",
+      "path": "docs/finish/2026-12-02/ASSESSMENT_PLAN.md"
+    },
+    {
+      "label": "Current proposal snapshot",
+      "path": "docs/finish/2026-12-02/PROPOSAL_SNAPSHOT.md"
+    },
+    {
+      "label": "Completed descriptive assessment manuscript and checks",
+      "path": "docs/finish/2026-12-02/MANUSCRIPT_FINISH_SUMMARY.md"
+    },
+    {
+      "label": "Tiered study guide",
+      "path": "docs/finish/2026-12-02/STUDY_GUIDE.md"
+    },
+    {
+      "label": "Documented decisions alternatives and gaps",
+      "path": "docs/finish/2026-12-02/DECISION_MAP.md"
+    },
+    {
+      "label": "Thirty eight oral defense practice questions",
+      "path": "docs/finish/2026-12-02/DEFENSE_QUESTIONS.md"
+    },
+    {
+      "label": "Completed presentation content and rehearsal routes",
+      "path": "docs/finish/2026-12-02/SLIDES_READINESS.md"
+    },
+    {
+      "label": "Native presentation verification",
+      "path": "docs/finish/2026-12-02/SLIDES_VERIFICATION.json"
+    },
+    {
+      "label": "Complete assessment package entry point",
+      "path": "docs/finish/2026-12-02/README.md"
     }
   ],
   "ownership": [],
@@ -185,6 +221,49 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     "issue_8": "closed",
     "evidence": "docs/reviews/2026-12-02-manuscript/verification.json",
     "merge_status": "Read live PR/main; this record attests the reviewed candidate, not a future merge"
+  },
+  "finish_authorization": "AUTH-2026-12-02-FINISH",
+  "assessment": {
+    "date": "2026-12-03",
+    "timezone": "Asia/Jakarta",
+    "brief_status": "owner_supplied_applicable_notice_read",
+    "scope": "introduction_through_results_article_writing_started",
+    "spoken_language": "English",
+    "timing": "unknown",
+    "source_id": "school-assessment-notice",
+    "plan": "docs/finish/2026-12-02/ASSESSMENT_PLAN.md"
+  },
+  "assessment_manuscript": {
+    "source_id": "manuscript-assessment-draft",
+    "repository_path": "manuscripts/revisions/2026-12-02-finish/ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.docx",
+    "sha256": "9f244dc0e5f23501d882e00be826d6cecc912e6415bfe4de50afe8b71aee91a9",
+    "bytes": 555866,
+    "parent_sha256": "07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6",
+    "status": "complete_descriptive_draft_for_author_review",
+    "rendered_pages": 13,
+    "evidence": "docs/finish/2026-12-02/MANUSCRIPT_FINISH_SUMMARY.md",
+    "qa_status": "all_13_pages_visually_checked"
+  },
+  "learning_materials": {
+    "study_guide": "docs/finish/2026-12-02/STUDY_GUIDE.md",
+    "decision_map": "docs/finish/2026-12-02/DECISION_MAP.md",
+    "practice_questions": "docs/finish/2026-12-02/DEFENSE_QUESTIONS.md",
+    "status": "prepared_reviewed_not_evidence_of_personal_mastery"
+  },
+  "presentation": {
+    "source_id": "presentation-working-deck",
+    "status": "private_native_copy_created_rendered_and_verified",
+    "slide_count": 21,
+    "main_content_slides": 14,
+    "reference_slides": 2,
+    "question_slides": 1,
+    "technical_backup_slides": 4,
+    "english_speaker_notes": 21,
+    "visible_min_font_pt": 18,
+    "public_content": "docs/presentations/2026-12-03/SLIDE_CONTENT.json",
+    "public_notes": "docs/presentations/2026-12-03/SPEAKER_NOTES.md",
+    "verification": "docs/finish/2026-12-02/SLIDES_VERIFICATION.json",
+    "private_route": "Exact working-deck route retained in the owner conversation, not public Git. Ask for that exact link only if editing the native deck requires it in a new context."
   }
 }
 ```
@@ -200,8 +279,12 @@ The revision at `manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-
 
 The study remains a descriptive secondary analysis of the 2024 ATLAS OmniFold release. Selection `pT_trackj1 > 5 GeV`, mass boundary `10.594606399536133 GeV`, multiplicity boundary `11`, cell order LL/LH/HL/HH (mass first). Mass low uses `<` the boundary; multiplicity low uses `≤ 11`. Real unfolded data use the paired/shared-event nominal-generator comparator; pseudodata use independent known-target truth. Numerical authority remains [the frozen release](../results/four-cell-v1/manifest.json), source moments and checked code. The reviewed manuscript explicitly distinguishes the implemented NN covariance `/R` convention from ATLAS's median-weight estimator. No numerical release or scientific gate is changed by that clarification.
 
-[Issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) is closed after both original and candidate were read back from published revision `8d1d75db1260636d211ed8fe59c68cac8fd8cbe8` and their bytes/hashes verified. [Issue 9](https://github.com/DoorBlox/atlas-omnifold-research/issues/9) continues through candidate acceptance, declarations and applicable requirements. [Issue 10](https://github.com/DoorBlox/atlas-omnifold-research/issues/10) is explicitly deferred: the owner said not to make the presentation first. Private school files and source extracts remain outside the public repository.
+[Issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) is closed after both original and candidate were read back from published revision `8d1d75db1260636d211ed8fe59c68cac8fd8cbe8` and their bytes/hashes verified. [Issue 9](https://github.com/DoorBlox/atlas-omnifold-research/issues/9) continues through candidate acceptance, declarations and applicable requirements. [Issue 10](https://github.com/DoorBlox/atlas-omnifold-research/issues/10) is now active: the later owner instruction explicitly requests manuscript and slide completion plus learning preparation, superseding the earlier sequencing deferral. Private school files and source extracts remain outside the public repository.
 
-After the owner requested another access attempt, all three supplied folders became accessible, and the exact presentation template was fully inspected. Earlier 404/sign-in/empty-listing observations are historical access states, not current blockers. The template contains 14 pages in a 16:9 format with a research-presentation structure and design/citation guidance; it does not establish a mandatory 14-slide final deck or supply the missing timing, rubric, deadline or submission instructions. See the [public-safe source readiness record](reviews/2026-12-02-manuscript/SOURCE_READINESS.md) and [presentation readiness](PRESENTATION_READINESS.md). No template bytes, private file identifiers or school-source extracts are published here.
+After the owner requested another access attempt, all three supplied folders became accessible, and the exact presentation template was fully inspected. Earlier 404/sign-in/empty-listing observations are historical access states, not current blockers. The template contains 14 pages in a 16:9 format with a research-presentation structure and design/citation guidance; it does not establish a mandatory 14-slide final deck or supply timing. The subsequently attached applicable assessment notice now establishes the scope, evaluation criteria and 3 December date; talk/Q&A timing and submission mechanics remain unconfirmed. See the [public-safe source readiness record](reviews/2026-12-02-manuscript/SOURCE_READINESS.md) and [presentation readiness](PRESENTATION_READINESS.md). No template bytes, private file identifiers or school-source extracts are published here.
 
 The recovery bundle carries the exact selected original, public review records and the revision recipe. Its allowlist excludes the separately named candidate DOCX; retrieve that candidate from GitHub and verify its recorded hash. Read [KNOWLEDGE_INDEX](KNOWLEDGE_INDEX.md), [the research plan](../plans/RESEARCH_PLAN.md) and [open questions](OPEN_QUESTIONS.md) selectively. Recheck live main, issue/PR state and evidence before continuing. Do not repeat the completed migration.
+
+## Assessment draft and learning continuation
+
+The later owner request authorizes finishing the manuscript, English slides and explanation materials. The separately identified assessment draft is complete for the stated descriptive scope and has passed 13-page visual review. Its scientific numerical payloads remain unchanged. Read the [manuscript finishing record](finish/2026-12-02/MANUSCRIPT_FINISH_SUMMARY.md), [author facts checklist](finish/2026-12-02/MANUSCRIPT_AUTHOR_CHECKLIST.md), [study guide](finish/2026-12-02/STUDY_GUIDE.md), [decision map](finish/2026-12-02/DECISION_MAP.md) and [practice questions](finish/2026-12-02/DEFENSE_QUESTIONS.md). The latest explicit permission supersedes earlier slide-production deferral; it does not fabricate scientific or adviser acceptance.

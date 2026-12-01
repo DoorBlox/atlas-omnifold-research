@@ -6,7 +6,7 @@
 
 **Project:** `DoorBlox/atlas-omnifold-research`. Independent descriptive four-cell secondary analysis of the 2024 ATLAS OmniFold Z+jets event-weight release.
 
-**Current objective:** Review the separately identified manuscript revision with the author/adviser, resolve declarations and the actual KTI brief; keep final presentation production deferred.
+**Current objective:** Review and rehearse the completed descriptive manuscript draft, English presentation and learning package for the imminent assessment; preserve the frozen results and scientific limits.
 
 ## Recover authority
 
@@ -34,13 +34,13 @@ Software and workflow checks do not establish scientific calibration or human ap
 
 ## Next action
 
-**W4-REVIEW: Review the separately identified manuscript candidate with the author/adviser; resolve declarations and the current KTI brief before final presentation work**
+**W7-REHEARSE: Author reviews the completed manuscript and deck, practises the essential explanations and adapts the talk when timing is known**
 
-[Action issue](https://github.com/DoorBlox/atlas-omnifold-research/issues/9).
+[Action issue](https://github.com/DoorBlox/atlas-omnifold-research/issues/10).
 
-- **MANUSCRIPT-ACCEPTANCE:** The selected original has been recovered and audited; the separately identified revision is not yet accepted by the author or adviser. Next input: Author/adviser reviews the specific candidate and its edit ledger, then records any acceptance or requested changes.
+- **MANUSCRIPT-ACCEPTANCE:** The owner has authorized further drafting and presentation production. Actual acceptance of a specific revised manuscript or deck remains unrecorded; this does not block producing reviewable drafts. Next input: Author/adviser reviews the completed draft and records corrections or acceptance without treating software checks as scientific approval.
 - **AUTHOR-DECLARATIONS:** Affiliation, contributions, funding/conflicts and applicable AI-assistance or submission declarations require author/adviser facts and approval. Next input: Provide or confirm those facts against the actual school or venue policy; do not invent them.
-- **PRESENTATION-REQUIREMENTS:** The exact presentation template is now accessible and fully inspected. It does not state the actual talk/Q&A allocation, hard final slide cap, assessment rubric, deadline or submission format; author/adviser acceptance is also still pending. Next input: Confirm the missing timing and assessment/submission requirements when available. Use the inspected template for later planning, but keep final deck production deferred as requested.
+- **PRESENTATION-REQUIREMENTS:** The applicable assessment notice, class context, 3 December presentation date and spoken English preference are now established. Actual talk/Q&A duration, hard slide cap and submission mechanics remain unknown. Next input: Prepare a modular core and backup slides now; adapt the timed route once the school confirms the allocation and submission steps.
 
 Detailed work: [research plan](plans/RESEARCH_PLAN.md) and [issues](docs/ISSUE_REGISTER.md).
 
@@ -60,6 +60,15 @@ Detailed work: [research plan](plans/RESEARCH_PLAN.md) and [issues](docs/ISSUE_R
 - [Manuscript verification evidence](docs/reviews/2026-12-02-manuscript/verification.json)
 - [Current source and presentation-template readiness](docs/reviews/2026-12-02-manuscript/SOURCE_READINESS.md)
 - [Independent published manuscript recovery](docs/reviews/2026-12-02-manuscript/PUBLISHED_RECOVERY.md)
+- [Deadline assessment plan and scope](docs/finish/2026-12-02/ASSESSMENT_PLAN.md)
+- [Current proposal snapshot](docs/finish/2026-12-02/PROPOSAL_SNAPSHOT.md)
+- [Completed descriptive assessment manuscript and checks](docs/finish/2026-12-02/MANUSCRIPT_FINISH_SUMMARY.md)
+- [Tiered study guide](docs/finish/2026-12-02/STUDY_GUIDE.md)
+- [Documented decisions alternatives and gaps](docs/finish/2026-12-02/DECISION_MAP.md)
+- [Thirty eight oral defense practice questions](docs/finish/2026-12-02/DEFENSE_QUESTIONS.md)
+- [Completed presentation content and rehearsal routes](docs/finish/2026-12-02/SLIDES_READINESS.md)
+- [Native presentation verification](docs/finish/2026-12-02/SLIDES_VERIFICATION.json)
+- [Complete assessment package entry point](docs/finish/2026-12-02/README.md)
 - [Capability observations](docs/migrations/2026-12-02/CAPABILITIES.json)
 - [Migration receipt](docs/migrations/2026-12-02/RECEIPT.md)
 - [Fresh-context recovery](docs/migrations/2026-12-02/RECOVERY_TEST.md)

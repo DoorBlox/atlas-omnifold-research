@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-12-02",
+  "result": "PASS",
+  "fresh_output_directory": true,
+  "checks": {
+    "ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.docx": {
+      "byte_equal": true,
+      "sha256": "9f244dc0e5f23501d882e00be826d6cecc912e6415bfe4de50afe8b71aee91a9"
+    },
+    "ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.md": {
+      "byte_equal": true,
+      "sha256": "eb6a1a2704f43c8076cbfd0950dda336ca9406a1e64076a0bf204766f4af95c2"
+    }
+  },
+  "limited_to": "The document recipe and unchanged content identities; no new raw-data extraction or unfolding performed."
+}

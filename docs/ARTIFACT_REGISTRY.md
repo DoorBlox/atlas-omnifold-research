@@ -47,3 +47,7 @@ On resumption, retrieve the registered original at the same verified repository 
 ## School working document
 
 Historical school working documents were inspected privately. They are earlier working material, not substitutes for the selected DOCX. Exact private routes remain in owner-provided context. Synchronization requires a separate explicit request and a content diff.
+
+## Completed descriptive assessment draft on 2 December 2026
+
+The owner now authorizes manuscript and slide completion. The [assessment draft](https://github.com/DoorBlox/atlas-omnifold-research/blob/main/manuscripts/revisions/2026-12-02-finish/ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.docx) is separately identified from the selected original and reviewed parent. SHA-256: `9f244dc0e5f23501d882e00be826d6cecc912e6415bfe4de50afe8b71aee91a9`; 555,866 bytes; 13 rendered pages inspected. The [readable Markdown](https://github.com/DoorBlox/atlas-omnifold-research/blob/main/manuscripts/revisions/2026-12-02-finish/ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.md), [28-operation ledger](finish/2026-12-02/MANUSCRIPT_EDIT_LEDGER.md), [rebuild evidence](finish/2026-12-02/MANUSCRIPT_REBUILD_VERIFICATION.json) and [author checklist](finish/2026-12-02/MANUSCRIPT_AUTHOR_CHECKLIST.md) record the exact changes and limits. No original or frozen numerical payload was altered. This is a complete descriptive draft for review, not author/adviser acceptance or official submission.

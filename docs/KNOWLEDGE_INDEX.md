@@ -29,10 +29,16 @@ For references, use the [14-entry primary metadata audit](reviews/2026-12-02/BIB
 
 ## Recovered-manuscript continuation, 2 December 2026
 
-Read the [actual-file checkpoint](reviews/2026-12-02-manuscript/README.md), [scientific audit](reviews/2026-12-02-manuscript/SCIENTIFIC_AUDIT.md), [citation audit](reviews/2026-12-02-manuscript/CITATION_AUDIT.md), [edit ledger](reviews/2026-12-02-manuscript/EDIT_LEDGER.md) and [verification record](reviews/2026-12-02-manuscript/verification.json). These concern the actual hash-matched author DOCX, unlike the earlier source-limited reviews. The selected original stays canonical; the candidate requires author/adviser acceptance. For immediate continuation, use issue 9 and the canonical current state. Final deck production remains deferred.
+Read the [actual-file checkpoint](reviews/2026-12-02-manuscript/README.md), [scientific audit](reviews/2026-12-02-manuscript/SCIENTIFIC_AUDIT.md), [citation audit](reviews/2026-12-02-manuscript/CITATION_AUDIT.md), [edit ledger](reviews/2026-12-02-manuscript/EDIT_LEDGER.md) and [verification record](reviews/2026-12-02-manuscript/verification.json). These concern the actual hash-matched author DOCX, unlike the earlier source-limited reviews. The selected original stays canonical; the candidate requires author/adviser acceptance. For immediate continuation, use issue 9 and the canonical current state. The latest deadline request supersedes the earlier deck deferral; see [assessment plan](finish/2026-12-02/ASSESSMENT_PLAN.md) and AUTH-2026-12-02-FINISH.
 
 The recovery bundle carries the original and public revision recipe/reports, while the separately named candidate DOCX must be retrieved from GitHub. Do not repeat the completed migration or re-request the already supplied selected manuscript unless its registered source is actually unavailable.
 
-The exact presentation template and all three newly supplied folders became accessible on the later authorized retry. Use the [source-readiness record](reviews/2026-12-02-manuscript/SOURCE_READINESS.md) and [presentation readiness](PRESENTATION_READINESS.md) for observed requirements; earlier access failures are historical, and final deck production remains deferred.
+The exact presentation template and all three newly supplied folders became accessible on the later authorized retry. Use the [source-readiness record](reviews/2026-12-02-manuscript/SOURCE_READINESS.md) and [presentation readiness](PRESENTATION_READINESS.md) for observed requirements; earlier access failures are historical. The subsequent owner-supplied assessment notice resolves the applicable rubric and presentation date, and the owner now authorizes deck production.
 
 - [Independent published-manuscript recovery](reviews/2026-12-02-manuscript/PUBLISHED_RECOVERY.md): exact C1 checkout and Git-free recovery, identities, boundaries and limits.
+
+## Assessment completion and learning
+
+Read the [assessment plan](finish/2026-12-02/ASSESSMENT_PLAN.md) and [current proposal snapshot](finish/2026-12-02/PROPOSAL_SNAPSHOT.md). This is the authorized continuation after the reviewed-manuscript checkpoint, not a new scientific analysis. The owner chooses spoken English; actual talk and question timing remain unknown.
+
+For learning and rehearsal use the [study guide](finish/2026-12-02/STUDY_GUIDE.md), [decision map](finish/2026-12-02/DECISION_MAP.md) and [38 practice questions](finish/2026-12-02/DEFENSE_QUESTIONS.md). The [manuscript finishing record](finish/2026-12-02/MANUSCRIPT_FINISH_SUMMARY.md) identifies the complete assessment draft and exact preservation/render evidence.

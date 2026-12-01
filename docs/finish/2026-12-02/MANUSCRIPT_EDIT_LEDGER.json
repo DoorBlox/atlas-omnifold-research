@@ -1,0 +1,309 @@
+[
+  {
+    "parent_paragraph": 5,
+    "section": "Introduction",
+    "question": "What is unfolding, and why is it needed?",
+    "operation": "replace_exact_span",
+    "old": "A detector measures the properties of reconstructed particles; however, the particle level jet distribution can be obtained from the reconstructed particle property distributions by correcting them for detector acceptance, particle selection and resolution effects. Unfolding is the tool that makes possible the link between the reconstructed particle property distributions and the particle level jet distribution.",
+    "new": "A detector records reconstructed particles whose measured properties are affected by acceptance, selection and resolution. Unfolding estimates a particle-level distribution by correcting for those detector effects.",
+    "reason": "Clarify the opening definition without adding a new method claim.",
+    "before_paragraph": "A detector measures the properties of reconstructed particles; however, the particle level jet distribution can be obtained from the reconstructed particle property distributions by correcting them for detector acceptance, particle selection and resolution effects. Unfolding is the tool that makes possible the link between the reconstructed particle property distributions and the particle level jet distribution. In a one-dimensional histogram, the remaining measured variables are summed over within each bin. For example, a mass histogram includes the contributions from every charged-particle multiplicity within each mass bin. The general problem of obtaining a multidimensional distribution has been studied for many years using multidimensional unfolding methods (D'Agostini, 1995). In this paper we consider a more limited version of the problem: how to recover a specific two-variable summary from a previously published measurement.",
+    "after_paragraph": "A detector records reconstructed particles whose measured properties are affected by acceptance, selection and resolution. Unfolding estimates a particle-level distribution by correcting for those detector effects. In a one-dimensional histogram, the remaining measured variables are summed over within each bin. For example, a mass histogram includes the contributions from every charged-particle multiplicity within each mass bin. The general problem of obtaining a multidimensional distribution has been studied for many years using multidimensional unfolding methods (D'Agostini, 1995). In this paper we consider a more limited version of the problem: how to recover a specific two-variable summary from a previously published measurement."
+  },
+  {
+    "parent_paragraph": 6,
+    "section": "Introduction",
+    "question": "Why can this study reuse the published measurement?",
+    "operation": "replace_exact_span",
+    "old": "The use of unbinned unfolded event weights allows us to create a similar summary.",
+    "new": "Unbinned unfolded event weights allow us to construct this summary after the measurement has been released.",
+    "reason": "Make the downstream use explicit.",
+    "before_paragraph": "The use of unbinned unfolded event weights allows us to create a similar summary. OmniFold uses detector-level data to iteratively reweight simulated events and produce particle-level weights. For this study, we use the weights already published by ATLAS. We use the released particle-level weights to make a projection of the selected observables (Andreassen et al., 2020). Arratia et al. (2022) have discussed the advantages of releasing unfolded results in a way that allows other researchers to reuse them. The additional effort required is the treatment of uncertainties across each cell we choose to analyze. Canelli et al. (2026) have addressed some of the problems associated with using weighted unbinned results as inputs for downstream projections.",
+    "after_paragraph": "Unbinned unfolded event weights allow us to construct this summary after the measurement has been released. OmniFold uses detector-level data to iteratively reweight simulated events and produce particle-level weights. For this study, we use the weights already published by ATLAS. We use the released particle-level weights to make a projection of the selected observables (Andreassen et al., 2020). Arratia et al. (2022) have discussed the advantages of releasing unfolded results in a way that allows other researchers to reuse them. The additional effort required is the treatment of uncertainties across each cell we choose to analyze. Canelli et al. (2026) have addressed some of the problems associated with using weighted unbinned results as inputs for downstream projections."
+  },
+  {
+    "parent_paragraph": 9,
+    "section": "Introduction",
+    "question": "What does the table represent?",
+    "operation": "replace_exact_span",
+    "old": "A 4-cell table",
+    "new": "A four-cell table",
+    "reason": "Use consistent terminology.",
+    "before_paragraph": "A 4-cell table allows for easy understanding of how each jet is classified based on low/high mass and multiplicity. Each jet falls into a low/high mass and low/high multiplicity combination. The table has three independent coordinates because the four fractions add up to 1. Two of those are low mass and low multiplicity marginal distributions, and the third is an association coordinate. This allows us to make direct checks on cell total, marginal sum, and uncertainty attached to joint contrasts with a compact grid.",
+    "after_paragraph": "A four-cell table allows for easy understanding of how each jet is classified based on low/high mass and multiplicity. Each jet falls into a low/high mass and low/high multiplicity combination. The table has three independent coordinates because the four fractions add up to 1. Two of those are low mass and low multiplicity marginal distributions, and the third is an association coordinate. This allows us to make direct checks on cell total, marginal sum, and uncertainty attached to joint contrasts with a compact grid."
+  },
+  {
+    "parent_paragraph": 9,
+    "section": "Introduction",
+    "question": "How many independent summaries does a normalized four-cell table contain?",
+    "operation": "replace_exact_span",
+    "old": "Two of those are low mass and low multiplicity marginal distributions, and the third is an association coordinate.",
+    "new": "Two of those are the low-mass and low-multiplicity marginal fractions, and the third is an association coordinate.",
+    "reason": "The two coordinates are fractions, not entire marginal distributions.",
+    "before_paragraph": "A four-cell table allows for easy understanding of how each jet is classified based on low/high mass and multiplicity. Each jet falls into a low/high mass and low/high multiplicity combination. The table has three independent coordinates because the four fractions add up to 1. Two of those are low mass and low multiplicity marginal distributions, and the third is an association coordinate. This allows us to make direct checks on cell total, marginal sum, and uncertainty attached to joint contrasts with a compact grid.",
+    "after_paragraph": "A four-cell table allows for easy understanding of how each jet is classified based on low/high mass and multiplicity. Each jet falls into a low/high mass and low/high multiplicity combination. The table has three independent coordinates because the four fractions add up to 1. Two of those are the low-mass and low-multiplicity marginal fractions, and the third is an association coordinate. This allows us to make direct checks on cell total, marginal sum, and uncertainty attached to joint contrasts with a compact grid."
+  },
+  {
+    "parent_paragraph": 11,
+    "section": "Introduction",
+    "question": "What questions does the study answer?",
+    "operation": "replace_exact_span",
+    "old": "I answer two questions.",
+    "new": "This study answers two questions.",
+    "reason": "Keep the research-question framing consistent with the abstract.",
+    "before_paragraph": "I answer two questions. The first question is, \"What are the four-cell differences, low-category marginal changes, and joint log-odds contrast between the unfolded real data and the shared-event nominal generator?\" The second question is, \"How do four previously specified DD/Sherpa correlation assumptions affect the conditional standard error, and what does an additional pseudodata comparison with independent known-target truth reveal?\" Both of these questions refer to a given projection whose values and construction can be verified by the released data products.",
+    "after_paragraph": "This study answers two questions. The first question is, \"What are the four-cell differences, low-category marginal changes, and joint log-odds contrast between the unfolded real data and the shared-event nominal generator?\" The second question is, \"How do four previously specified DD/Sherpa correlation assumptions affect the conditional standard error, and what does an additional pseudodata comparison with independent known-target truth reveal?\" Both of these questions refer to a given projection whose values and construction can be verified by the released data products."
+  },
+  {
+    "parent_paragraph": 14,
+    "section": "Methods",
+    "question": "What are the actual source data?",
+    "operation": "replace_exact_span",
+    "old": "The analysis begins with the products of particle-level events which were part of the ATLAS 2024 Z+jets unbinned measurement",
+    "new": "The analysis begins with the released particle-level event records from the ATLAS 2024 Z+jets unbinned measurement",
+    "reason": "Replace an ambiguous description of the input.",
+    "before_paragraph": "The analysis begins with the products of particle-level events which were part of the ATLAS 2024 Z+jets unbinned measurement (ATLAS Collaboration, 2024a, 2024c; DOI 10.5281/zenodo.11507450). We then use a single selection and compute a summarized four-cell quantity based upon the weights provided by the ATLAS collaboration. The experimental event sample and the initial OmniFold training are treated as inputs. In this way, the extra analysis we perform remains reproducible using the published products.",
+    "after_paragraph": "The analysis begins with the released particle-level event records from the ATLAS 2024 Z+jets unbinned measurement (ATLAS Collaboration, 2024a, 2024c; DOI 10.5281/zenodo.11507450). We then use a single selection and compute a summarized four-cell quantity based upon the weights provided by the ATLAS collaboration. The experimental event sample and the initial OmniFold training are treated as inputs. In this way, the extra analysis we perform remains reproducible using the published products."
+  },
+  {
+    "parent_paragraph": 15,
+    "section": "Methods",
+    "question": "Which records were used to calculate the results?",
+    "operation": "replace_exact_span",
+    "old": "We are using archived weighted sums",
+    "new": "We use archived weighted sums",
+    "reason": "Describe the completed analysis directly.",
+    "before_paragraph": "We are using archived weighted sums where we have documented the source of each sum. The unfolded real-data weights and shared-event nominal-generator summaries were extracted in GitHub Actions run 42324639484. The unfolded pseudodata weights and independent target-truth sample were obtained in GitHub Actions run 42327464929. The snapshots titled phase7-v1 and phase7-v2 represent the total cell counts, signed source variation values and paired mixed-weight moment values. The hash value of each input file is used to identify the input used in the calculation of the results presented here. By building a fixed projection from the archived derived records, we avoid having to reprocess the original multi-gigabyte archive.",
+    "after_paragraph": "We use archived weighted sums where we have documented the source of each sum. The unfolded real-data weights and shared-event nominal-generator summaries were extracted in GitHub Actions run 42324639484. The unfolded pseudodata weights and independent target-truth sample were obtained in GitHub Actions run 42327464929. The snapshots titled phase7-v1 and phase7-v2 represent the total cell counts, signed source variation values and paired mixed-weight moment values. The hash value of each input file is used to identify the input used in the calculation of the results presented here. By building a fixed projection from the archived derived records, we avoid having to reprocess the original multi-gigabyte archive."
+  },
+  {
+    "parent_paragraph": 16,
+    "section": "Methods",
+    "question": "What population and normalization do the reported fractions describe?",
+    "operation": "replace_exact_span",
+    "old": "If we wanted to calculate the absolute cell cross sections, we would need to find an appropriate matching factor for the selected sample, however, our goal is to estimate the normalized shape function.",
+    "new": "Absolute cell cross sections would require the normalization for this selected sample. The present analysis reports its normalized shape.",
+    "reason": "Clarify the distinction between a selected shape and an absolute cross section.",
+    "before_paragraph": "Every fraction in this report depends upon the chosen charged-jet sample. We normalize the four weighted cell totals by their sum, then compare shapes formed with the same selection. All of the event weights, data bootstrap variations, model training bootstraps, network ensembles, and systematic variations are computational inputs we used to build the summary statistics and their conditional covariance. If we wanted to calculate the absolute cell cross sections, we would need to find an appropriate matching factor for the selected sample, however, our goal is to estimate the normalized shape function.",
+    "after_paragraph": "Every fraction in this report depends upon the chosen charged-jet sample. We normalize the four weighted cell totals by their sum, then compare shapes formed with the same selection. All of the event weights, data bootstrap variations, model training bootstraps, network ensembles, and systematic variations are computational inputs we used to build the summary statistics and their conditional covariance. Absolute cell cross sections would require the normalization for this selected sample. The present analysis reports its normalized shape."
+  },
+  {
+    "parent_paragraph": 22,
+    "section": "Methods",
+    "question": "How is the binary-indicator covariance defined?",
+    "operation": "replace_exact_span",
+    "old": "The two marginals will allow a second association coordinate.",
+    "new": "The two marginals also allow a second association coordinate.",
+    "reason": "Remove future tense from a completed calculation.",
+    "before_paragraph": "The two marginals will allow a second association coordinate. Let M = P(mass low), N = P(multiplicity low) and D = pLL - MN. For binary low category indicators, D is their covariance. These coordinates can be used to construct the contingency table: pLL = MN + D, pLH = M(1 - N) - D, pHL = N(1 - M) - D and pHH = (1 - M)(1 - N) + D. We can calculate ΔD from the reported fractions in order to compare with the change in log odds. Section 2.3 defines the separate covariance matrix that was used for error propagation.",
+    "after_paragraph": "The two marginals also allow a second association coordinate. Let M = P(mass low), N = P(multiplicity low) and D = pLL - MN. For binary low category indicators, D is their covariance. These coordinates can be used to construct the contingency table: pLL = MN + D, pLH = M(1 - N) - D, pHL = N(1 - M) - D and pHH = (1 - M)(1 - N) + D. We can calculate ΔD from the reported fractions in order to compare with the change in log odds. Section 2.3 defines the separate covariance matrix that was used for error propagation."
+  },
+  {
+    "parent_paragraph": 22,
+    "section": "Methods",
+    "question": "How is the association contrast computed?",
+    "operation": "replace_exact_span",
+    "old": "We can calculate ΔD from the reported fractions",
+    "new": "We calculate ΔD from the reported fractions",
+    "reason": "Describe the reported calculation as completed.",
+    "before_paragraph": "The two marginals also allow a second association coordinate. Let M = P(mass low), N = P(multiplicity low) and D = pLL - MN. For binary low category indicators, D is their covariance. These coordinates can be used to construct the contingency table: pLL = MN + D, pLH = M(1 - N) - D, pHL = N(1 - M) - D and pHH = (1 - M)(1 - N) + D. We can calculate ΔD from the reported fractions in order to compare with the change in log odds. Section 2.3 defines the separate covariance matrix that was used for error propagation.",
+    "after_paragraph": "The two marginals also allow a second association coordinate. Let M = P(mass low), N = P(multiplicity low) and D = pLL - MN. For binary low category indicators, D is their covariance. These coordinates can be used to construct the contingency table: pLL = MN + D, pLH = M(1 - N) - D, pHL = N(1 - M) - D and pHH = (1 - M)(1 - N) + D. We calculate ΔD from the reported fractions in order to compare with the change in log odds. Section 2.3 defines the separate covariance matrix that was used for error propagation."
+  },
+  {
+    "parent_paragraph": 23,
+    "section": "Methods",
+    "question": "When is the log-odds expression defined?",
+    "operation": "replace_exact_span",
+    "old": "For each positive fraction, the condition that L=0 can be expressed as:",
+    "new": "When all four fractions are positive, the condition that L=0 can be expressed as:",
+    "reason": "State the positivity condition for the entire table.",
+    "before_paragraph": "For each positive fraction, the condition that L=0 can be expressed as: pLL pHH = pLH pHL. Each of the statistics (T) will be evaluated using the difference ΔT = T(punfolded) - T(qreference). In the evaluation with respect to the real-data, qreference refers to the nominal generator evaluated over the same support as the simulated events. For pseudodata, qreference refers to an independent sample from a known target distribution. These two types of reference distributions enter into the covariance calculation presented in section 2.4.",
+    "after_paragraph": "When all four fractions are positive, the condition that L=0 can be expressed as: pLL pHH = pLH pHL. Each of the statistics (T) will be evaluated using the difference ΔT = T(punfolded) - T(qreference). In the evaluation with respect to the real-data, qreference refers to the nominal generator evaluated over the same support as the simulated events. For pseudodata, qreference refers to an independent sample from a known target distribution. These two types of reference distributions enter into the covariance calculation presented in section 2.4."
+  },
+  {
+    "parent_paragraph": 23,
+    "section": "Methods",
+    "question": "How is an unfolded-minus-reference contrast defined?",
+    "operation": "replace_exact_span",
+    "old": "Each of the statistics (T) will be evaluated",
+    "new": "Each statistic (T) is evaluated",
+    "reason": "Use direct method wording.",
+    "before_paragraph": "When all four fractions are positive, the condition that L=0 can be expressed as: pLL pHH = pLH pHL. Each of the statistics (T) will be evaluated using the difference ΔT = T(punfolded) - T(qreference). In the evaluation with respect to the real-data, qreference refers to the nominal generator evaluated over the same support as the simulated events. For pseudodata, qreference refers to an independent sample from a known target distribution. These two types of reference distributions enter into the covariance calculation presented in section 2.4.",
+    "after_paragraph": "When all four fractions are positive, the condition that L=0 can be expressed as: pLL pHH = pLH pHL. Each statistic (T) is evaluated using the difference ΔT = T(punfolded) - T(qreference). In the evaluation with respect to the real-data, qreference refers to the nominal generator evaluated over the same support as the simulated events. For pseudodata, qreference refers to an independent sample from a known target distribution. These two types of reference distributions enter into the covariance calculation presented in section 2.4."
+  },
+  {
+    "parent_paragraph": 34,
+    "section": "Methods",
+    "question": "What distinguishes full and four-bin source models?",
+    "operation": "replace_exact_span",
+    "old": "The four bins of the alternative are considered as four separate nuisance components prior to applying a common shape normalization.",
+    "new": "The four-bin alternative treats the signed shift in each count bin as a separate nuisance component before applying the common shape normalization.",
+    "reason": "Explain the count-level alternative without implying independent normalized fractions.",
+    "before_paragraph": "A single correlated source produces one signed four-cell count-shift vector. The four bins of the alternative are considered as four separate nuisance components prior to applying a common shape normalization. The cross-product of these options for DD and Sherpa results in four different scenarios: full/full, four-bin/full, full/four-bin and four-bin/four-bin. We use full/full as our baseline for both table presentation and source-variance accounting. The remaining three scenarios allow us to evaluate the impact of the within-source dependence assumption.",
+    "after_paragraph": "A single correlated source produces one signed four-cell count-shift vector. The four-bin alternative treats the signed shift in each count bin as a separate nuisance component before applying the common shape normalization. The cross-product of these options for DD and Sherpa results in four different scenarios: full/full, four-bin/full, full/four-bin and four-bin/four-bin. We use full/full as our baseline for both table presentation and source-variance accounting. The remaining three scenarios allow us to evaluate the impact of the within-source dependence assumption."
+  },
+  {
+    "parent_paragraph": 36,
+    "section": "Methods",
+    "question": "Who supplied the known-target comparison?",
+    "operation": "replace_exact_span",
+    "old": "In addition to releasing the public data, the authors have released one unfolded pseudodata sample with a defined target distribution.",
+    "new": "ATLAS also released one unfolded pseudodata sample with a defined target distribution.",
+    "reason": "Identify the experimental source and distinguish it from the student author.",
+    "before_paragraph": "In addition to releasing the public data, the authors have released one unfolded pseudodata sample with a defined target distribution. Using the same leading jet selection and the same four cell boundaries as applied to the public data, we evaluate the difference between the unfolded distribution and the target distribution. The independent target provides a baseline for evaluating one resulting unfolded distribution. A study of repeated-unfolding interval coverage would require independent detector-level pseudoexperiments, full-unfolding runs for each and corresponding known target distributions. These additional inputs are beyond the available release.",
+    "after_paragraph": "ATLAS also released one unfolded pseudodata sample with a defined target distribution. Using the same leading jet selection and the same four cell boundaries as applied to the public data, we evaluate the difference between the unfolded distribution and the target distribution. The independent target provides a baseline for evaluating one resulting unfolded distribution. A study of repeated-unfolding interval coverage would require independent detector-level pseudoexperiments, full-unfolding runs for each and corresponding known target distributions. These additional inputs are beyond the available release."
+  },
+  {
+    "parent_paragraph": 40,
+    "section": "Results",
+    "question": "What does normalization imply for the cell contrasts?",
+    "operation": "replace_exact_span",
+    "old": "the difference between the unfolded-minus-reference sums equals zero.",
+    "new": "the four unfolded-minus-reference cell contrasts sum to zero.",
+    "reason": "Correct an awkward expression while preserving the numerical identity.",
+    "before_paragraph": "The four-cell fractions chosen for each unfolded sample along with its associated reference are presented in Table 1. Each group of four fractions totals to one; the difference between the unfolded-minus-reference sums equals zero. Figure 1 shows the shapes on a single normalized-fraction color scale. The reference columns separate the shared nominal generator from the independently sampled known target.",
+    "after_paragraph": "The four-cell fractions chosen for each unfolded sample along with its associated reference are presented in Table 1. Each group of four fractions totals to one; the four unfolded-minus-reference cell contrasts sum to zero. Figure 1 shows the shapes on a single normalized-fraction color scale. The reference columns separate the shared nominal generator from the independently sampled known target."
+  },
+  {
+    "parent_paragraph": 55,
+    "section": "Results",
+    "question": "Where can the association calculation be checked?",
+    "operation": "replace_exact_span",
+    "old": "The reproducibility calculations can be found with joint_cells.csv in the association audit code on the repository.",
+    "new": "The calculation is implemented in src/joint_association_audit.py in the repository.",
+    "reason": "Give the exact existing public code path.",
+    "before_paragraph": "For the real-data comparison, the binary indicator covariance D is 0.145915785 in unfolded data and 0.146084301 in the nominal generator. This gives us ΔD = -0.000168516. For pseudodata, D is 0.153165601 compared to 0.151705224 in independent truth, giving us ΔD = +0.001460377. These values are calculated from the unrounded fractions in joint_cells.csv underlying Table 1. The reproducibility calculations can be found with joint_cells.csv in the association audit code on the repository. No propagated standard error or significance test for ΔD is reported here.",
+    "after_paragraph": "For the real-data comparison, the binary indicator covariance D is 0.145915785 in unfolded data and 0.146084301 in the nominal generator. This gives us ΔD = -0.000168516. For pseudodata, D is 0.153165601 compared to 0.151705224 in independent truth, giving us ΔD = +0.001460377. These values are calculated from the unrounded fractions in joint_cells.csv underlying Table 1. The calculation is implemented in src/joint_association_audit.py in the repository. No propagated standard error or significance test for ΔD is reported here."
+  },
+  {
+    "parent_paragraph": 68,
+    "section": "Results",
+    "question": "What does this particular pseudodata comparison establish?",
+    "operation": "replace_exact_span",
+    "old": "This provides a way to check if the chosen selections and projections behave correctly when applied to a sample with known truth.",
+    "new": "This checks the selected projection in one known-target case.",
+    "reason": "Avoid an unqualified claim of general correctness from one case.",
+    "before_paragraph": "The pseudodata comparison gives one independently sampled known target for the unfolded pseudodata sample. Tables 1 and 2 give its 4-cell and marginal differences, and the finite MC precision of the target is included in the covariance of the target. This provides a way to check if the chosen selections and projections behave correctly when applied to a sample with known truth. The resulting cases can be compared with the real-data comparisons as long as they are based on the same cell definitions.",
+    "after_paragraph": "The pseudodata comparison gives one independently sampled known target for the unfolded pseudodata sample. Tables 1 and 2 give its 4-cell and marginal differences, and the finite MC precision of the target is included in the covariance of the target. This checks the selected projection in one known-target case. The resulting cases can be compared with the real-data comparisons as long as they are based on the same cell definitions."
+  },
+  {
+    "parent_paragraph": 74,
+    "section": "Discussion",
+    "question": "What is the bounded contribution relative to ATLAS?",
+    "operation": "replace_exact_span",
+    "old": "This methodology is based upon ATLAS's prior multidimensional measurements and the body of knowledge regarding charged-jet observables.",
+    "new": "The parent ATLAS measurement already includes derived observables and validation in two-dimensional kinematic subregions (ATLAS Collaboration, 2024c). This study adds a documented four-cell projection and its conditional sensitivity analysis within that broader framework.",
+    "reason": "Explicitly credit existing multivariate work and prevent an inflated novelty claim.",
+    "before_paragraph": "Releasing unbinned event weights allows for a downstream projection of this nature to be feasible (Arratia et al., 2022; ATLAS Collaboration, 2024c). The present contribution provides an auditable case study of a single four-cell observable: it displays the observed shifts in each of the four cells, the distinct comparative designs used, and the correlation choices made for sources of uncertainty within the same analysis. This methodology is based upon ATLAS's prior multidimensional measurements and the body of knowledge regarding charged-jet observables.",
+    "after_paragraph": "Releasing unbinned event weights allows for a downstream projection of this nature to be feasible (Arratia et al., 2022; ATLAS Collaboration, 2024c). The present contribution provides an auditable case study of a single four-cell observable: it displays the observed shifts in each of the four cells, the distinct comparative designs used, and the correlation choices made for sources of uncertainty within the same analysis. The parent ATLAS measurement already includes derived observables and validation in two-dimensional kinematic subregions (ATLAS Collaboration, 2024c). This study adds a documented four-cell projection and its conditional sensitivity analysis within that broader framework."
+  },
+  {
+    "parent_paragraph": 76,
+    "section": "Discussion",
+    "question": "What can be concluded from the nominal-generator comparison?",
+    "operation": "replace_exact_span",
+    "old": "The percentage of real-data and nominal-generator fractions describe what parts of the selected shapes are different.",
+    "new": "The real-data and nominal-generator fractions show which parts of the selected shapes differ.",
+    "reason": "Clarify the descriptive interpretation.",
+    "before_paragraph": "The percentage of real-data and nominal-generator fractions describe what parts of the selected shapes are different. The conditional standard errors describe the size of the modeled uncertainty for each chosen DD/Sherpa covariance scenario. In order to perform a calibrated compatibility test, we would need to provide a physically motivated covariance that describes the entire difference between the two shapes, including all cross-dependencies resulting from the learning process; additionally, we would need to identify a valid reference distribution for the test statistic. Because of our inability to provide these missing components, we consider them to be limits on our ability to draw inferences from the data, which will be discussed in more detail in Section 4.5.",
+    "after_paragraph": "The real-data and nominal-generator fractions show which parts of the selected shapes differ. The conditional standard errors describe the size of the modeled uncertainty for each chosen DD/Sherpa covariance scenario. In order to perform a calibrated compatibility test, we would need to provide a physically motivated covariance that describes the entire difference between the two shapes, including all cross-dependencies resulting from the learning process; additionally, we would need to identify a valid reference distribution for the test statistic. Because of our inability to provide these missing components, we consider them to be limits on our ability to draw inferences from the data, which will be discussed in more detail in Section 4.5."
+  },
+  {
+    "parent_paragraph": 84,
+    "section": "Discussion",
+    "question": "How should the pseudodata residuals be interpreted?",
+    "operation": "replace_exact_span",
+    "old": "This pattern shows how well an unfolded weighted sample matches its target, which adds to the real-data comparison as it has a different statistical relationship to the unfolded weights.",
+    "new": "This pattern describes the residual difference from a known target in one example. It complements the real-data comparison because the independent truth sample has a different statistical relationship to the unfolded weights.",
+    "reason": "Keep the descriptive single-case interpretation explicit.",
+    "before_paragraph": "The pseudodata for LL and LH falls 1.2376 and 1.0600 percentage points below independent truth. The pseudodata for HL and HH are above truth by 1.0412 and 1.2564 points. The difference in low-mass and low-multiplicity are −0.022976 and −0.001964, while ΔL is +0.052236. This pattern shows how well an unfolded weighted sample matches its target, which adds to the real-data comparison as it has a different statistical relationship to the unfolded weights.",
+    "after_paragraph": "The pseudodata for LL and LH falls 1.2376 and 1.0600 percentage points below independent truth. The pseudodata for HL and HH are above truth by 1.0412 and 1.2564 points. The difference in low-mass and low-multiplicity are −0.022976 and −0.001964, while ΔL is +0.052236. This pattern describes the residual difference from a known target in one example. It complements the real-data comparison because the independent truth sample has a different statistical relationship to the unfolded weights."
+  },
+  {
+    "parent_paragraph": 88,
+    "section": "Limitations",
+    "question": "What important validation remains unavailable?",
+    "operation": "replace_exact_span",
+    "old": "A single pseudo-data comparison does not supply any repeat unfolding coverage estimate.",
+    "new": "A single pseudodata comparison does not provide a repeated-unfolding coverage estimate.",
+    "reason": "Use the same coverage terminology as the methods.",
+    "before_paragraph": "The scope of this science is defined by several limits. There is one threshold for mass and one for multiplicity, one leading charged jet and one nominal generator; however, different patterns might be obtained using other limits and generators. Of the 29 archived components, there is not a complete 1-to-1 match to the ATLAS published source labels. The four DD/Sherpa assumptions provide alternative within-source correlations across the four cells; a physically justified two-dimensional model and its cross-source correlations remain unverified for this projection. A single pseudo-data comparison does not supply any repeat unfolding coverage estimate. Therefore, the present evidence prevents us from making a calibrated generator acceptance/rejection statement.",
+    "after_paragraph": "The scope of this science is defined by several limits. There is one threshold for mass and one for multiplicity, one leading charged jet and one nominal generator; however, different patterns might be obtained using other limits and generators. Of the 29 archived components, there is not a complete 1-to-1 match to the ATLAS published source labels. The four DD/Sherpa assumptions provide alternative within-source correlations across the four cells; a physically justified two-dimensional model and its cross-source correlations remain unverified for this projection. A single pseudodata comparison does not provide a repeated-unfolding coverage estimate. Therefore, the present evidence prevents us from making a calibrated generator acceptance/rejection statement."
+  },
+  {
+    "parent_paragraph": 91,
+    "section": "Conclusion",
+    "question": "What is the main descriptive finding?",
+    "operation": "replace_exact_span",
+    "old": "Cells are shifted to provide explanation of the opposing marginal direction.",
+    "new": "The cell contrasts explain the opposing directions of the two marginal changes.",
+    "reason": "Avoid suggesting that cells were altered to manufacture an explanation.",
+    "before_paragraph": "The four-cell projection demonstrates the manner in which charged jet mass and multiplicity differences vary in their distribution over the joint table. When compared with the common nominal generator, real unfolded data show a low-mass marginal difference (+0.003680), a low-multiplicity marginal difference (−0.014690), and a log-odds contrast (−0.059733). Cells are shifted to provide explanation of the opposing marginal direction. The binary indicator covariance is altered (-0.000169) to provide an alternative coordinate system for viewing the same joint distribution. A second descriptive example can be found in the independent known-target pseudodata comparison.",
+    "after_paragraph": "The four-cell projection demonstrates the manner in which charged jet mass and multiplicity differences vary in their distribution over the joint table. When compared with the common nominal generator, real unfolded data show a low-mass marginal difference (+0.003680), a low-multiplicity marginal difference (−0.014690), and a log-odds contrast (−0.059733). The cell contrasts explain the opposing directions of the two marginal changes. The binary indicator covariance is altered (-0.000169) to provide an alternative coordinate system for viewing the same joint distribution. A second descriptive example can be found in the independent known-target pseudodata comparison."
+  },
+  {
+    "parent_paragraph": 91,
+    "section": "Conclusion",
+    "question": "What does the second association coordinate add?",
+    "operation": "replace_exact_span",
+    "old": "The binary indicator covariance is altered (-0.000169) to provide an alternative coordinate system for viewing the same joint distribution.",
+    "new": "The binary-indicator covariance changes by -0.000169, providing another association coordinate for the same joint distribution.",
+    "reason": "Describe the observed change without a causal or inferential overclaim.",
+    "before_paragraph": "The four-cell projection demonstrates the manner in which charged jet mass and multiplicity differences vary in their distribution over the joint table. When compared with the common nominal generator, real unfolded data show a low-mass marginal difference (+0.003680), a low-multiplicity marginal difference (−0.014690), and a log-odds contrast (−0.059733). The cell contrasts explain the opposing directions of the two marginal changes. The binary indicator covariance is altered (-0.000169) to provide an alternative coordinate system for viewing the same joint distribution. A second descriptive example can be found in the independent known-target pseudodata comparison.",
+    "after_paragraph": "The four-cell projection demonstrates the manner in which charged jet mass and multiplicity differences vary in their distribution over the joint table. When compared with the common nominal generator, real unfolded data show a low-mass marginal difference (+0.003680), a low-multiplicity marginal difference (−0.014690), and a log-odds contrast (−0.059733). The cell contrasts explain the opposing directions of the two marginal changes. The binary-indicator covariance changes by -0.000169, providing another association coordinate for the same joint distribution. A second descriptive example can be found in the independent known-target pseudodata comparison."
+  },
+  {
+    "parent_paragraph": 92,
+    "section": "Conclusion",
+    "question": "How robust is the reported precision?",
+    "operation": "replace_exact_span",
+    "old": "The estimated precision will vary depending upon what DD/Sherpa correlation structure is used.",
+    "new": "The conditional standard error varies with the DD/Sherpa correlation structure.",
+    "reason": "Connect the conclusion to the actual sensitivity calculation.",
+    "before_paragraph": "The estimated precision will vary depending upon what DD/Sherpa correlation structure is used. The real log-odds standard error for each of the four conditional models varies between 0.092321 and 0.146783. Since there are unresolved physical two-dimensional correlations and repeated-unfolding calibration in the publicly available source information, we view these as model sensitivity results. The released numerical record allows the direct examination of the joint-shape comparison and its assumptions.",
+    "after_paragraph": "The conditional standard error varies with the DD/Sherpa correlation structure. The real log-odds standard error for each of the four conditional models varies between 0.092321 and 0.146783. Since there are unresolved physical two-dimensional correlations and repeated-unfolding calibration in the publicly available source information, we view these as model sensitivity results. The released numerical record allows the direct examination of the joint-shape comparison and its assumptions."
+  },
+  {
+    "parent_paragraph": 96,
+    "section": "Acknowledgments",
+    "question": "Whose public data support the study?",
+    "operation": "replace_exact_span",
+    "old": "Acknowledgments and declarations",
+    "new": "Acknowledgments",
+    "reason": "Move unresolved personal declarations to the separate author checklist.",
+    "before_paragraph": "Acknowledgments and declarations",
+    "after_paragraph": "Acknowledgments"
+  },
+  {
+    "parent_paragraph": 97,
+    "section": "Acknowledgments",
+    "question": "What work belongs to ATLAS and what work belongs to this study?",
+    "operation": "replace_exact_span",
+    "old": "The independent research is using ATLAS products that have been made available by the ATLAS collaboration. As such, it recognizes the ATLAS collaboration as the primary provider of the data. All aspects of the research including the author's affiliation, contribution, acknowledgements, funding, conflict of interest statements, permission to use copyrighted material, data/code attribution and use of artificial intelligence will be completed with the student's advisor per the submission guidelines.",
+    "new": "This independent study uses the public ATLAS measurement and event-weight release. The ATLAS Collaboration carried out the original data collection and unfolding. The secondary four-cell analysis presented here uses those released products.",
+    "reason": "Retain supported attribution and avoid embedding invented or unfinished personal declarations in the paper.",
+    "before_paragraph": "The independent research is using ATLAS products that have been made available by the ATLAS collaboration. As such, it recognizes the ATLAS collaboration as the primary provider of the data. All aspects of the research including the author's affiliation, contribution, acknowledgements, funding, conflict of interest statements, permission to use copyrighted material, data/code attribution and use of artificial intelligence will be completed with the student's advisor per the submission guidelines.",
+    "after_paragraph": "This independent study uses the public ATLAS measurement and event-weight release. The ATLAS Collaboration carried out the original data collection and unfolding. The secondary four-cell analysis presented here uses those released products."
+  },
+  {
+    "parent_paragraph": 0,
+    "section": "Title",
+    "question": "Who is the student author?",
+    "operation": "insert_byline",
+    "new": "Muhammad Wahid Hisyam\nClass X-6",
+    "reason": "Use only the author name and class explicitly supplied by the user."
+  },
+  {
+    "parent_paragraph": 18,
+    "section": "Methods",
+    "question": "How were cutoffs chosen and why are cells unequal?",
+    "operation": "insert_threshold_explanation",
+    "new": "Both thresholds were computed as weighted-median cutoffs from the selected nominal-generator events, then frozen for all comparisons. Multiplicity is an integer, and the low category includes every event at the threshold of 11. Its reference fraction therefore need not equal one half. The four joint cells are also not constrained to contain equal fractions. These cutoffs give a compact comparison rule; they are not claimed to be unique or optimal. The threshold routines are recorded in src/shape.py and src/phase7_covariance.py.",
+    "reason": "Make the existing generator-only weighted-median implementation and integer tie handling explicit.",
+    "evidence": [
+      "src/shape.py:weighted_median",
+      "src/shape.py:multiplicity_threshold",
+      "src/phase7_covariance.py:thresholds"
+    ]
+  }
+]
