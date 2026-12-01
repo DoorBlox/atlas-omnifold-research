@@ -18,10 +18,10 @@ The version-one four-cell numerical evidence was completed on **8 November 2026*
 | W4 **ACTUAL-FILE AUDIT COMPLETE / FINALIZATION OPEN** | Student/editor/source audit | All 14 references and identified citations reconciled; exact helper attribution corrected in the candidate; static citations do not constitute a verified Zotero export | [Citation audit](../docs/reviews/2026-12-02-manuscript/CITATION_AUDIT.md), actual revised-file verification and any genuinely required manager export |
 | W5 | Student/adviser | Supply human authorship, affiliation, contributions, funding/conflict, data-license attribution and AI assistance disclosure | Author-approved declarations |
 | W6 | Independent reviewer | Review domain novelty, DD/Sherpa assumptions and claim calibration | Signed/acknowledged scientific/editorial review record |
-| W7 **DEFERRED BY OWNER** | Student/editor | Do not make the presentation yet. Obtain applicable KTI brief and accepted manuscript before final slide production; [issue 10](https://github.com/DoorBlox/atlas-omnifold-research/issues/10) | Accepted manuscript and actual rubric/template/duration; future visually inspected deck |
+| W7 **DRAFT COMPLETE / REHEARSAL OPEN** | Student/editor | Complete the English presentation, explanation notes and rehearsal material under the latest deadline instruction; use the now-supplied assessment brief and inspected template; [issue 10](https://github.com/DoorBlox/atlas-omnifold-research/issues/10) | Visually inspected, source-mapped deck consistent with the manuscript; timing remains unknown and author/adviser acceptance is separate |
 | Optional later | Experimental-statistics collaborators | Acquire independent repeated-unfolding ensembles and justify validated 2D systematic correlation if formal generator inference becomes a *new project* | Independent ensemble protocol, evidence for physical null/coverage, source signoff |
 
-W1 may be addressed from existing CSVs. **W2, W5, W6, and W7 require human or external evidence.** They cannot honestly be checked off from this conversation.
+W1 can be addressed from existing CSVs. W2, W5 and W6 retain their actual human or external decisions. The owner has now authorized W7 production and supplied the applicable assessment brief; preparation can proceed while timing, rehearsal and acceptance remain open. A completed deck is not evidence of a presentation already delivered.
 
 ## Safety and rollback
 

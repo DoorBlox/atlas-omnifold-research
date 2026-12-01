@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-02",
+  "document_sha256": "9f244dc0e5f23501d882e00be826d6cecc912e6415bfe4de50afe8b71aee91a9",
+  "rendered_pages": 13,
+  "visual_review": "PASS",
+  "reviewer": "assistant manuscript agent",
+  "all_pages_inspected": true,
+  "checks": [
+    "No clipped or overlapping text",
+    "Three tables readable with captions and notes",
+    "Four scientific figures readable",
+    "Native log-odds equation and inline subscripts/superscripts preserved",
+    "All 14 reference entries present and readable"
+  ],
+  "page_sha256": {
+    "page-1.png": "7424f1bf190a2cea2302eee73e7e25a10026bbc1433d226dbd87dff1132c25b3",
+    "page-2.png": "0f4f360586802d8a4d405a510ee7a17536e2e184ca167a9b7e0b5eac6c0160b5",
+    "page-3.png": "d7e45b9a18199aed9a90159863525db249bd542a964a2379ae4208c60c209b11",
+    "page-4.png": "a2675046535876b3e4f4a3c51ef0a9b0dc2e0a6712115af2547281cab9ef86b1",
+    "page-5.png": "903dfeba151b079dab5670c250eb2c38ee7f0235f4ade1c477b9e20bbc9c0a0f",
+    "page-6.png": "30e05c9b7503910b54d5ffe6c14d80d73edb80e844cd5756566a59530369e796",
+    "page-7.png": "dd4241e0f22eea7f3c68cab0b86b92671a6ba0a40ef70cb68d82d5bda0eb75dc",
+    "page-8.png": "d8c544e363e6de0ac75e5b90c9dc6c142e162a061aa48599f168dc933c5b3b9d",
+    "page-9.png": "1fdd326c92c677e8cb3f0b4a73defb6d9b84cd1d304890367d7dbb27918c6cad",
+    "page-10.png": "977664d58d3aa0cbd29a7a5cf2443e800a22f423e873c674c5ec2833e8fe79b5",
+    "page-11.png": "be7dfe1e20a192750032f9ab72cf84daa7a98225fe4aa3378f1f2611c31f1446",
+    "page-12.png": "d9d80ed1c4c2fe70ee90e86603a58993b7ca9178532bae3674d49e4f1f40b846",
+    "page-13.png": "f88346f18479a1fbded6a3476da42f2bb4b4816a352274acc6f45ded4e739342"
+  },
+  "pdf_sha256": "063cddc488ea96551f80580756f60df83f51964f7ddcdcba1fd339d1b22b94f0",
+  "limits": [
+    "Visual QA does not establish scientific calibration or author/adviser acceptance",
+    "Original document design retained",
+    "QA PDF and PNG files are not separate manuscript deliverables"
+  ]
+}

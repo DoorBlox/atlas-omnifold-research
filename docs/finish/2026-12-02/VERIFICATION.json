@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-12-02",
+  "timezone": "Asia/Jakarta",
+  "baseline_revision": "c7cf3b5acb8a981cf0a06bebb34d6b3c39081fce",
+  "scope": "Manuscript completion, private native presentation, public scientific recovery text and learning preparation; no new scientific analysis",
+  "checks": {
+    "same_revision_authority_read": "PASS",
+    "original_and_reviewed_parent_hashes_unchanged": "PASS",
+    "13_frozen_release_payload_hashes": "PASS",
+    "manuscript_structural_preservation": "PASS",
+    "new_manuscript_13_page_visual_review": "PASS",
+    "exact_manuscript_fresh_rebuild": "PASS",
+    "native_presentation_21_page_review": "PASS",
+    "native_deck_in_designated_private_folder": "PASS",
+    "workflow_tests": "35 passed",
+    "project_workflow_validate": "PASS",
+    "research_docs_validate": "PASS",
+    "new_markdown_source_links": "PASS",
+    "public_content_private_locator_scan": "PASS",
+    "protected_analysis_code_inputs_results_workflows_changed": false
+  },
+  "recovery_check": {
+    "bundle_created_and_checked": true,
+    "payload_count": 200,
+    "bundle_sha256": "7ae71ce9cea96d58c47cffa909830f1f13e359265ab6968c571cad59693a1af9",
+    "timing": "This staged snapshot predates this receipt; final publication CI checks the containing commit.",
+    "private_native_deck_excluded": true,
+    "public_scientific_slide_content_and_notes_included": true,
+    "separate_assessment_binary_excluded": true,
+    "git_free_validate": "PASS"
+  },
+  "artifact_sha256": {
+    "docs/finish/2026-12-02/ASSESSMENT_PLAN.md": "5d5ffbce38942c99c70539795ece9c832176dd43c362aaeb1aaf639f76cf5484",
+    "docs/finish/2026-12-02/DECISION_MAP.md": "79cfded6b694a7e09b2b2a82a54bea2ddcc38ed5e1b3af35b4906df5700f5b8a",
+    "docs/finish/2026-12-02/DEFENSE_QUESTIONS.md": "8fcbc89522fb9781b8e4a251bfebb26d530b97bf25cff6938cb86eeff84939d4",
+    "docs/finish/2026-12-02/MANUSCRIPT_AUTHOR_CHECKLIST.md": "57a9f5f276de467c2b32058dcfea7f85b9e673aba4f6e9d24c312dc38c83afbe",
+    "docs/finish/2026-12-02/MANUSCRIPT_EDIT_LEDGER.json": "b07a9b53025710eb109498b66a601912907c4880646305956818620f3b301f7e",
+    "docs/finish/2026-12-02/MANUSCRIPT_EDIT_LEDGER.md": "3795baa6e34ff5df9c8028dfbabad04f36c76df48167c542792d2352918467a8",
+    "docs/finish/2026-12-02/MANUSCRIPT_FINISH_SUMMARY.md": "e52b1580afad36f75f62fc59d367b2a4fad028e11d536326f4726244bcfae8eb",
+    "docs/finish/2026-12-02/MANUSCRIPT_REBUILD_VERIFICATION.json": "c88557efc8658ec51ee5b5c5d42ed12c01e07d7d4c8d84135a4205774be82f59",
+    "docs/finish/2026-12-02/MANUSCRIPT_RENDER_QA.json": "77a6961b4f10f2322d1180d3e3f99356b5a3a33b619d026aa5ff02f1dc6e8038",
+    "docs/finish/2026-12-02/MANUSCRIPT_STRUCTURAL_VERIFICATION.json": "255859a06c3b437680243768b4e0b1aa82c588fc0f6fb064310c011392700a96",
+    "docs/finish/2026-12-02/PROPOSAL_SNAPSHOT.md": "5bbf2e0bbedecb2cbb423b58a1bf44d0a3aa955a7c5ed77e8ba481a177ccf56f",
+    "docs/finish/2026-12-02/README.md": "dd5d3dc1d994e988aaa2c7ef6136fb16e264d65816fff1d2f95dd685dfe586c0",
+    "docs/finish/2026-12-02/SLIDES_READINESS.md": "65ada2f1e7be312c3e021901b9b1a43f6ac9dc8bba85f9503c6484fafedb65a5",
+    "docs/finish/2026-12-02/SLIDES_VERIFICATION.json": "f46bc8ef3034a463ffb77270d47e4034820dcef0424f6a319cf0bd0467db365b",
+    "docs/finish/2026-12-02/STUDY_GUIDE.md": "2e9a032fea41a7aa5dafec50c3d08e1871f8e1e75cba0b0043f33944d2eabd24",
+    "docs/presentations/2026-12-03/SLIDE_CONTENT.json": "f71441ce47d8d4c073900555e6ed0f78d4b4b46787fa1ad04791bd36bee7f2a2",
+    "docs/presentations/2026-12-03/SPEAKER_NOTES.md": "5448d07eefff9500181fefcf20c250db0fbee773582601e1ccea6ab08a38bdbe",
+    "manuscripts/revisions/2026-12-02-finish/ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.docx": "9f244dc0e5f23501d882e00be826d6cecc912e6415bfe4de50afe8b71aee91a9"
+  },
+  "limitations": [
+    "The full raw archive and ATLAS unfolding were not rerun.",
+    "The completed manuscript and presentation remain for author review; no adviser approval, personal mastery, journal acceptance or official submission is implied.",
+    "Actual presentation and question timing remain unknown.",
+    "Personal declarations and actual learning reflection require author facts.",
+    "The private template, its original bytes and identifying source locators are not published.",
+    "The optional new manuscript copy to the assigned Drive folder was blocked by automatic approval review pending specific payload/destination permission. The existing GitHub publication grant is separate.",
+    "This receipt records preparation and checks, not a future merge. Read the live PR/main and its exact-head checks for publication status."
+  ]
+}

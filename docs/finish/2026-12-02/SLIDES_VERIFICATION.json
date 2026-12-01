@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Jakarta",
+  "base_revision": "c7cf3b5acb8a981cf0a06bebb34d6b3c39081fce",
+  "status": "NATIVE_DECK_CREATED_AND_RENDER_REVIEWED",
+  "delivery": "Private editable Google Slides copy in the owner-designated folder; exact live URL and revision supplied privately to owner.",
+  "slide_count": 21,
+  "main_content_slides": 14,
+  "reference_slides": 2,
+  "question_slides": 1,
+  "technical_backup_slides": 4,
+  "aspect_ratio": "16:9",
+  "page_size_points": [
+    720,
+    405
+  ],
+  "visible_min_font_pt": 18,
+  "nonempty_speaker_note_count": 21,
+  "template_following": "Native copy, populated existing objects; eight exemplar duplicates; instructional page removed after final membership check.",
+  "notes_language": "English",
+  "public_content_files": {
+    "docs/presentations/2026-12-03/SLIDE_CONTENT.json": "f71441ce47d8d4c073900555e6ed0f78d4b4b46787fa1ad04791bd36bee7f2a2",
+    "docs/presentations/2026-12-03/SPEAKER_NOTES.md": "5448d07eefff9500181fefcf20c250db0fbee773582601e1ccea6ab08a38bdbe"
+  },
+  "input_sha256": {
+    "results/four-cell-v1/tables/joint_cells.csv": "518b3988c658b4aaadd51286eb447debf0291fd8023a962a30b41aa1f2be326b",
+    "results/four-cell-v1/tables/marginal_association.csv": "1c45c4d4b8ba5f972e967e3b96c3bb4f0b047a002a6ccf1f895bc2e7599293a4",
+    "results/four-cell-v1/tables/scenario_sensitivity.csv": "f311bc4c298bd77e4facaf15e9c9d8641f3abdf7cf74fb95f97896c703840133",
+    "results/four-cell-v1/manifest.json": "3fb4a62502be28a12f3b08d58799b02185f562d29a8769577cd99d76b37389e3"
+  },
+  "checks": {
+    "native_slide_order_matches_plan": "PASS",
+    "no_unresolved_generic_placeholders": "PASS",
+    "visible_text_at_least_18pt": "PASS",
+    "all_slides_have_English_speaker_notes": "PASS",
+    "real_table_display_values_match_release": "PASS",
+    "marginal_chart_native_geometry_matches_values": "PASS",
+    "conditional_SE_chart_native_geometry_matches_values": "PASS",
+    "initial_structural_issue_checker": "PASS_0_issues",
+    "all_21_rendered_pages_reviewed": "PASS",
+    "requested_folder_contains_created_deck": "PASS",
+    "original_template_mutation": "NONE",
+    "private_school_source_published_to_repository": "NONE"
+  },
+  "native_geometry_tolerance_pt": 0.013,
+  "native_geometry_tolerance_reason": "Google serializes native shape transforms to four decimal places; this allows only subpixel coordinate quantization, not changed data.",
+  "marginal_bar_checks": [
+    {
+      "data_pp": 0.3680085366974062,
+      "native_width_pt": 14.716535433070867,
+      "expected_width_pt": 14.720341467896247
+    },
+    {
+      "data_pp": -1.4690252323100395,
+      "native_width_pt": 58.77165354330709,
+      "expected_width_pt": 58.76100929240158
+    },
+    {
+      "data_pp": -2.2975660813095877,
+      "native_width_pt": 91.91338582677166,
+      "expected_width_pt": 91.90264325238351
+    },
+    {
+      "data_pp": -0.19636002711943545,
+      "native_width_pt": 7.866141732283466,
+      "expected_width_pt": 7.854401084777418
+    }
+  ],
+  "conditional_SE_range_checks": [
+    {
+      "sample": "real",
+      "minimum": 0.09232094307475874,
+      "maximum": 0.1467827334258484,
+      "native_width_pt": 92.57480314960631,
+      "expected_width_pt": 92.58504359685243
+    },
+    {
+      "sample": "pseudo",
+      "minimum": 0.056651358326422895,
+      "maximum": 0.11284703330187498,
+      "native_width_pt": 95.5275590551181,
+      "expected_width_pt": 95.53264745826856
+    }
+  ],
+  "render_review": {
+    "first_render_all_pages_inspected": 21,
+    "visual_repair_passes": 2,
+    "subsequent_scientific_caption_clarifications": 1,
+    "repairs": [
+      "Restore Conclusion title after ambiguous template text replacement affected both title and panel label.",
+      "Replace personal-learning claim heading with Lessons from the work; add truthful personal-reflection prompt to notes.",
+      "Clarify SE across four scenarios visibly so model-sensitivity ranges cannot be mistaken for confidence intervals."
+    ],
+    "final_complete_export_page_count": 21,
+    "final_page_comparison": "The final full render differs from the prior inspected render only on page11 after the scientific caption clarification; page11 was inspected at full resolution. Previous focused repairs changed only pages13 and14, each separately inspected. All other pages remained byte-identical to the first fully reviewed render."
+  },
+  "science_limits": [
+    "Two observables in four cells; no completed four-dimensional test.",
+    "Real comparison uses shared-event nominal generator; pseudodata uses independent known-target truth.",
+    "No calibrated generator p-value, compatibility, significance or coverage claim.",
+    "Four covariance scenarios use count-bin decorrelation before normalization.",
+    "D coordinate and normalized estimator covariance are distinct.",
+    "No new raw-data unfolding or threshold scan performed."
+  ],
+  "usage_limits": [
+    "School timing remains unknown; suggested long/short routes are rehearsal choices, not school requirements.",
+    "Author/adviser acceptance, supervisor details and actual personal reflection remain for the owner.",
+    "Charts use editable native shapes and labels; they are not linked to a live spreadsheet.",
+    "The private template, raw connector snapshots and native output PDF are intentionally outside public Git."
+  ],
+  "public_recovery_packaging": "Public scientific content and notes stored under docs/presentations so the existing text-only recovery allowlist includes them; no allowlist expansion or private template export."
+}

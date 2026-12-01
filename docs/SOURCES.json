@@ -203,7 +203,7 @@
       "classification": "private",
       "access_status": "inspected_private",
       "authority_role": "School/adviser scope and format requirements",
-      "version_observed": "Available KTI/Pre-TOK guidance plus the exact owner-supplied presentation template inspected; successful later access on 2026-12-02",
+      "version_observed": "Exact template and earlier school guidance inspected; later owner-supplied applicable assessment notice read on 2026-12-02",
       "checked_at": "2026-12-02",
       "locators": [
         {
@@ -212,9 +212,9 @@
         }
       ],
       "limitations": [
-        "Private school documents and detailed source extracts are not copied into GitHub.",
-        "Pre-TOK guidance is a different context. The exact presentation template has now been read, with its structural/design expectations recorded separately; actual talk/Q&A timing, hard slide cap, rubric, deadline and submission format are not stated by that template.",
-        "School guidance is not adviser approval of this analysis or reviewed manuscript."
+        "Private original documents, images and identifying source locators are not copied into GitHub.",
+        "The applicable notice now establishes the assessment scope, criteria and 3 December presentation date; talk/Q&A timing, a hard slide cap and submission mechanics remain unconfirmed.",
+        "The brief is not adviser approval of this manuscript or evidence of a completed presentation."
       ]
     },
     {
@@ -385,10 +385,108 @@
       ],
       "limitations": [
         "Template structure and design/citation guidance were inspected; the template does not establish a mandatory final slide count or state the actual talk/Q&A timing, hard final slide cap, rubric, deadline or submission format.",
-        "English guidance is conditional on the applicable class context; do not infer unrelated audience or language requirements.",
-        "The owner explicitly deferred final presentation production.",
         "Initial connector 404, unavailable browser context and sign-in-wall observations were superseded by the successful later authorized read; they are not current access blockers.",
-        "No private template URL, source bytes, file/account identifiers or login information are published here."
+        "No private template URL, source bytes, file/account identifiers or login information are published here.",
+        "The owner has now confirmed the applicable class and spoken English preference and explicitly authorized slide production; earlier deferral is superseded.",
+        "The subsequently supplied assessment notice resolves rubric and presentation date; timing remains unknown."
+      ]
+    },
+    {
+      "id": "school-assessment-notice",
+      "title": "Owner-supplied applicable presentation assessment notice",
+      "kind": "private_external",
+      "classification": "private",
+      "access_status": "inspected_private",
+      "authority_role": "Actual assessment date, class-specific scope and evaluation criteria",
+      "version_observed": "Owner attachment read on 2026-12-02; presentation date 2026-12-03; class applicability explicitly confirmed by owner",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "owner_attachment",
+          "instruction": "Use the assessment image supplied privately in the current owner conversation; do not publish its bytes or identifying private routes."
+        }
+      ],
+      "limitations": [
+        "The notice states that the timetable will follow; actual talk and question duration remain unknown.",
+        "Article writing underway and results are assessed; journal acceptance or a calibrated new physics result is not stated as a requirement.",
+        "No private source image, source file ID, other student information or private folder URL is included in this public record."
+      ]
+    },
+    {
+      "id": "manuscript-assessment-draft",
+      "title": "Completed descriptive KTI assessment draft",
+      "kind": "manuscript",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Verified assistant-prepared reference for the author’s complete personal rewrite; explicitly not the intended submitted manuscript",
+      "version_observed": "SHA-256 9f244dc0e5f23501d882e00be826d6cecc912e6415bfe4de50afe8b71aee91a9; 555866 bytes; 13-page visual QA passed; reviewed parent 07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "url",
+          "url": "https://github.com/DoorBlox/atlas-omnifold-research/blob/ec2a216d0aa029543ceec633a99f6195cc254d3d/manuscripts/revisions/2026-12-02-finish/ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.docx"
+        },
+        {
+          "kind": "repo",
+          "path": "docs/finish/2026-12-02/MANUSCRIPT_FINISH_SUMMARY.md"
+        }
+      ],
+      "limitations": [
+        "The author explicitly chose to paraphrase the full manuscript personally, with guided explanations; the generated reference is not the version they intend to submit.",
+        "The original and earlier reviewed parent remain unchanged. This new draft does not become author-accepted or adviser-approved automatically.",
+        "The recovery ZIP excludes separately named DOCX binaries. Recover this version from its recorded Git revision and verify its hash, or reconstruct the reviewed parent and then run the finishing recipe.",
+        "Private school sources and unrelated material are not included. Unknown personal declarations remain in a separate checklist."
+      ],
+      "publication_revision": "ec2a216d0aa029543ceec633a99f6195cc254d3d"
+    },
+    {
+      "id": "presentation-working-deck",
+      "title": "Prepared English KTI presentation",
+      "kind": "private_external",
+      "classification": "private",
+      "access_status": "inspected_private",
+      "authority_role": "Editable working presentation prepared from the authorized template and frozen scientific evidence",
+      "version_observed": "21 slides: 14 main content, two reference, one questions and four backups; English notes on every slide; minimum visible font 18 pt; all slides rendered and reviewed on 2026-12-02",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "owner_attachment",
+          "instruction": "Use the exact new working-deck link supplied privately to the owner in the completion conversation; keep native file identifiers, template source bytes and private account/folder routes outside public Git."
+        }
+      ],
+      "limitations": [
+        "Unknown talk/Q&A timing; the core and backup structure supports later adaptation.",
+        "Author review and rehearsal remain; the deck has not been submitted and adviser acceptance is not inferred.",
+        "Public content and notes preserve the scientific story; the private original template and final native deck are excluded from public Git and the recovery ZIP.",
+        "Charts are native editable shapes and labels, not spreadsheet-linked charts."
+      ]
+    },
+    {
+      "id": "presentation-public-content",
+      "title": "Public scientific slide content and verification",
+      "kind": "report",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Scientific presentation text, speaker notes and numeric/render checks with private template identity and source material excluded",
+      "version_observed": "2026-12-02 completed English presentation preparation; 21 slides mapped to frozen inputs",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "repo",
+          "path": "docs/presentations/2026-12-03/SLIDE_CONTENT.json"
+        },
+        {
+          "kind": "repo",
+          "path": "docs/presentations/2026-12-03/SPEAKER_NOTES.md"
+        },
+        {
+          "kind": "repo",
+          "path": "docs/finish/2026-12-02/SLIDES_VERIFICATION.json"
+        }
+      ],
+      "limitations": [
+        "These files preserve the scientific story and checks, not the private native template or editable deck.",
+        "A prepared presentation is not author/adviser acceptance, delivery, submission or personal mastery."
       ]
     }
   ]

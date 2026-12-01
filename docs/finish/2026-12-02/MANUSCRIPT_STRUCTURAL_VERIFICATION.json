@@ -1,0 +1,17 @@
+{
+  "parent_sha256": "07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6",
+  "output_sha256": "9f244dc0e5f23501d882e00be826d6cecc912e6415bfe4de50afe8b71aee91a9",
+  "output_bytes": 555866,
+  "original_sha256_verified": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
+  "tables_unchanged_xml": 3,
+  "figures_unchanged_bytes": 4,
+  "native_equations_unchanged_xml": 1,
+  "references_unchanged_xml": 14,
+  "frozen_release_payloads_verified": 13,
+  "source_code_or_analysis_inputs_modified": false,
+  "visual_qa": "SEPARATE_RENDER_AND_INSPECTION_REQUIRED",
+  "author_adviser_acceptance": "PENDING_ACTUAL_REVIEW",
+  "official_submission": "NOT_PERFORMED",
+  "markdown_sha256": "eb6a1a2704f43c8076cbfd0950dda336ca9406a1e64076a0bf204766f4af95c2",
+  "edit_operations": 28
+}

@@ -18,4 +18,4 @@ Candidate path: `manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-
 
 The public recovery bundle includes the exact registered selected original, reports and revision recipe. The separately named candidate binary is outside the current bundle allowlist; recover it from the verified GitHub revision and check its hash. Do not expand the allowlist to arbitrary manuscript/private binaries.
 
-Private chat archives, draft backups, school records, other students' content and credentials remain outside the grant. The final presentation is explicitly deferred; no deck is part of this checkpoint.
+Private chat archives, draft backups, school records, other students' content and credentials remain outside the grant. The earlier checkpoint deferred the presentation. A later owner instruction now authorizes manuscript and slide completion; dated artifacts remain separately identified and the original stays preserved.
