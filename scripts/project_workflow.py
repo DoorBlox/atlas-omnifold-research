@@ -24,6 +24,7 @@ KIT = "DoorBlox/workflow-template"
 KIT_SHA = "c7d01e095dd14d7a2026781baa33ff87ffc386a5"
 STATE = "docs/CURRENT_STATE.md"
 HANDOFF = "CHATGPT_HANDOFF.md"
+CUSTODY_README = "manuscripts/README.md"
 START = "<!-- project-workflow-state:start -->"
 END = "<!-- project-workflow-state:end -->"
 MANUSCRIPT = "ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx"
@@ -232,6 +233,7 @@ def validate_view(view: View, *, check_handoff: bool = True, visibility: str | N
     state = state_from_text(view.text(STATE))
     view.read("AGENTS.md")
     view.read("README.md")
+    view.read(CUSTODY_README)
     require(state.get("schema_version") == 1, "Unsupported state schema")
     repo = state.get("repository", {})
     require(repo.get("full_name") == expected_repo == PROJECT, "Repository identity mismatch")
@@ -475,7 +477,7 @@ def permitted(relative: str, manuscript_path: str | None = None) -> bool:
     safe_path(relative)
     if relative == manuscript_path:
         return True
-    if relative in ROOT_FILES:
+    if relative in ROOT_FILES or relative == CUSTODY_README:
         return True
     parts = PurePosixPath(relative).parts
     inside = parts[0] in PUBLIC_DIRS or (len(parts) > 2 and parts[:2] == ("data", "derived"))

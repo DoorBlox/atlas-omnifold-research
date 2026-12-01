@@ -279,6 +279,28 @@
         "Adapter implements equivalent acceptance in retained canonical paths; no kit source copied wholesale",
         "Kit repository visibility verified private; use the authorized DoorBlox connector. This public project contains its own adapter and records, not a copied private kit payload."
       ]
+    },
+    {
+      "id": "bibliography-metadata-audit",
+      "title": "Primary metadata audit of all 14 DOI seeds",
+      "kind": "report",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Bibliographic identity and published/preprint distinctions; no manuscript claim verification",
+      "version_observed": "2026-12-02 audit of unchanged seed blob d561935ce2c2586f79d1331b307edf32ba06acaa",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "repo",
+          "path": "docs/reviews/2026-12-02/BIBLIOGRAPHY_METADATA_AUDIT.md"
+        }
+      ],
+      "limitations": [
+        "13 journal articles and one dataset matched to primary records",
+        "Current selected DOCX unavailable; actual bibliography, cited passages and Zotero fields remain unverified",
+        "Historical v0.3/v0.6 seed-lineage descriptions remain inconsistent",
+        "Preprint fields for entries 4, 11 and 12 not fully established in the bounded audit"
+      ]
     }
   ]
 }

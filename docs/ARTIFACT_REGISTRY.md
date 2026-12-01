@@ -22,7 +22,7 @@
 | `ATLAS_Four_Cell_Author_Rewrite_With_Tables_Figures.docx` | `9515570850f50c8f4c2ba2c9335ebed98eb7818a4e3b71e27b50be5abf159776` | Original author rewrite with visuals |
 | `Manuscript_Four_Cell_Question_Driven_v0.6.docx` | `df2e459445bc753da113298512c7962c7e716860b255edf24d8a5a9edc245bdc` | Earlier assistant draft, now superseded |
 | `ATLAS_Four_Cell_Scientific_Validity_Review.md` | `0bf2ad0f4f993d8707948de6964959340923505e19c32210b701d4578c8b2e6f` | Scientific correction log |
-| `ATLAS_Four_Cell_Independent_Review_Report.docx` | `fed4b2c66ce92f00efd64b5e84aaf03fd693e5763cbd26204d9bfba3fcd6015f` | Adviser/journal-style review report |
+| `ATLAS_Four_Cell_Independent_Review_Report.docx` | `fed4b2c66ce92f00efd64b5e84aaf03fd693e5763cbd26204d9bfba3fcd6015f` | Historical assistant-generated journal-style review report |
 
 The 2024 primary source, source-code provenance and numerical release remain in [GitHub](../results/four-cell-v1/README.md). Earlier assistants' v0.1–v0.5 artifacts are indexed by [manuscript review](MANUSCRIPT_REVIEW.md).
 

@@ -18,18 +18,18 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     "revision": "c7d01e095dd14d7a2026781baa33ff87ffc386a5",
     "route": "preserve-and-adapt"
   },
-  "phase": "building",
+  "phase": "ready",
   "migration": {
-    "status": "in_progress",
+    "status": "complete",
     "blueprint": "plans/WORKFLOW_MIGRATION_2026-12-02.md",
     "preservation": "docs/migrations/2026-12-02/PRESERVATION.md",
     "receipt": "docs/migrations/2026-12-02/RECEIPT.md",
-    "recovery_receipt": null,
+    "recovery_receipt": "docs/migrations/2026-12-02/RECOVERY_TEST.md",
     "base_revision": "315d25e4b3aa33377bfadd47209fbab327c804a3",
-    "candidate_revision": null
+    "candidate_revision": "de5acfe9992bbb35330a62e34a50e0b42cabaa33"
   },
   "purpose": "Independent descriptive four-cell secondary analysis of the 2024 ATLAS OmniFold Z+jets event-weight release.",
-  "objective": "Complete workflow migration and comprehensive KTI evidence review; prepare presentation readiness before making final slides.",
+  "objective": "Continue the source-to-claim author-manuscript review; prepare final KTI presentation only after the manuscript and actual brief are ready.",
   "selected_manuscript": {
     "filename": "ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx",
     "sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
@@ -46,9 +46,9 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     "G15": "NO-GO"
   },
   "next_action": {
-    "id": "M7-M9",
-    "title": "Publish and verify the migration candidate, test independent fresh-context recovery, and publish the final checkpoint before resuming W4 evidence review",
-    "issue_url": null
+    "id": "W4-DOCX",
+    "title": "Recover and verify the selected author DOCX (issue 8), then audit its paragraphs, citations, equations, tables and figures against the completed evidence map (issue 9)",
+    "issue_url": "https://github.com/DoorBlox/atlas-omnifold-research/issues/8"
   },
   "blockers": [
     {
@@ -111,30 +111,17 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     {
       "label": "Detailed scientific and reproducibility review",
       "path": "docs/reviews/2026-12-02/SCIENTIFIC_REVIEW.md"
-    }
-  ],
-  "ownership": [
-    {
-      "task": "Integration, documentation and publication",
-      "agent": "integrator",
-      "paths": [
-        "docs",
-        "plans",
-        "manuscripts/README.md",
-        "AGENTS.md",
-        "README.md",
-        ".github/workflows/research-docs-integrity.yml"
-      ]
     },
     {
-      "task": "Continuity adapter and negative tests",
-      "agent": "workflow-adapter",
-      "paths": [
-        "scripts/project_workflow.py",
-        "tests/test_project_workflow.py"
-      ]
+      "label": "Released claim/evidence map",
+      "path": "docs/reviews/2026-12-02/CLAIM_EVIDENCE_MAP.md"
+    },
+    {
+      "label": "Primary metadata audit of all 14 DOI seeds",
+      "path": "docs/reviews/2026-12-02/BIBLIOGRAPHY_METADATA_AUDIT.md"
     }
   ],
+  "ownership": [],
   "links": {
     "knowledge_index": "docs/KNOWLEDGE_INDEX.md",
     "authorizations": "docs/AUTHORIZATIONS.md",
@@ -148,6 +135,8 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
 <!-- project-workflow-state:end -->
 
 ## Interpretation and authority
+
+`ready` describes the resumable workflow checkpoint. The actual manuscript, external decisions and final presentation remain unfinished as recorded below.
 
 The selected manuscript is `ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx`, expected SHA-256 `e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62`. This identity is historical; the actual selected DOCX bytes have not been recovered in this session. The owner authorized its public GitHub placement on 2 December 2026, recorded in [AUTHORIZATIONS](AUTHORIZATIONS.md), but no upload has occurred. The older accessible Google Doc and assistant v0.6 are historical alternatives, not substitutes.
 

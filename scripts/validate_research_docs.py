@@ -32,6 +32,10 @@ ACTIVE = [
     "plans/WORKFLOW_MIGRATION_2026-12-02.md", "manuscripts/README.md",
     "docs/reviews/2026-12-02/SCIENTIFIC_REVIEW.md",
     "docs/reviews/2026-12-02/KTI_SOURCE_REVIEW.md",
+    "docs/reviews/2026-12-02/CLAIM_EVIDENCE_MAP.md",
+    "docs/reviews/2026-12-02/BIBLIOGRAPHY_METADATA_AUDIT.md",
+    "docs/migrations/2026-12-02/RECOVERY_TEST.md",
+    "docs/migrations/2026-12-02/RECOVERY_REPORT.md",
 ]
 REQUIRED_HISTORY = [
     "docs/HANDOFF_HISTORY.md",

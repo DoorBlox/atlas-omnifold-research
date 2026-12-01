@@ -68,3 +68,6 @@ The research accumulated many append-only phase-7 reports during debugging. **Th
 - [Scientific and reproducibility review](reviews/2026-12-02/SCIENTIFIC_REVIEW.md), including numerical checks, interpretation and figure findings.
 - [Public-safe KTI source review](reviews/2026-12-02/KTI_SOURCE_REVIEW.md), with missing-input dependencies and presentation prerequisites.
 - [Machine-readable independent checks](reviews/2026-12-02/scientific_independent_checks.json) and [test/environment summary](reviews/2026-12-02/validation_summary.json).
+
+- [Released claim/evidence map](reviews/2026-12-02/CLAIM_EVIDENCE_MAP.md) and [14-entry primary-source metadata audit](reviews/2026-12-02/BIBLIOGRAPHY_METADATA_AUDIT.md).
+- [No-history recovery test](migrations/2026-12-02/RECOVERY_TEST.md) with [raw response](migrations/2026-12-02/RECOVERY_REPORT.md).

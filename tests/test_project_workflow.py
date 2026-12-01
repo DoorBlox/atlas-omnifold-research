@@ -80,7 +80,7 @@ def project(tmp_path, monkeypatch):
          "checked_at": "2026-12-02", "locators": [{"kind": "url", "url": "https://docs.google.com/document/d/EXAMPLE/edit"}],
          "limitations": ["Authorized account required; original bytes are not public"]},
     ]}
-    for relative in ["AGENTS.md", "README.md", "requirements.txt", *state["links"].values(),
+    for relative in ["AGENTS.md", "README.md", workflow.CUSTODY_README, "requirements.txt", *state["links"].values(),
                      state["migration"]["blueprint"], state["migration"]["preservation"], state["migration"]["receipt"],
                      "results/four-cell-v1/manifest.json"]:
         write(root, relative)
@@ -247,10 +247,11 @@ def test_private_history_can_point_to_explicit_public_metadata(project):
     workflow.validate(root, legacy=False)
 
 
-def test_recovery_requires_its_advertised_authority_entrypoint(project):
+@pytest.mark.parametrize("relative", ["AGENTS.md", "manuscripts/README.md"])
+def test_recovery_requires_its_advertised_authority_entrypoint(project, relative):
     root, _, _ = project
-    (root / "AGENTS.md").unlink()
-    with pytest.raises(workflow.Invalid, match="Missing file: AGENTS"):
+    (root / relative).unlink()
+    with pytest.raises(workflow.Invalid, match="Missing file:"):
         workflow.validate(root, legacy=False)
 
 
@@ -303,6 +304,10 @@ def test_bundle_roundtrip_keeps_access_limits_but_excludes_unapproved_material(p
     write(root, "docs/untracked_school_source.txt", "private import inside an otherwise public directory")
     write(root, ".env", "TEST_SECRET=not-real")
     write(root, "manuscripts/unregistered.docx", b"not registered")
+    write(root, "manuscripts/unrelated.md", "Not the authorized custody README")
+    # Even indexed files under manuscripts/ require the exact custody or DOCX exception.
+    for relative in ("manuscripts/unregistered.docx", "manuscripts/unrelated.md"):
+        workflow.indexed_files(root)[relative] = workflow.git_blob((root / relative).read_bytes())
     output = tmp_path / "recovery.zip"
     workflow.bundle(root, output)
     assert workflow.check_bundle(output) > 5
@@ -312,6 +317,8 @@ def test_bundle_roundtrip_keeps_access_limits_but_excludes_unapproved_material(p
         assert "docs/untracked_school_source.txt" not in archive.namelist()
         assert ".env" not in archive.namelist()
         assert "manuscripts/unregistered.docx" not in archive.namelist()
+        assert "manuscripts/unrelated.md" not in archive.namelist()
+        assert archive.read("manuscripts/README.md") == (root / "manuscripts/README.md").read_bytes()
         manifest = json.loads(archive.read("MANIFEST.json"))
         limits = {item["id"]: item for item in manifest["source_limitations"]}
         assert limits["manuscript-current"]["access_status"] == "missing"
@@ -339,7 +346,7 @@ def rewrite_zip(source: Path, target: Path, change) -> None:
                 archive.writestr(info, data)
 
 
-@pytest.mark.parametrize("mode", ["tamper", "duplicate", "traversal", "absolute", "symlink", "undeclared", "authority"])
+@pytest.mark.parametrize("mode", ["tamper", "duplicate", "traversal", "absolute", "symlink", "undeclared", "authority", "custody"])
 def test_recovery_rejects_corruption_and_unsafe_archives(project, tmp_path, mode):
     root, _, _ = project
     original, changed = tmp_path / "good.zip", tmp_path / "bad.zip"
@@ -358,12 +365,13 @@ def test_recovery_rejects_corruption_and_unsafe_archives(project, tmp_path, mode
             info.external_attr = (stat.S_IFLNK | 0o777) << 16
         elif mode == "undeclared":
             entries.append((zipfile.ZipInfo("docs/undeclared.md"), b"x"))
-        elif mode == "authority":
-            entries = [(i, b) for i, b in entries if i.filename != "AGENTS.md"]
+        elif mode in {"authority", "custody"}:
+            omitted = "AGENTS.md" if mode == "authority" else "manuscripts/README.md"
+            entries = [(i, b) for i, b in entries if i.filename != omitted]
             mindex = next(i for i, (record, _) in enumerate(entries) if record.filename == "MANIFEST.json")
             minfo, mbytes = entries[mindex]
             manifest = json.loads(mbytes)
-            manifest["files"].pop("AGENTS.md")
+            manifest["files"].pop(omitted)
             entries[mindex] = (minfo, json.dumps(manifest).encode())
         return entries
 

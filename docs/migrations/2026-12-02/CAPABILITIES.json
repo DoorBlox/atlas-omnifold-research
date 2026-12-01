@@ -16,9 +16,14 @@
     {
       "operation": "repository publication",
       "desired": "Focused branch/PR with verified merge",
-      "applied": "Focused prerequisite PR #11 published, both exact-head workflows passed, merged and read back; migration candidate next",
-      "verified": "supported",
-      "evidence": "https://github.com/DoorBlox/atlas-omnifold-research/pull/11"
+      "applied": "PR #11 verified and merged; PR #12 published candidate de5acfe9992bbb35330a62e34a50e0b42cabaa33 with both workflows successful; final checkpoint follows completed recovery acceptance",
+      "verified": "candidate publication/CI and independent recovery verified; final containing-head CI/merge evidence is read from PR #12",
+      "evidence": [
+        "https://github.com/DoorBlox/atlas-omnifold-research/pull/11",
+        "https://github.com/DoorBlox/atlas-omnifold-research/pull/12",
+        "https://github.com/DoorBlox/atlas-omnifold-research/actions/runs/46705126440",
+        "https://github.com/DoorBlox/atlas-omnifold-research/actions/runs/46705126400"
+      ]
     },
     {
       "operation": "issues",
@@ -99,9 +104,18 @@
     {
       "operation": "automation",
       "desired": "Event-driven CI and recovery artifact only",
-      "applied": "Existing workflows retained; docs workflow extended in candidate",
-      "verified": "pending candidate CI",
-      "limitation": "No unattended conversational work or new scheduler configured"
+      "applied": "Existing scientific workflows retained; docs workflow adds adapter checks and recovery artifact",
+      "verified": "Candidate docs/science CI success; recovery artifact 15519010058 read back, nonexpired, bound to candidate head",
+      "limitation": "No unattended conversational work or new scheduler configured",
+      "evidence": "https://github.com/DoorBlox/atlas-omnifold-research/actions/runs/46705126440"
+    },
+    {
+      "operation": "fresh-context recovery",
+      "desired": "Resume from published project authority without inherited conversation",
+      "applied": "New fork_turns none reader at de5acfe9992bbb35330a62e34a50e0b42cabaa33",
+      "verified": "PASS; 16 pinned files plus live main/PR/issues/CI",
+      "evidence": "RECOVERY_TEST.md",
+      "limitation": "Separate published-bundle audit identified a custody README omission; final narrow correction includes it and adds regression coverage."
     }
   ]
 }

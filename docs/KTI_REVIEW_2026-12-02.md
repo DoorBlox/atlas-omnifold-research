@@ -1,6 +1,6 @@
 # KTI evidence review — 2 December 2026
 
-Status: evidence review in progress; this public record contains public-repository findings and access limitations only. Detailed private school-source observations stay with the owner. It is not a peer-review report on an unseen manuscript, an adviser decision or a journal-ready certificate.
+Status: available public/source evidence reviewed; current-manuscript review remains source-dependent; this public record contains public-repository findings and access limitations only. Detailed private school-source observations stay with the owner. It is not a peer-review report on an unseen manuscript, an adviser decision or a journal-ready certificate.
 
 ## Current findings
 
@@ -23,10 +23,14 @@ Status: evidence review in progress; this public record contains public-reposito
 
 G5 PROVISIONAL; G8 UNVERIFIED; G11 one known-target case; G12 UNVERIFIED; G15 NO-GO. The current data support a descriptive secondary analysis and conditional sensitivity assessment. Exact reference-list checks, actual manuscript peer review, venue-specific finalization and declarations require their real sources. Selected reviewer/drafting/finalization procedures cannot manufacture missing evidence or human approval.
 
-This report will be completed with exact local/remote evidence in the final migration receipt. [Current state](CURRENT_STATE.md) · [source catalog](SOURCES.json) · [presentation readiness](PRESENTATION_READINESS.md).
+Exact local/remote verification and recovery evidence is recorded in the [migration receipt](migrations/2026-12-02/RECEIPT.md). [Current state](CURRENT_STATE.md) · [source catalog](SOURCES.json) · [presentation readiness](PRESENTATION_READINESS.md).
 
 ## Completed review evidence
 
 - [Detailed scientific/reproducibility review](reviews/2026-12-02/SCIENTIFIC_REVIEW.md) and [machine-readable checks](reviews/2026-12-02/scientific_independent_checks.json).
 - [Public-safe KTI source review](reviews/2026-12-02/KTI_SOURCE_REVIEW.md): supplied school guidance and author-relevant historical sources were reviewed; manuscript-specific compliance remains unverified.
 - [Test and environment record](reviews/2026-12-02/validation_summary.json) and [exact regeneration difference](reviews/2026-12-02/release_regeneration_diff.json).
+
+- [Released claim/evidence map](reviews/2026-12-02/CLAIM_EVIDENCE_MAP.md) connects both research questions, comparator/formula claims, all five tables and all four figures. The actual manuscript citation audit still requires the selected file.
+
+- [Primary-source bibliography metadata audit](reviews/2026-12-02/BIBLIOGRAPHY_METADATA_AUDIT.md) verifies all 14 DOI identities and records title/year distinctions. Actual manuscript citation support and reference-manager checks remain open.

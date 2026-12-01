@@ -29,3 +29,7 @@ Read [AGENTS](../AGENTS.md), [handoff](../CHATGPT_HANDOFF.md), [CURRENT_STATE](.
 ## Prerequisite verification
 
 The separately evidenced roundoff comparison correction was merged in [PR #11](https://github.com/DoorBlox/atlas-omnifold-research/pull/11) after both exact-head workflows passed. Migration baseline is now `315d25e4b3aa33377bfadd47209fbab327c804a3` (142 paths, 89 protected files); the discovery inventory and correction rationale remain in the preservation map.
+
+## Accepted recovery and final checkpoint
+
+The published candidate `de5acfe9992bbb35330a62e34a50e0b42cabaa33` passed both exact-head workflows and the [independent no-history recovery test](../docs/migrations/2026-12-02/RECOVERY_TEST.md). A separate fresh checkout verified bytes and exposed one custody-README bundle omission; the narrow correction is covered by 35 workflow regression cases and corrected-bundle validation. The final checkpoint clears ownership, records completed acceptance and resumes W4-DOCX. [PR #12](https://github.com/DoorBlox/atlas-omnifold-research/pull/12) supplies final containing-head CI and merge evidence; [receipt](../docs/migrations/2026-12-02/RECEIPT.md) records the exact tested candidate without a self-hash loop.

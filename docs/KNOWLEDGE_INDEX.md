@@ -22,3 +22,7 @@ The original source hierarchy remains: original public dataset/verified moments 
 ## Review evidence from 2 December 2026
 
 [Scientific and reproducibility review](reviews/2026-12-02/SCIENTIFIC_REVIEW.md), [KTI source/readiness review](reviews/2026-12-02/KTI_SOURCE_REVIEW.md), and [independent calculations](reviews/2026-12-02/scientific_independent_checks.json). These record the checks actually performed and the source-dependent work still open.
+
+For manuscript or slide review, start with the [released claim/evidence map](reviews/2026-12-02/CLAIM_EVIDENCE_MAP.md), then bind actual text to its sources.
+
+For references, use the [14-entry primary metadata audit](reviews/2026-12-02/BIBLIOGRAPHY_METADATA_AUDIT.md) alongside the unchanged DOI seeds; it is not a current-manuscript citation audit.
