@@ -5,7 +5,7 @@
 **Status:** Adopted project working direction for the *descriptive* KTI; independent scientific/adviser and publication review pending.  
 **Canonical public-facing title:** **A Reproducible Four-Cell Analysis of Leading Charged-Jet Mass and Track Multiplicity in ATLAS 2024 OmniFold Z+Jets Data**.  
 **Project:** [DoorBlox/atlas-omnifold-research](https://github.com/DoorBlox/atlas-omnifold-research).  
-**Living school document:** [79_Muhammad Wahid Hisyam, RESEARCH PLAN / IMRAD / ARTICLE tabs](https://docs.google.com/document/d/1rTafCdT6ESCpH43HtrssArHpiUzVEhoYABzwQJewQ00/edit).
+**Living school document:** private school working document (source locator withheld).
 **Manuscript progress update (8 Nov 2026):** Full standalone Word draft achieved (202-word abstract, 3 tables, 4 figures, 14 references); **not yet final or copied to the Google Doc**. Read [the manuscript checkpoint](../docs/KTI_MANUSCRIPT_DRAFT_CHECKPOINT_2026_11_08.md) for file SHA-256, remaining audit, and manuscript-versus-ARTICLE distinction.
 
 ## 1. Binding scope decision and change rationale
@@ -78,7 +78,7 @@ Each work unit is self-contained enough for a new session; no new raw extraction
 
 ### B01 — Reconcile the four-tab school Google Doc [DONE FOR WORKING DRAFT; ADVISER REVIEW PENDING]
 - **Goal:** RESEARCH PLAN, TIMELINE, IMRAD, ARTICLE, and journal/reading tabs all describe *one* descriptive study without internal gate jargon in publishable prose.
-- **Prerequisites:** B00. **Affected interface:** [school Google Doc](https://docs.google.com/document/d/1rTafCdT6ESCpH43HtrssArHpiUzVEhoYABzwQJewQ00/edit) (tab IDs RESEARCH PLAN t.0; JOURNALS t.o0j30s19884j; IMRAD t.eh0d0wgxdlkt; ARTICLE t.ehvbmc6f60r1).
+- **Prerequisites:** B00. **Affected interface:** private school working document (source locator withheld) (private tab identifiers withheld).
 - **Implementation:** preserve template questions/tables and historical context; replace 12 plan answer cells; correct September/October attribution (source extractions were **7–8 November**, not October); update November status and next actions; add plain-language limitations, publishability assessment and source hierarchy; add a specific IMRAD outline; remove G-code jargon from article-facing text; mark journal fees/indexing provisional.
 - **Acceptance/evidence:** read back all four tabs; title/RQ/objective/method/limits agree; original table dimensions and template instructions preserved; exact source numbers and references consistent; no false acceptance/closure claim.
 - **8 Nov readback:** RESEARCH PLAN retained the original 13×4 and 4×3 tables, with two RQs and two matched objectives; IMRAD uses the same 17-word title; ARTICLE has a 154-word abstract, five keywords, four source-backed figure links, plain-language limitations and no internal G-code labels; journal candidates are explicitly unverified. References, actual embedded figures, final page layout and adviser approval remain pending.
@@ -193,3 +193,6 @@ Each work unit is self-contained enough for a new session; no new raw extraction
 - Google Doc **RESEARCH PLAN** Table A (13×4) now gives direct numbered answers to the template guiding questions in all twelve rows; Table B remains 4×3 and records the November audits as finished. **TARGET JOURNALS AND READING SOURCES** section B now has 12 candidate citations each with an original idea, in-text citation, and APA-style source identity; exact Zotero-generated APA output is still pending. **ARTICLE tab was not edited during this audit** by explicit user instruction.
 - Current permitted research claim: transparent and reproducible secondary-data application and an **assumption-conditional** source/correlation sensitivity exercise. No first-ever 2D ATLAS result, new detector measurement, official 2D covariance approval, validated physical coverage, calibrated real-data generator p-value or external-journal acceptance.
 
+
+
+Privacy maintenance, 2026-12-02: private source locators and tab identifiers were removed from this historical record. Its substantive research decisions and historical execution claims are unchanged; retrieve private sources only through an owner-authorized route.

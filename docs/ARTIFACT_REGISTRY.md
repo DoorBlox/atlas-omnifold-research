@@ -1,6 +1,6 @@
 # Research artifacts: identity, custody and recovery
 
-**Custody checked 2 December 2026; prior content/hash inspections remain historical.** This manifest records **file identities**, not file contents. A SHA-256 hash cannot reconstruct a missing document. The owner now explicitly permits public GitHub placement of the selected manuscript; [AUTHORIZATIONS](AUTHORIZATIONS.md) records that narrow grant. Its actual bytes are missing, so publication and current-file review remain blocked on [issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8).
+**Custody checked 2 December 2026 after the completed migration checkpoint.** The actual author attachment exactly matches the selected historical SHA-256. The byte-exact original is now registered below; a focused reviewed derivative is kept separately. [AUTHORIZATIONS](AUTHORIZATIONS.md) records the public-manuscript scope, and the [review verification record](reviews/2026-12-02-manuscript/verification.json) distinguishes local preparation from actual remote checks. A hash alone still cannot reconstruct any unavailable historical file.
 
 ## Chosen manuscript
 
@@ -9,10 +9,22 @@
 | **Current, author-selected DOCX** | `ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx` |
 | SHA-256 | `e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62` |
 | Origin | Author rewrote the manuscript; localized scientific checking followed; mathematical notation converted to formatted editable Word equations |
-| Contents checked | 3 numerical tables, 4 embedded scientific figures, 14 reference entries; 12-page earlier render inspection |
-| Storage | Historically a prior conversation attachment; actual selected bytes **not available in this session and not in GitHub**. Public placement is authorized once recovered and verified; [manuscript custody](../manuscripts/README.md). The older accessible school Google Doc is not a substitute. |
-| Review | Author-chosen draft; existing journal-style review was assistant-generated. Actual adviser/external venue-level review remains outstanding. |
+| Contents checked | 550,867 bytes; 112 top-level paragraphs; 3 numerical tables; 4 embedded PNG figures; 14 references; 1 native OMML equation, other equations editable formatted Word text; original renders to 12 pages |
+| Storage | [Registered byte-exact original](../manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx). The received filename ended in `(1)` but its bytes match the selected identity. [Custody and publication evidence](../manuscripts/README.md). The older school Google Doc is not a substitute. |
+| Review | Actual-file scientific and citation audits completed; [review records](reviews/2026-12-02-manuscript/README.md). A separately identified candidate is proposed; author/adviser acceptance and external venue-level review remain outstanding. |
 | Related numerical release | [`results/four-cell-v1/`](../results/four-cell-v1/README.md) |
+
+## Reviewed candidate, separate from the selected original
+
+| Item | Value |
+| --- | --- |
+| Candidate | `manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx` |
+| Status | Prepared for author/adviser review; not an accepted replacement |
+| Parent | Exact selected original, SHA-256 `e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62` |
+| Candidate SHA-256 and verification | `07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6`; 555,652 bytes; all 13 rendered pages passed visual review. See [verification](reviews/2026-12-02-manuscript/verification.json) for completed checks and actual remote evidence |
+| Changes | [Edit ledger](reviews/2026-12-02-manuscript/EDIT_LEDGER.md): focused source/uncertainty wording, complete boundary conventions, current reproducibility bookkeeping and Figure 2 clipping correction; frozen numbers remain unchanged |
+| Evidence | [Scientific audit](reviews/2026-12-02-manuscript/SCIENTIFIC_AUDIT.md), [citation audit](reviews/2026-12-02-manuscript/CITATION_AUDIT.md) and [checkpoint](reviews/2026-12-02-manuscript/README.md) |
+| Recovery | Candidate binary is outside the recovery-ZIP allowlist; retrieve it from its verified GitHub revision. Bundle includes the exact selected original, public reports and revision recipe. |
 
 ## Earlier snapshots (retained)
 
@@ -28,10 +40,10 @@ The 2024 primary source, source-code provenance and numerical release remain in 
 
 ## Private backup and recovery
 
-Historical records identify a **private ZIP backup** containing the selected DOCX, prior drafts and reviews. Those bytes were not available for this migration and download success cannot be assumed. **The ZIP is not published in GitHub and is outside the selected-manuscript publication grant.** Recover the exact DOCX from the owner or an independently authorized source; [SOURCES.json](SOURCES.json) distinguishes identity metadata from actual availability.
+Historical records identify a **private ZIP backup** containing the selected DOCX, prior drafts and reviews. Those bytes were not available for this migration and download success cannot be assumed. **The ZIP is not published in GitHub and is outside the selected-manuscript publication grant.** The selected original was subsequently recovered as an individual attachment; the wider private backup remains outside the grant. [SOURCES.json](SOURCES.json) distinguishes the recovered source from unavailable historical archives.
 
-On resumption, locate the file and compare the SHA-256. If missing, request the author's private copy; never substitute v0.6 or the Google Doc ARTICLE tab without a version comparison. New edits get a new filename, a new hash and a section/figure/citation change log.
+On resumption, retrieve the registered original at the same verified repository revision and compare its SHA-256. Recover a revision by its separate registered identity; never substitute v0.6 or the Google Doc ARTICLE tab. New edits get a new filename, a new hash and a section/figure/citation change log.
 
 ## School working document
 
-[Four-tab Google Doc](https://docs.google.com/document/d/1rTafCdT6ESCpH43HtrssArHpiUzVEhoYABzwQJewQ00/edit): RESEARCH PLAN tab updated; TARGET JOURNALS, IMRAD and ARTICLE are earlier text snapshots. Synchronization with the chosen DOCX requires a separate explicit request and a content diff.
+Historical school working documents were inspected privately. They are earlier working material, not substitutes for the selected DOCX. Exact private routes remain in owner-provided context. Synchronization requires a separate explicit request and a content diff.

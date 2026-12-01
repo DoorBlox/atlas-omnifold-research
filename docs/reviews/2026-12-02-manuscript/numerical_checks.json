@@ -1,0 +1,563 @@
+{
+  "source_sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
+  "repository_revision": "b7551bfae7e2c17b87a78bd1ece25007f3a58618",
+  "frozen_payload_hashes": {
+    "MANUSCRIPT_RESULTS.md": true,
+    "README.md": true,
+    "checks.json": true,
+    "figures/fig1_joint_shapes.svg": true,
+    "figures/fig2_cell_and_marginal_differences.svg": true,
+    "figures/fig3_joint_source_variance.svg": true,
+    "figures/fig4_correlation_sensitivity.svg": true,
+    "results.json": true,
+    "tables/covariance_matrix.csv": true,
+    "tables/joint_cells.csv": true,
+    "tables/marginal_association.csv": true,
+    "tables/scenario_sensitivity.csv": true,
+    "tables/source_variance.csv": true
+  },
+  "word_table_numeric_cells": [
+    {
+      "table": 1,
+      "row": "real-LL",
+      "field": "measurement_fraction",
+      "expected": "0.428715",
+      "actual": "0.428715",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "real-LL",
+      "field": "reference_fraction",
+      "expected": "0.434163",
+      "actual": "0.434163",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "real-LL",
+      "field": "delta_percentage_points",
+      "expected": "-0.5447",
+      "actual": "-0.5447",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "real-LH",
+      "field": "measurement_fraction",
+      "expected": "0.074963",
+      "actual": "0.074963",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "real-LH",
+      "field": "reference_fraction",
+      "expected": "0.065836",
+      "actual": "0.065836",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "real-LH",
+      "field": "delta_percentage_points",
+      "expected": "0.9127",
+      "actual": "0.9127",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "real-HL",
+      "field": "measurement_fraction",
+      "expected": "0.132753",
+      "actual": "0.132753",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "real-HL",
+      "field": "reference_fraction",
+      "expected": "0.141996",
+      "actual": "0.141996",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "real-HL",
+      "field": "delta_percentage_points",
+      "expected": "-0.9243",
+      "actual": "-0.9243",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "real-HH",
+      "field": "measurement_fraction",
+      "expected": "0.363569",
+      "actual": "0.363569",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "real-HH",
+      "field": "reference_fraction",
+      "expected": "0.358006",
+      "actual": "0.358006",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "real-HH",
+      "field": "delta_percentage_points",
+      "expected": "0.5563",
+      "actual": "0.5563",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-LL",
+      "field": "measurement_fraction",
+      "expected": "0.436624",
+      "actual": "0.436624",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-LL",
+      "field": "reference_fraction",
+      "expected": "0.448999",
+      "actual": "0.448999",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-LL",
+      "field": "delta_percentage_points",
+      "expected": "-1.2376",
+      "actual": "-1.2376",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-LH",
+      "field": "measurement_fraction",
+      "expected": "0.072535",
+      "actual": "0.072535",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-LH",
+      "field": "reference_fraction",
+      "expected": "0.083135",
+      "actual": "0.083135",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-LH",
+      "field": "delta_percentage_points",
+      "expected": "-1.0600",
+      "actual": "-1.0600",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-HL",
+      "field": "measurement_fraction",
+      "expected": "0.120095",
+      "actual": "0.120095",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-HL",
+      "field": "reference_fraction",
+      "expected": "0.109683",
+      "actual": "0.109683",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-HL",
+      "field": "delta_percentage_points",
+      "expected": "1.0412",
+      "actual": "1.0412",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-HH",
+      "field": "measurement_fraction",
+      "expected": "0.370746",
+      "actual": "0.370746",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-HH",
+      "field": "reference_fraction",
+      "expected": "0.358182",
+      "actual": "0.358182",
+      "pass": true
+    },
+    {
+      "table": 1,
+      "row": "pseudo-HH",
+      "field": "delta_percentage_points",
+      "expected": "1.2564",
+      "actual": "1.2564",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-mass_low",
+      "field": "measurement_value",
+      "expected": "0.503679",
+      "actual": "0.503679",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-mass_low",
+      "field": "reference_value",
+      "expected": "0.499999",
+      "actual": "0.499999",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-mass_low",
+      "field": "difference",
+      "expected": "0.003680",
+      "actual": "0.003680",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-mass_low",
+      "field": "conditional_standard_error_full_full",
+      "expected": "0.018401",
+      "actual": "0.018401",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-multiplicity_low",
+      "field": "measurement_value",
+      "expected": "0.561468",
+      "actual": "0.561468",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-multiplicity_low",
+      "field": "reference_value",
+      "expected": "0.576158",
+      "actual": "0.576158",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-multiplicity_low",
+      "field": "difference",
+      "expected": "-0.014690",
+      "actual": "-0.014690",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-multiplicity_low",
+      "field": "conditional_standard_error_full_full",
+      "expected": "0.011648",
+      "actual": "0.011648",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-joint_log_odds",
+      "field": "measurement_value",
+      "expected": "2.751272",
+      "actual": "2.751272",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-joint_log_odds",
+      "field": "reference_value",
+      "expected": "2.811005",
+      "actual": "2.811005",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-joint_log_odds",
+      "field": "difference",
+      "expected": "-0.059733",
+      "actual": "-0.059733",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "real-joint_log_odds",
+      "field": "conditional_standard_error_full_full",
+      "expected": "0.092321",
+      "actual": "0.092321",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-mass_low",
+      "field": "measurement_value",
+      "expected": "0.509159",
+      "actual": "0.509159",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-mass_low",
+      "field": "reference_value",
+      "expected": "0.532135",
+      "actual": "0.532135",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-mass_low",
+      "field": "difference",
+      "expected": "-0.022976",
+      "actual": "-0.022976",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-mass_low",
+      "field": "conditional_standard_error_full_full",
+      "expected": "0.019862",
+      "actual": "0.019862",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-multiplicity_low",
+      "field": "measurement_value",
+      "expected": "0.556719",
+      "actual": "0.556719",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-multiplicity_low",
+      "field": "reference_value",
+      "expected": "0.558682",
+      "actual": "0.558682",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-multiplicity_low",
+      "field": "difference",
+      "expected": "-0.001964",
+      "actual": "-0.001964",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-multiplicity_low",
+      "field": "conditional_standard_error_full_full",
+      "expected": "0.008434",
+      "actual": "0.008434",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-joint_log_odds",
+      "field": "measurement_value",
+      "expected": "2.922239",
+      "actual": "2.922239",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-joint_log_odds",
+      "field": "reference_value",
+      "expected": "2.870003",
+      "actual": "2.870003",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-joint_log_odds",
+      "field": "difference",
+      "expected": "0.052236",
+      "actual": "0.052236",
+      "pass": true
+    },
+    {
+      "table": 2,
+      "row": "pseudo-joint_log_odds",
+      "field": "conditional_standard_error_full_full",
+      "expected": "0.056651",
+      "actual": "0.056651",
+      "pass": true
+    },
+    {
+      "table": 3,
+      "row": "real-both_fully_correlated",
+      "field": "conditional_standard_error",
+      "expected": "0.092321",
+      "actual": "0.092321",
+      "pass": true
+    },
+    {
+      "table": 3,
+      "row": "pseudo-both_fully_correlated",
+      "field": "conditional_standard_error",
+      "expected": "0.056651",
+      "actual": "0.056651",
+      "pass": true
+    },
+    {
+      "table": 3,
+      "row": "real-dd_decorrelated_sherpa_correlated",
+      "field": "conditional_standard_error",
+      "expected": "0.106422",
+      "actual": "0.106422",
+      "pass": true
+    },
+    {
+      "table": 3,
+      "row": "pseudo-dd_decorrelated_sherpa_correlated",
+      "field": "conditional_standard_error",
+      "expected": "0.078706",
+      "actual": "0.078706",
+      "pass": true
+    },
+    {
+      "table": 3,
+      "row": "real-dd_correlated_sherpa_decorrelated",
+      "field": "conditional_standard_error",
+      "expected": "0.136904",
+      "actual": "0.136904",
+      "pass": true
+    },
+    {
+      "table": 3,
+      "row": "pseudo-dd_correlated_sherpa_decorrelated",
+      "field": "conditional_standard_error",
+      "expected": "0.098738",
+      "actual": "0.098738",
+      "pass": true
+    },
+    {
+      "table": 3,
+      "row": "real-both_four_bin_decorrelated",
+      "field": "conditional_standard_error",
+      "expected": "0.146783",
+      "actual": "0.146783",
+      "pass": true
+    },
+    {
+      "table": 3,
+      "row": "pseudo-both_four_bin_decorrelated",
+      "field": "conditional_standard_error",
+      "expected": "0.112847",
+      "actual": "0.112847",
+      "pass": true
+    }
+  ],
+  "table_numeric_pass_count": 56,
+  "table_numeric_total": 56,
+  "P064_variance_share_checks": [
+    {
+      "sample": "real",
+      "observable": "mass_low",
+      "source": "dd_unfolding",
+      "quoted": 31.5,
+      "actual_percent": 31.50981769190666,
+      "pass": true
+    },
+    {
+      "sample": "real",
+      "observable": "mass_low",
+      "source": "sherpa_hidden_variable",
+      "quoted": 27.3,
+      "actual_percent": 27.318146520721655,
+      "pass": true
+    },
+    {
+      "sample": "real",
+      "observable": "mass_low",
+      "source": "trackEffMain",
+      "quoted": 24.4,
+      "actual_percent": 24.41693202026952,
+      "pass": true
+    },
+    {
+      "sample": "real",
+      "observable": "multiplicity_low",
+      "source": "trackEffMain",
+      "quoted": 34.7,
+      "actual_percent": 34.715606066156255,
+      "pass": true
+    },
+    {
+      "sample": "real",
+      "observable": "multiplicity_low",
+      "source": "sherpa_hidden_variable",
+      "quoted": 22.9,
+      "actual_percent": 22.86396435256803,
+      "pass": true
+    },
+    {
+      "sample": "real",
+      "observable": "joint_log_odds",
+      "source": "sherpa_hidden_variable",
+      "quoted": 96.02,
+      "actual_percent": 96.02157134457376,
+      "pass": true
+    },
+    {
+      "sample": "pseudo",
+      "observable": "joint_log_odds",
+      "source": "sherpa_hidden_variable",
+      "quoted": 87.85,
+      "actual_percent": 87.85178466180663,
+      "pass": true
+    }
+  ],
+  "association_independent_recalculation": {
+    "real": {
+      "D_unfolded": 0.14591578465227484,
+      "D_reference": 0.14608430076338946,
+      "delta_D": -0.00016851611111462494,
+      "delta_L": -0.059733477578380434,
+      "delta_L_marginal_step": -0.05535637180734376,
+      "delta_L_D_step": -0.004377105771036671,
+      "intermediate_cells": [
+        0.428883732477765,
+        0.0747949287076198,
+        0.13258423014908116,
+        0.363737108665534
+      ]
+    },
+    "pseudo": {
+      "D_unfolded": 0.15316560053118894,
+      "D_reference": 0.15170522373525935,
+      "delta_D": 0.0014603767959295855,
+      "delta_L": 0.0522361447975217,
+      "delta_L_marginal_step": 0.012918789940997044,
+      "delta_L_D_step": 0.039317354856524656,
+      "intermediate_cells": [
+        0.4351635722835775,
+        0.07399548948142298,
+        0.12155508370127222,
+        0.3692858545337273
+      ]
+    }
+  },
+  "visual_figure_issue": {
+    "figure": 2,
+    "issue": "Pseudodata mass-low bar -2.2975660813095877 percentage points clipped at axis lower bound -2.0; numeric label -2.30 lies below frame."
+  }
+}

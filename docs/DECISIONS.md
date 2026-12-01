@@ -21,5 +21,16 @@ All changes to these decisions require a dated reason, evidence, human authoriza
 
 - **Owner instruction:** migrate using the current Project Workflow kit, complete reversible work through verified publication/merge, preserve substantive evidence/protections and analyze the whole KTI before the final presentation. Source/scope: [AUTHORIZATIONS](AUTHORIZATIONS.md).
 - **Implementation decision:** retain this repository’s effective canonical layout; store one structured current checkpoint in CURRENT_STATE and generate the handoff. Add equivalent source, preservation, capability and recovery checks; do not create competing .continuity state. [Adapter rationale](WORKFLOW_ADAPTER.md).
-- **Owner authorization:** public placement of the actual selected manuscript is permitted. **Observation:** actual selected bytes remain missing; older author school text cannot substitute. [Issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8).
+- **Owner authorization:** public placement of the actual selected manuscript is permitted. **Observation at the earlier migration checkpoint:** actual selected bytes were missing; older author school text could not substitute. The later recovery entry below records the newly supplied source. [Issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8).
 - **Unresolved evidence:** DOI seed header/later-document lineage disagrees; keep identifiers and classify the conflict. Scientific gate states are unchanged by this workflow migration.
+
+## 2 December 2026 — recovered manuscript continuation
+
+- **Owner continuation:** review the actual selected manuscript, continue issues 8 and 9, publish verified checkpoints within the existing grants, and do not make the final presentation first. The selected-manuscript review-derivative scope is recorded in [AUTHORIZATIONS](AUTHORIZATIONS.md).
+- **Observed identity:** the actual attachment exactly matches the historical selected SHA-256. Preserve it byte-for-byte at its registered path; the older v0.6 and Google Doc remain historical.
+- **Revision decision:** use a separately named review candidate and an explicit edit ledger. It is not an accepted replacement; author/adviser acceptance remains unresolved.
+- **Scientific decision:** retain all frozen numerical values and gates. Clarify exact helper attribution, threshold ties and the implemented NN covariance convention versus ATLAS median weights; correct only the derivative Figure 2 clipping.
+- **Source/brief decision:** newly inspected folders and Pre-TOK material are private contextual sources, not proof of a final KTI template or audience/rubric. No deck is produced.
+- **Publication boundary:** local preparation does not establish remote publication or merge. Read the review verification receipt and actual GitHub state for those facts.
+
+- **Later source observation in the same continuation:** renewed authorized access succeeded for the three supplied folders and the exact template. The template was fully read; initial 404/sign-in/empty-listing states no longer block access. Its structure/design guidance does not fill unstated timing, rubric or submission requirements, and no final-deck authorization is inferred.

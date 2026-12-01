@@ -1,0 +1,14 @@
+{
+  "original_sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
+  "candidate_sha256": "07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6",
+  "original_bytes": 550867,
+  "candidate_bytes": 555652,
+  "unchanged_word_tables": 3,
+  "unchanged_native_OMML_objects": 1,
+  "unchanged_other_figures": 3,
+  "replaced_figure": 2,
+  "unchanged_reference_entries": 14,
+  "frozen_payload_hashes_verified": 13,
+  "render_status": "SEPARATE_VISUAL_QA_REQUIRED",
+  "author_acceptance": "PENDING"
+}

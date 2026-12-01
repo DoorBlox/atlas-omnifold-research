@@ -20,15 +20,23 @@ These records preserve the owner's actual instructions. They are evidence of int
 - **Supersession:** this is the explicit separate grant required by the earlier default “no public manuscript upload” instruction. Do not ask for that same permission again merely because the chat changes.
 - **Excluded:** private chat ZIP/MHTML, unrelated draft archives, school source documents, tracker contents, other students' information, credentials, or unverified substitute manuscripts.
 - **Status:** active
-- **Execution:** authorized, **not executed** because the actual selected DOCX is missing. [Source dependency](https://github.com/DoorBlox/atlas-omnifold-research/issues/8).
+- **Execution:** the owner supplied the exact selected DOCX on 2 December 2026; its historical hash matches and the byte-exact original is registered at `manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx`. Publication and remote-byte verification were executed at `8d1d75db1260636d211ed8fe59c68cac8fd8cbe8` in PR 13; issue 8 is closed. The [review verification record](reviews/2026-12-02-manuscript/verification.json) records the observed evidence separately from this authorization.
 
 ## AUTH-2026-12-02-KTI-REVIEW
 
 - **Source:** owner requests analysis/review of the entire KTI with the supplied spreadsheet/folder and selected Blueprint, Deep Research, GRA reviewer/drafting/finalization skills; requests final presentation later, “step by step”.
 - **Scope:** read authorized project/school sources, review scientific/reproducibility/manuscript/reference/figure readiness, make traceable reversible corrections where evidence supports them, and prepare presentation prerequisites and outline.
 - **Conditions:** preserve the author's voice and current scientific uncertainty; distinguish actual source access from metadata; use relevant primary sources; keep private school findings with the owner. Manuscript review requires the actual current file. A specialist or adviser decision cannot be fabricated by an assistant.
-- **Sequence:** evidence review and source recovery precede final presentation production. Presentation duration, rubric, language/audience and required template remain inputs to establish.
+- **Sequence:** the owner repeated “dont make the presentation first” in the continuation request. Review the recovered manuscript and actual requirements first; final deck production is deferred. Pre-TOK material is a separate context. The later exact presentation template is now inspected; its existence does not authorize final deck production or supply unstated timing/rubric/submission requirements.
 - **Excluded:** sending messages, submitting a paper/presentation, inventing author declarations, publishing private school material, or claiming journal-specific compliance without actual guidelines.
+
+## AUTH-2026-12-02-MANUSCRIPT-REVISION
+
+- **Source:** the continuation request identifies the selected original and expected hash, asks to “Continue improving the KTI, reviewing the actual author manuscript”, requires verification “before editing or publishing it”, repeats that selected-manuscript publication is already authorized, and requests verified published checkpoints through issues 8 and 9 before the presentation.
+- **Scope:** focused, reversible scientific/editorial corrections to that verified selected manuscript and publication of a separately identified reviewed derivative, its recipe and public-safe evidence in this same named public repository.
+- **Boundaries:** preserve the byte-exact original and authorial voice; report the parent/new hashes and deliberate changes; the derivative does not become the author-selected version without actual acceptance. This continuation does not license other draft archives, school documents, private source extracts or unrelated material.
+- **Candidate:** `manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx`; exact final identity and checks belong to the [verification record](reviews/2026-12-02-manuscript/verification.json).
+- **Status:** active within this bounded manuscript-review continuation. It is not author/adviser scientific approval, permission for final deck production, external messaging, official submission, spending or deployment.
 
 ## What remains unchanged
 

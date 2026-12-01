@@ -1,6 +1,6 @@
 # Current research status
 
-**Numerical baseline: 8 November 2026. Writing and continuity reviewed: 9 November 2026.** The project is an independent, reproducible **descriptive secondary analysis** of the [2024 ATLAS OmniFold Z+jets measurement](https://doi.org/10.1103/PhysRevLett.133.261803) and its [2024 event-weight release](https://doi.org/10.5281/zenodo.11507450). Read the [active ChatGPT handoff](../CHATGPT_HANDOFF.md) for the current manuscript and next actions.
+**Numerical baseline: 8 November 2026. Actual manuscript and continuity reviewed: 2 December 2026.** The project is an independent, reproducible **descriptive secondary analysis** of the [2024 ATLAS OmniFold Z+jets measurement](https://doi.org/10.1103/PhysRevLett.133.261803) and its [2024 event-weight release](https://doi.org/10.5281/zenodo.11507450). Read the [active ChatGPT handoff](../CHATGPT_HANDOFF.md) for the current manuscript and next actions.
 
 ## Research questions
 
@@ -24,9 +24,9 @@ The real conditional log-odds SE varies from `0.092321` to `0.146783`; pseudodat
 
 ## Current manuscript
 
-The author selected `ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx` (SHA-256 `e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62`). It follows the author's own rewritten prose, focused scientific checks and editable Word equation formatting. Three tables and four figures come from the frozen analysis. It **supersedes the assistant v0.6**. **2 December custody update:** actual selected Word bytes are missing from the available sources. The owner has [authorized this selected manuscript for public GitHub](AUTHORIZATIONS.md#auth-2026-12-02-manuscript); [issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) records recovery and verified publication. Historical delivery is not proof of current availability. [Artifact registry](ARTIFACT_REGISTRY.md) · [review status](MANUSCRIPT_REVIEW.md) · [writing workflow](WRITING_WORKFLOW.md).
+The author selected `ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx` (SHA-256 `e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62`). It follows the author's own rewritten prose, focused scientific checks and editable Word equation formatting. Three tables and four figures come from the frozen analysis. It **supersedes the assistant v0.6**. **2 December custody update:** the actual selected attachment was recovered and its historical hash matches exactly. The [preserved original](../manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx) remains canonical. A separately identified reviewed candidate and the actual-file scientific/citation audits are documented in the [review checkpoint](reviews/2026-12-02-manuscript/README.md); candidate acceptance remains with the author/adviser. [Issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) is closed after verified remote custody at `8d1d75db1260636d211ed8fe59c68cac8fd8cbe8`. [Artifact registry](ARTIFACT_REGISTRY.md) · [review status](MANUSCRIPT_REVIEW.md) · [writing workflow](WRITING_WORKFLOW.md).
 
-Prior AI-writing classifier reports concern earlier versions. There is no claimed detector score or adviser approval for the latest formatted author file. Final citation verification and human scientific/editorial review remain open.
+Prior AI-writing classifier reports concern earlier versions. There is no claimed detector score or adviser approval for the latest formatted author file. The actual-file citation audit found all 14 entries used and all identified citations resolved. Static citation text is not a verified Zotero export. Human scientific/editorial acceptance remains open.
 
 
 ## Gate register
@@ -43,4 +43,4 @@ Reproducibility tests establish software and numerical consistency. A domain rev
 
 ## Open work
 
-Adviser approval of scientific scope and final text; full Zotero source/citation reconciliation; submission policy, venue fit and required author/AI/funding declarations; final manuscript proof. [Issue register](ISSUE_REGISTER.md), [roadmap](../plans/RESEARCH_PLAN.md), [document map](REPORT_REGISTER.md).
+Author/adviser acceptance of the separately identified candidate; any required genuine citation-manager packaging; submission policy, venue fit and author/AI/funding declarations; final proof against the actual requirements. The implemented NN covariance convention remains conditional and is not validated for the ATLAS median-weight estimator. Final deck production is explicitly deferred pending review and the applicable KTI brief. [Issue register](ISSUE_REGISTER.md), [roadmap](../plans/RESEARCH_PLAN.md), [document map](REPORT_REGISTER.md).

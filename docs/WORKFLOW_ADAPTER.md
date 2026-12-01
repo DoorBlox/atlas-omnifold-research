@@ -36,7 +36,7 @@ python scripts/project_workflow.py bundle --check /absolute/path/outside-repo/at
 
 ## Public bundle boundary
 
-Bundle only the documented public repo allowlist from exact stage-0 Git index bytes; no `.git`, credentials, work directories, private project-source attachments, or chat archives. The selected DOCX can enter only at its registered path when actual bytes, exact identity and the explicit publication grant are verified. Current source absence is carried into the manifest; a bundle cannot recreate a missing file from its hash.
+Bundle only the documented public repo allowlist from exact stage-0 Git index bytes; no `.git`, credentials, work directories, private project-source attachments, or chat archives. The selected DOCX enters only at its registered path with exact bytes/hash and the scoped publication grant verified. That original is now recovered and included. The separately named reviewed candidate DOCX remains outside the binary allowlist; retrieve it from the verified GitHub revision. Public reports and the revision recipe remain in the bundle, while missing private sources are still declared explicitly. A bundle cannot recreate any unavailable file merely from its hash.
 
 The GitHub documentation check creates a recovery artifact with requested 30-day retention. Its actual run/commit/artifact presence must be read back; retention is not permanent archival storage. The tracked repository and its source routes remain the durable checkpoint. Actions does not wake an ended conversational assistant.
 
