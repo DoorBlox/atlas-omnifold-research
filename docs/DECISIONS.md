@@ -12,7 +12,14 @@
 | R-06 | `results/four-cell-v1` is the canonical release | Stable naming, versioned hashes; historical date-name retained only in migration/history |
 | W-01 | Author-selected science-checked equation-formatted DOCX is current | The user rewrote the manuscript and selected this file; previous v0.6 is historical |
 | W-02 | One question per paragraph with minimal filler | Preserve authorial language and keep consequential limitations together |
-| O-01 | Root ChatGPT handoff + separate state/plan/history | Prevent context loss, stale status and unbounded append-only documentation |
-| O-02 | Unpublished manuscript stays private by default | Public GitHub contains source and verified evidence; file hash alone is not backup |
+| O-01 | One canonical CURRENT_STATE; generated root handoff plus plan/history | [2 December adaptation](#2-december-2026--workflow-and-source-custody) preserves continuity without competing checkpoints |
+| O-02 | Private-by-default custody; selected manuscript has an explicit public exception | [2 December owner grant](AUTHORIZATIONS.md#auth-2026-12-02-manuscript) applies to the actual selected file only; a hash is not a backup |
 
 All changes to these decisions require a dated reason, evidence, human authorization when needed and a verification consequence. [ARTIFACT_REGISTRY](ARTIFACT_REGISTRY.md) tracks exact Word versions.
+
+## 2 December 2026 — workflow and source custody
+
+- **Owner instruction:** migrate using the current Project Workflow kit, complete reversible work through verified publication/merge, preserve substantive evidence/protections and analyze the whole KTI before the final presentation. Source/scope: [AUTHORIZATIONS](AUTHORIZATIONS.md).
+- **Implementation decision:** retain this repository’s effective canonical layout; store one structured current checkpoint in CURRENT_STATE and generate the handoff. Add equivalent source, preservation, capability and recovery checks; do not create competing .continuity state. [Adapter rationale](WORKFLOW_ADAPTER.md).
+- **Owner authorization:** public placement of the actual selected manuscript is permitted. **Observation:** actual selected bytes remain missing; older author school text cannot substitute. [Issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8).
+- **Unresolved evidence:** DOI seed header/later-document lineage disagrees; keep identifiers and classify the conflict. Scientific gate states are unchanged by this workflow migration.

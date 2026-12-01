@@ -1,0 +1,70 @@
+{
+  "baseline_commit": "09cad08589b4245479069e5b0f673444ed53a046",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "h5py": "3.16.0",
+    "pytest": "9.2.0"
+  },
+  "baseline_lightweight_suite": {
+    "passed": 115,
+    "failed": 1,
+    "duration_seconds": 1.17,
+    "failing_test": "test_repository_four_cell_release_matches_generated_manifest",
+    "reason": "one ULP in source_accounting.pseudo.notebook_1d_trace_share"
+  },
+  "corrected_lightweight_suite": {
+    "passed": 130,
+    "failed": 0,
+    "duration_seconds": 1.1,
+    "added_boundary_cases": 14,
+    "branch": "fix/trace-share-roundoff-20261202",
+    "commit_status_at_review": "uncommitted; parent owns publication"
+  },
+  "warning": {
+    "count": 1,
+    "source": "environment anyio pytest plugin",
+    "message": "CallSpec2 alias removed in pytest 10; no project test warning"
+  },
+  "snapshot_verify": {
+    "verified": true,
+    "derived_bytes": 33594,
+    "real_source_run": 42324639484,
+    "pseudo_source_run": 42327464929
+  },
+  "bundle_rebuild": {
+    "checks_passed": 12,
+    "tables": 5,
+    "figures": 4,
+    "G15": "NO_GO"
+  },
+  "release_immutable_file_hashes_matched": 13,
+  "figure_visual_findings": [
+    "Figure 2 pseudodata mass-low row label overlaps negative value",
+    "Figure 4 footer says G5/G12 provisional; authoritative G12 is UNVERIFIED"
+  ],
+  "not_performed": [
+    "raw dataset download",
+    "full unfolding",
+    "fresh remote helper retrieval",
+    "selected author DOCX review",
+    "journal-specific finalization"
+  ],
+  "source_and_frozen_scientific_artifacts_changed": false,
+  "scientific_gates": {
+    "G5": "PROVISIONAL",
+    "G8": "UNVERIFIED",
+    "G11": "one known-target case",
+    "G12": "UNVERIFIED",
+    "G15": "NO_GO"
+  },
+  "publication_followup": {
+    "checked_at": "2026-12-02",
+    "pr": "https://github.com/DoorBlox/atlas-omnifold-research/pull/11",
+    "tested_head": "696e04b86e57ba8f49cc2556960f58d856156e79",
+    "verified_merge": "315d25e4b3aa33377bfadd47209fbab327c804a3",
+    "scientific_run": 46703931944,
+    "documentation_run": 46703931396,
+    "conclusion": "Both exact-head workflows success; merged and read back."
+  }
+}

@@ -15,9 +15,10 @@
 | ED-02 | Complete school/journal template, author identity and AI disclosure | **PENDING HUMAN SIGNOFF**; school/adviser/venue policies have not been confirmed | [writing/integrity review](MANUSCRIPT_REVIEW.md) |
 | ED-03 | Manuscript language, paragraph purpose and version identity | **AUTHOR REVISION SELECTED**: user-rewritten prose received localized science checks and Word equation formatting; exact file/hash registered. Older v0.6 language metrics are historical. Adviser/venue review pending | [manuscript review](MANUSCRIPT_REVIEW.md), [artifact registry](ARTIFACT_REGISTRY.md) |
 | OPS-01 | Misleading date-based release name | **RESOLVED BY MIGRATION**: canonical result path, generator, tests and workflow use `four-cell-v1`; manifest updated for renamed reporting labels | [migration record](RELEASE_MIGRATION.md) |
-| OPS-02 | Append-only 60-kB handoff and duplicate blueprints | **DOCUMENTATION RESOLVED**: short handoff, status, issues and roadmap as current docs; original preserved for audit | [history](HANDOFF_HISTORY.md), [document map](REPORT_REGISTER.md), [roadmap](../plans/RESEARCH_PLAN.md) |
-
-| OPS-03 | Author manuscript bytes are outside public GitHub | **IDENTITY VERIFIED / PRIVATE COPY REQUIRED**: source SHA and lineage recorded; downloadable ZIP exists in this conversation. The owner still needs a durable private backup | [artifact registry](ARTIFACT_REGISTRY.md) |
+| OPS-02 | Append-only 60-kB handoff and duplicate blueprints | **DOCUMENTATION PRESERVED / ADAPTER MIGRATION**: one structured current state, generated short handoff, indexed evidence and recovery checks; original history preserved | [adapter](WORKFLOW_ADAPTER.md), [migration receipt](migrations/2026-12-02/RECEIPT.md) |
+| OPS-03 | Selected manuscript source recovery | **PUBLICATION AUTHORIZED / BYTES MISSING**: actual selected DOCX required; historical filename/hash or older Google Doc cannot substitute | [issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8), [artifact registry](ARTIFACT_REGISTRY.md) |
+| ED-04 | Full current KTI evidence and source-to-claim review | **OPEN / READY IN PART**: public evidence review proceeds; exact manuscript-dependent audit awaits source | [issue 9](https://github.com/DoorBlox/atlas-omnifold-research/issues/9), [review](KTI_REVIEW_2026-12-02.md) |
+| ED-05 | Final presentation and figure derivatives | **PREPARATION ONLY**: review and actual requirements precede final deck; correct overlap/G12 wording in new derivatives, preserve frozen v1 | [issue 10](https://github.com/DoorBlox/atlas-omnifold-research/issues/10), [readiness](PRESENTATION_READINESS.md) |
 
 ### Epistemic rule
 

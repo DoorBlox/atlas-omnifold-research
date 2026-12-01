@@ -1,0 +1,58 @@
+{
+  "data": {
+    "pseudo": {
+      "log_odds_counterfactual": {
+        "D_change_at_measurement_marginals": 0.039317354856524656,
+        "interpretation": "path-dependent descriptive arithmetic, not causal attribution or a p-value",
+        "marginal_change_at_reference_D": 0.012918789940997044,
+        "sum": 0.0522361447975217
+      },
+      "measurement": {
+        "indicator_covariance_D": 0.15316560053118894,
+        "log_odds_L": 2.922238698939929,
+        "mass_low": 0.5091590617650005,
+        "multiplicity_low": 0.5567186559848497
+      },
+      "reference": {
+        "indicator_covariance_D": 0.15170522373525935,
+        "log_odds_L": 2.8700025541424075,
+        "mass_low": 0.5321347225780964,
+        "multiplicity_low": 0.5586822562560441
+      },
+      "unfolded_minus_reference": {
+        "indicator_covariance_D": 0.0014603767959295855,
+        "log_odds_L": 0.0522361447975217,
+        "mass_low": -0.022975660813095877,
+        "multiplicity_low": -0.0019636002711943545
+      }
+    },
+    "real": {
+      "log_odds_counterfactual": {
+        "D_change_at_measurement_marginals": -0.004377105771036227,
+        "interpretation": "path-dependent descriptive arithmetic, not causal attribution or a p-value",
+        "marginal_change_at_reference_D": -0.05535637180734376,
+        "sum": -0.05973347757837999
+      },
+      "measurement": {
+        "indicator_covariance_D": 0.14591578465227484,
+        "log_odds_L": 2.7512719069730225,
+        "mass_low": 0.5036786611853848,
+        "multiplicity_low": 0.5614679626268462
+      },
+      "reference": {
+        "indicator_covariance_D": 0.14608430076338946,
+        "log_odds_L": 2.8110053845514025,
+        "mass_low": 0.4999985758184108,
+        "multiplicity_low": 0.5761582149499466
+      },
+      "unfolded_minus_reference": {
+        "indicator_covariance_D": -0.00016851611111462494,
+        "log_odds_L": -0.05973347757837999,
+        "mass_low": 0.003680085366974062,
+        "multiplicity_low": -0.014690252323100395
+      }
+    }
+  },
+  "scope": "No physical covariance calibration, p-value, coverage or generator inference",
+  "status": "DESCRIPTIVE_ARITHMETIC_ONLY"
+}

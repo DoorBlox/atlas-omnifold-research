@@ -32,6 +32,6 @@ Before calling a version ready:
 - Check scientific claims against [CURRENT_STATE](CURRENT_STATE.md), [ISSUE_REGISTER](ISSUE_REGISTER.md) and the G5/G8/G11/G12/G15 gates. A major-revision reviewer decision for an old version does not automatically pass on a new version.
 - Identify parent/new filename and SHA-256. Produce a section-level edit ledger with what changed and why, plus actual `PASS / FAIL / NOT RUN` checks.
 - Render all DOCX pages. Inspect equations, tables, image positions, captions, bibliography and page breaks. State actual results.
-- Keep the original approved DOCX; deliver the new file separately and store it privately. Update [ARTIFACT_REGISTRY](ARTIFACT_REGISTRY.md), [CURRENT_STATE](CURRENT_STATE.md) and [CHATGPT_HANDOFF](../CHATGPT_HANDOFF.md) after the author accepts the version.
+- Keep the original approved DOCX and deliver new revisions separately. The selected original has a narrow public GitHub grant in [AUTHORIZATIONS](AUTHORIZATIONS.md); verify its actual bytes before publication, and keep other private material outside that grant. Update [ARTIFACT_REGISTRY](ARTIFACT_REGISTRY.md) and [CURRENT_STATE](CURRENT_STATE.md), then regenerate [CHATGPT_HANDOFF](../CHATGPT_HANDOFF.md) after an accepted version change.
 
 **Completion:** author-approved text, claim-supported results, complete citations/declarations, render-verified manuscript and adviser/venue requirements satisfied. A publication decision is independent of the GitHub numerical CI.

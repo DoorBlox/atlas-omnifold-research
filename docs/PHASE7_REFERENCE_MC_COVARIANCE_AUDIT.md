@@ -1,5 +1,8 @@
 # Phase 7 — Reference finite-MC uncertainty and shared-sample covariance audit
 
+> **Historical checkpoint; status clarified 2 December 2026.** Missing-helper and missing-v2-mixed-moment statements below describe the earlier audit. Later [primary-source retrieval](PHASE7_PRIMARY_SOURCE_COVARIANCE_AUDIT.md), [v2 extraction](PHASE7_V2_EXTRACTION_PLAN.md) and [source-aligned comparison](PHASE7_SOURCE_ALIGNED_JOINT_AND_CONDITIONAL_TOYS.md) supersede those access/input limitations. Retain the earlier reasoning for provenance; use [CURRENT_STATE](CURRENT_STATE.md) for present scope and remaining scientific uncertainty.
+
+
 **Status:** mathematical reconstruction checked locally against 100 synthetic weighted samples; values calculated from the **checksum-pinned** `data/derived/phase7-v1` official result snapshot. This is a source-aware **provisional** covariance audit, not a detector-level ATLAS validation or a p-value. **G15 NO-GO.**
 
 ## 1. Known-target finite-MC statistics can be recovered without event data

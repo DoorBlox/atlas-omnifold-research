@@ -1,0 +1,24 @@
+{
+  "results_json_differences": [
+    {
+      "path": "/source_accounting/pseudo/notebook_1d_trace_share",
+      "frozen": 0.6172799515656057,
+      "rebuilt": 0.6172799515656058,
+      "kind": "numeric",
+      "absolute_difference": 1.1102230246251565e-16,
+      "relative_difference": 1.7985729518823678e-16,
+      "within_1e_12": true
+    }
+  ],
+  "changed_file_bytes": [
+    "manifest.json",
+    "results.json",
+    "tables/marginal_association.csv",
+    "tables/scenario_sensitivity.csv",
+    "tables/source_variance.csv"
+  ],
+  "numeric_difference_count": 1,
+  "non_numeric_difference_count": 0,
+  "max_absolute_numeric_difference": 1.1102230246251565e-16,
+  "all_numeric_differences_within_1e_12": true
+}

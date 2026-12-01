@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-02",
+  "timezone": "Asia/Jakarta",
+  "repository": "DoorBlox/atlas-omnifold-research",
+  "discovery_revision": "09cad08589b4245479069e5b0f673444ed53a046",
+  "observed_visibility": "public",
+  "operations": [
+    {
+      "operation": "repository read",
+      "desired": "Read pinned current source",
+      "applied": "GitHub connector and anonymous clone",
+      "verified": "success",
+      "evidence": "https://github.com/DoorBlox/atlas-omnifold-research/commit/09cad08589b4245479069e5b0f673444ed53a046"
+    },
+    {
+      "operation": "repository publication",
+      "desired": "Focused branch/PR with verified merge",
+      "applied": "Focused prerequisite PR #11 published, both exact-head workflows passed, merged and read back; migration candidate next",
+      "verified": "supported",
+      "evidence": "https://github.com/DoorBlox/atlas-omnifold-research/pull/11"
+    },
+    {
+      "operation": "issues",
+      "desired": "One actionable source/review/presentation backlog",
+      "applied": "Created issues 8,9,10; corrected issue 1 public/execution-log scope",
+      "verified": "Created/updated receipts and later individual readback confirm all four intended issues open; issue 1 historical comments retained.",
+      "evidence": [
+        "https://github.com/DoorBlox/atlas-omnifold-research/issues/8",
+        "https://github.com/DoorBlox/atlas-omnifold-research/issues/9",
+        "https://github.com/DoorBlox/atlas-omnifold-research/issues/10",
+        "https://github.com/DoorBlox/atlas-omnifold-research/issues/1"
+      ]
+    },
+    {
+      "operation": "rulesets read",
+      "desired": "Preserve all existing rules",
+      "applied": "GET repository rulesets",
+      "verified": "empty collection returned",
+      "evidence": "https://api.github.com/repos/DoorBlox/atlas-omnifold-research/rulesets"
+    },
+    {
+      "operation": "classic protection read",
+      "desired": "Inspect without weakening",
+      "applied": "GET main/protection",
+      "verified": "403 Resource not accessible by integration",
+      "evidence": "https://api.github.com/repos/DoorBlox/atlas-omnifold-research/branches/main/protection",
+      "limitation": "This integration lacks this endpoint; do not infer complete absence of protection. Branch metadata separately reported protected=false. No settings changed."
+    },
+    {
+      "operation": "label collection",
+      "desired": "Reuse existing useful labels",
+      "applied": "Read attempted",
+      "verified": "fetch wrapper does not support labels collection endpoint",
+      "limitation": "No label changes made; labels are optional for the three explicit issue tasks"
+    },
+    {
+      "operation": "Projects",
+      "desired": "Use only if a real coordination need warrants another view",
+      "applied": "not configured",
+      "verified": "not selected",
+      "limitation": "Issues/PRs plus plan are sufficient for this bounded research workflow; no empty duplicate board"
+    },
+    {
+      "operation": "GitHub CLI",
+      "desired": "Optional local publication route",
+      "applied": "gh auth status",
+      "verified": "not logged into a GitHub host",
+      "limitation": "Use the working authorized connector; no credential extraction or new login needed for supported operations"
+    },
+    {
+      "operation": "workflow kit retrieval",
+      "desired": "Single pinned current revision",
+      "applied": "Authorized GitHub connector",
+      "verified": "success at c7d01e095dd14d7a2026781baa33ff87ffc386a5",
+      "limitation": "Anonymous clone failed to authenticate; kit read through available authorized connector. No remote permissions changed."
+    },
+    {
+      "operation": "school source access",
+      "desired": "Read author-relevant approved materials only",
+      "applied": "Local copies and authorized Drive/Sheets reads",
+      "verified": "partial; relevant sources read, one linked folder denied",
+      "limitation": "Denied folder respected; no alternative-account bypass. Private identifiers/content excluded here."
+    },
+    {
+      "operation": "selected manuscript bytes",
+      "desired": "Verify and publish explicitly authorized selected file",
+      "applied": "Available workspace and permitted source discovery",
+      "verified": "missing",
+      "limitation": "Needs exact owner DOCX or approved accessible original; issue 8"
+    },
+    {
+      "operation": "final presentation",
+      "desired": "Prepare after evidence review",
+      "applied": "Readiness outline and evidence dependencies",
+      "verified": "requirements incomplete",
+      "limitation": "No final deck claimed; actual duration/rubric/template required"
+    },
+    {
+      "operation": "automation",
+      "desired": "Event-driven CI and recovery artifact only",
+      "applied": "Existing workflows retained; docs workflow extended in candidate",
+      "verified": "pending candidate CI",
+      "limitation": "No unattended conversational work or new scheduler configured"
+    }
+  ]
+}

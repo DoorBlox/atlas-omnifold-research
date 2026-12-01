@@ -1,6 +1,6 @@
 # ATLAS OmniFold Z+jets: reproducible four-cell analysis
 
-**Continue in ChatGPT:** [active handoff](CHATGPT_HANDOFF.md) · [current state](docs/CURRENT_STATE.md) · [research workflow](docs/RESEARCH_WORKFLOW.md) · [author-led writing workflow](docs/WRITING_WORKFLOW.md) · [artifact registry](docs/ARTIFACT_REGISTRY.md).
+**Continue in ChatGPT:** [generated handoff](CHATGPT_HANDOFF.md) · [current state](docs/CURRENT_STATE.md) · [research workflow](docs/RESEARCH_WORKFLOW.md) · [author-led writing workflow](docs/WRITING_WORKFLOW.md) · [artifact registry](docs/ARTIFACT_REGISTRY.md).
 
 [![ATLAS Phase 7 lightweight scientific checks](https://github.com/DoorBlox/atlas-omnifold-research/actions/workflows/atlas-phase7-lite.yml/badge.svg)](https://github.com/DoorBlox/atlas-omnifold-research/actions/workflows/atlas-phase7-lite.yml)
 
@@ -35,10 +35,16 @@ The repository stores frozen derived moments and a compact result release. The s
 
 **Current author-selected draft:** `ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx` (SHA-256 `e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62`). This is the author's rewritten prose, with focused scientific checking and proper Word equations; it contains three numerical tables, four figures and 14 reference entries. Older assistant v0.6 is preserved as history. [File identity and recovery](docs/ARTIFACT_REGISTRY.md) · [review](docs/MANUSCRIPT_REVIEW.md).
 
-The full editable manuscript remains a conversation artifact. The school Google Doc ARTICLE tab contains an earlier working draft.
+The owner authorized the selected manuscript’s public GitHub placement on 2 December 2026, but its actual DOCX bytes are currently missing; no manuscript has been uploaded yet. [Recovery and publication task](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) · [custody rules](manuscripts/README.md). The school Google Doc ARTICLE tab is an older working draft and cannot substitute.
 
 ## Scientific status and navigation
 
 This is a **descriptive secondary analysis**. The DD/Sherpa source model remains provisional (G5), repeated-unfolding coverage and a validated two-dimensional model remain unverified (G8/G12), and only one known-target pseudodata case has been checked (G11). **G15 stays NO-GO** for calibrated generator-compatibility significance.
 
 Read [current status](docs/RESEARCH_STATUS.md), [open issues](docs/ISSUE_REGISTER.md), [research plan](plans/RESEARCH_PLAN.md), [short handoff](docs/START_HERE_HANDOFF.md), and the [historical report index](docs/REPORT_REGISTER.md). Final citation management, author declarations and school or journal review require human sign-off.
+
+## Durable workflow and current review
+
+[Knowledge index](docs/KNOWLEDGE_INDEX.md) · [authorizations](docs/AUTHORIZATIONS.md) · [source access](docs/SOURCES.json) · [KTI review](docs/KTI_REVIEW_2026-12-02.md) · [presentation readiness](docs/PRESENTATION_READINESS.md) · [migration receipt](docs/migrations/2026-12-02/RECEIPT.md) · [next-chat prompt](docs/RESUME_PROMPT.md).
+
+The existing research structure is retained using a checked Project Workflow adapter. Edit `docs/CURRENT_STATE.md`, generate `CHATGPT_HANDOFF.md`, and run `python scripts/project_workflow.py validate`. Existing numerical and documentation check names remain. The optional recovery bundle includes public allowlisted repository files and explicit missing-source limitations; it does not include private school/chat files.
