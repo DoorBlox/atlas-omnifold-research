@@ -132,20 +132,21 @@
       "id": "manuscript-current",
       "title": "Selected author manuscript",
       "kind": "manuscript",
-      "classification": "private",
-      "access_status": "missing",
+      "classification": "public",
+      "access_status": "available_public",
       "authority_role": "Authorial wording and current manuscript identity",
-      "version_observed": "ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx; historical expected SHA-256 e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
+      "version_observed": "Actual attached selected DOCX verified 2026-12-02; SHA-256 e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62; 550867 bytes",
       "checked_at": "2026-12-02",
       "locators": [
         {
-          "kind": "owner_attachment",
-          "instruction": "Attach the exact selected DOCX or provide an independently authorized accessible original. Verify the expected hash; compare any legitimate newer version rather than substituting an older draft."
+          "kind": "repo",
+          "path": "manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx"
         }
       ],
       "limitations": [
-        "Only historical identity was available; actual bytes not reviewed or uploaded",
-        "AUTH-2026-12-02-MANUSCRIPT authorizes selected-file publication after identity verification; this is not evidence it occurred"
+        "The preserved selected original remains the authorial baseline; the reviewed derivative is separately identified and not author/adviser accepted.",
+        "Catalog availability records the registered public repository artifact at the containing revision; actual remote readback and publication status are recorded in the manuscript verification receipt.",
+        "No private chat archive, school source or unrelated manuscript is included under this grant."
       ]
     },
     {
@@ -180,12 +181,12 @@
       "classification": "private",
       "access_status": "inspected_private",
       "authority_role": "Historical plan/article context; does not control selected manuscript",
-      "version_observed": "Google document modified before the recorded selected DOCX",
+      "version_observed": "Historical school working material inspected privately; not the selected manuscript or an accepted synchronized copy",
       "checked_at": "2026-12-02",
       "locators": [
         {
-          "kind": "url",
-          "url": "https://docs.google.com/document/d/1rTafCdT6ESCpH43HtrssArHpiUzVEhoYABzwQJewQ00/edit"
+          "kind": "owner_attachment",
+          "instruction": "Use an exact authorized route supplied privately by the owner when a historical working-draft comparison is needed. Do not publish the private source locator or substitute this draft for the selected manuscript."
         }
       ],
       "limitations": [
@@ -201,7 +202,7 @@
       "classification": "private",
       "access_status": "inspected_private",
       "authority_role": "School/adviser scope and format requirements",
-      "version_observed": "Available project guidance and template reviewed in owner session",
+      "version_observed": "Available KTI/Pre-TOK guidance plus the exact owner-supplied presentation template inspected; successful later access on 2026-12-02",
       "checked_at": "2026-12-02",
       "locators": [
         {
@@ -210,9 +211,9 @@
         }
       ],
       "limitations": [
-        "Private detailed review remains with the owner; no private school source copied here",
-        "Final presentation duration/rubric/template still unestablished",
-        "School guidance is not adviser approval of this particular analysis"
+        "Private school documents and detailed source extracts are not copied into GitHub.",
+        "Pre-TOK guidance is a different context. The exact presentation template has now been read, with its structural/design expectations recorded separately; actual talk/Q&A timing, hard slide cap, rubric, deadline and submission format are not stated by that template.",
+        "School guidance is not adviser approval of this analysis or reviewed manuscript."
       ]
     },
     {
@@ -222,7 +223,7 @@
       "classification": "private",
       "access_status": "partial",
       "authority_role": "Administrative bookkeeping and current adviser context",
-      "version_observed": "Relevant author entry inspected; linked source folder denied",
+      "version_observed": "Relevant author context inspected; all three newly supplied folders accessible on later retry, including five visible items in the previously empty-listed assigned folder",
       "checked_at": "2026-12-02",
       "locators": [
         {
@@ -231,8 +232,9 @@
         }
       ],
       "limitations": [
-        "No third-party rows, grades, comments, account identifiers or new private source URLs are published here",
-        "Older administrative scope needs reconciliation with current four-cell study"
+        "No third-party rows, grades, comments, account identifiers or new private source URLs are published here.",
+        "The earlier empty direct listing was superseded by visible content on a later authorized retry. Listing access alone is not proof that every descendant has been reviewed; the source-readiness report records actual reads.",
+        "Older administrative scope and historical classroom messages do not override the accepted descriptive four-cell study."
       ]
     },
     {
@@ -255,8 +257,8 @@
         }
       ],
       "limitations": [
-        "Not a Zotero export or a verified source-to-claim bibliography",
-        "The selected manuscript actual reference list is unavailable until its bytes are recovered"
+        "Seed metadata alone is not evidence of a citation manager or claim support; the actual recovered manuscript bibliography was separately audited.",
+        "The actual manuscript has 14 references; the historical v0.3/v0.6 intermediate seed-lineage disagreement remains unresolved."
       ]
     },
     {
@@ -296,10 +298,95 @@
         }
       ],
       "limitations": [
-        "13 journal articles and one dataset matched to primary records",
-        "Current selected DOCX unavailable; actual bibliography, cited passages and Zotero fields remain unverified",
-        "Historical v0.3/v0.6 seed-lineage descriptions remain inconsistent",
-        "Preprint fields for entries 4, 11 and 12 not fully established in the bounded audit"
+        "13 journal articles and one dataset matched to primary records.",
+        "This earlier report is a DOI metadata audit; the later actual-manuscript citation audit supplies text/bibliography support checks.",
+        "Historical v0.3/v0.6 seed-lineage descriptions remain inconsistent.",
+        "Preprint fields for entries 4, 11 and 12 were not fully established in that bounded metadata audit."
+      ]
+    },
+    {
+      "id": "manuscript-review-candidate",
+      "title": "Separately identified reviewed manuscript candidate",
+      "kind": "manuscript",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Proposed focused correction of the verified selected original; not author/adviser acceptance",
+      "version_observed": "Reviewed candidate SHA-256 07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6; 555652 bytes; 13-page visual QA passed",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "url",
+          "url": "https://github.com/DoorBlox/atlas-omnifold-research/blob/main/manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx"
+        },
+        {
+          "kind": "repo",
+          "path": "docs/reviews/2026-12-02-manuscript/README.md"
+        }
+      ],
+      "limitations": [
+        "The candidate is not the selected canonical original and has not been accepted by the author/adviser.",
+        "Candidate identity, structural preservation and rendered pages were checked locally. Actual remote publication/readback evidence belongs to the manuscript verification record and is not inferred from this source entry.",
+        "The recovery ZIP excludes this separately named binary; recover it from the verified GitHub revision or rebuild using the public revision recipe and preserved original."
+      ]
+    },
+    {
+      "id": "actual-manuscript-review",
+      "title": "Scientific, citation and editorial review of the recovered selected manuscript",
+      "kind": "report",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Actual-file audit, edit ledger and bounded verification evidence",
+      "version_observed": "2026-12-02 continuation after completed migration checkpoint b7551bfae7e2c17b87a78bd1ece25007f3a58618",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "repo",
+          "path": "docs/reviews/2026-12-02-manuscript/README.md"
+        },
+        {
+          "kind": "repo",
+          "path": "docs/reviews/2026-12-02-manuscript/SCIENTIFIC_AUDIT.md"
+        },
+        {
+          "kind": "repo",
+          "path": "docs/reviews/2026-12-02-manuscript/CITATION_AUDIT.md"
+        },
+        {
+          "kind": "repo",
+          "path": "docs/reviews/2026-12-02-manuscript/EDIT_LEDGER.md"
+        },
+        {
+          "kind": "repo",
+          "path": "docs/reviews/2026-12-02-manuscript/verification.json"
+        }
+      ],
+      "limitations": [
+        "Assistant audits are not independent human scientific review or a journal decision.",
+        "All original numerical tables match the frozen release; uncertainty-model validity and experimental coverage remain unverified.",
+        "Author/adviser acceptance, declarations and applicable final KTI requirements remain open."
+      ]
+    },
+    {
+      "id": "presentation-template",
+      "title": "Exact owner-supplied presentation template",
+      "kind": "private_external",
+      "classification": "private",
+      "access_status": "inspected_private",
+      "authority_role": "Potential presentation format and brief requirements; must inspect actual content before use",
+      "version_observed": "Exact owner-supplied template fully inspected after renewed authorized access on 2026-12-02; 14 template pages, 16:9",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "owner_attachment",
+          "instruction": "Use the owner-selected exact template through its authorized source route or an attached PPTX/PDF when future access requires it. Preserve its private source identity and contents outside this public repository; the public source-readiness report records non-identifying requirements and limitations."
+        }
+      ],
+      "limitations": [
+        "Template structure and design/citation guidance were inspected; the template does not establish a mandatory final slide count or state the actual talk/Q&A timing, hard final slide cap, rubric, deadline or submission format.",
+        "English guidance is conditional on the applicable class context; do not infer unrelated audience or language requirements.",
+        "The owner explicitly deferred final presentation production.",
+        "Initial connector 404, unavailable browser context and sign-in-wall observations were superseded by the successful later authorized read; they are not current access blockers.",
+        "No private template URL, source bytes, file/account identifiers or login information are published here."
       ]
     }
   ]

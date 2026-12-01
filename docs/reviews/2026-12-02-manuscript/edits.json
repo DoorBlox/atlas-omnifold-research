@@ -1,0 +1,379 @@
+{
+  "source_sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
+  "locator": "zero-based top-level body paragraphs excluding table cells",
+  "changes": [
+    {
+      "paragraph": "P010",
+      "operation": "replace_exact_span",
+      "old": "Next, we will assess how much these differences vary under different source-correlation assumptions.",
+      "new": "Next, we assess how their conditional standard errors change under different source-correlation assumptions, while the observed differences remain fixed.",
+      "reason": "Central contrasts do not vary across the four covariance scenarios."
+    },
+    {
+      "paragraph": "P018",
+      "operation": "append_sentence",
+      "new": "Mass below 10.594606399536133 GeV is low and mass at or above it is high; multiplicity of 11 or fewer is low and multiplicity above 11 is high.",
+      "reason": "Exact frozen cell-boundary conventions in shape.py and phase7_v2_extract.py."
+    },
+    {
+      "paragraph": "P026",
+      "operation": "replace_exact_span",
+      "old": "Twenty-five are systematic.",
+      "new": "Twenty-five carry systematic-source labels in this project.",
+      "reason": "Avoid asserting one-to-one correspondence with ATLAS published component labels."
+    },
+    {
+      "paragraph": "P026",
+      "operation": "replace_exact_span",
+      "old": "the publication uses a different accounting method than the project-level inventory.",
+      "new": "a complete one-to-one mapping to the project-level labels has not been established.",
+      "reason": "Known unresolved source-label mapping; a method mismatch should not be stated as proved."
+    },
+    {
+      "paragraph": "P026",
+      "operation": "append_sentence",
+      "new": "The conditional calculation treats the source families as independent and sums their covariance contributions.",
+      "reason": "Expose actual within-model source independence assumption."
+    },
+    {
+      "paragraph": "P030",
+      "operation": "replace_exact_span",
+      "old": "each of their finite evaluation MC terms includes a pair-wise cross-covariance obtained through reconstructing the weights of the mixed-weight moments.",
+      "new": "their finite evaluation-MC comparison includes a paired cross-covariance computed from the archived mixed-weight moments.",
+      "reason": "Correct direction of computation; no individual event-weight reconstruction from summaries."
+    },
+    {
+      "paragraph": "P030",
+      "operation": "append_sentence",
+      "new": "The paired finite-MC term replaces the measurement-only evaluation-MC term in the real comparison, so that term is not counted twice.",
+      "reason": "Clarify comparator covariance assembly."
+    },
+    {
+      "paragraph": "P031",
+      "operation": "append_sentence",
+      "new": "Here g_p and g_q are the gradients of T evaluated at p and q, respectively; V_pp and V_qq are the covariance matrices of the unfolded and reference shapes, and V_pq is the cross-covariance between the two shape estimates.",
+      "reason": "Define previously undefined gradient and covariance-block notation; format subscripts in Word."
+    },
+    {
+      "paragraph": "P033",
+      "operation": "replace_exact_span",
+      "old": "Canelli et al. (2026) discuss the one-dimensional method of treating DD unfolding as signed count shifts, and then applying smoothing if desired to the Sherpa shifts in the order of the bins.",
+      "new": "The audited ATLAS one-dimensional helper treats the data-driven unfolding-prior (DD) source as a signed count shift and optionally smooths the Sherpa hidden-variable shifts along the ordered bin coordinates.",
+      "reason": "Exact source is helper code; define shorthand at first method use."
+    },
+    {
+      "paragraph": "P033",
+      "operation": "replace_exact_span",
+      "old": "We will use the signed four-cell inputs as they were created, and we will analyze how the standard error of the estimate is affected by the different levels of within-source correlation in DD and Sherpa.",
+      "new": "We use the archived signed four-cell inputs without one-dimensional smoothing and examine how DD and Sherpa within-source correlation assumptions affect the conditional standard errors.",
+      "reason": "Completed method and exact no-arbitrary-smoothing implementation."
+    },
+    {
+      "paragraph": "P040",
+      "operation": "replace_exact_span",
+      "old": "unrolled-minus-reference",
+      "new": "unfolded-minus-reference",
+      "reason": "Typographical error."
+    },
+    {
+      "paragraph": "P040",
+      "operation": "replace_exact_span",
+      "old": "the common nominal generator from the individually selected known target.",
+      "new": "the shared nominal generator from the independently sampled known target.",
+      "reason": "Preserve comparator definitions."
+    },
+    {
+      "paragraph": "P055",
+      "operation": "replace_exact_span",
+      "old": "Each of these four values are derived from Table 1 fractions.",
+      "new": "These values are calculated from the unrounded fractions in joint_cells.csv underlying Table 1.",
+      "reason": "Nine-digit D values cannot be reproduced from six-decimal table entries alone."
+    },
+    {
+      "paragraph": "P055",
+      "operation": "append_sentence",
+      "new": "No propagated standard error or significance test for ΔD is reported here.",
+      "reason": "Do not interpret small numerical ΔD as established absence of association change."
+    },
+    {
+      "paragraph": "P056",
+      "operation": "replace_exact_span",
+      "old": "another component that subsequently adjusts D by −0.004377106. In addition to these two adjustments, there is a total adjustment of ΔL = −0.059733478.",
+      "new": "a second contribution to L of −0.004377106 when D is changed to its unfolded value at those marginals. The two contributions sum to ΔL = −0.059733478.",
+      "reason": "Second term is contribution to L, not ΔD, and total is sum rather than additional adjustment."
+    },
+    {
+      "paragraph": "P056",
+      "operation": "replace_exact_span",
+      "old": "For pseudodata, the same order gives a marginal adjustment of +0.012918790 followed by a D adjustment of +0.039317355.",
+      "new": "For pseudodata, the same order gives a contribution to L of +0.012918790 from changing the marginals, followed by +0.039317355 from changing D.",
+      "reason": "Same distinction for pseudo case."
+    },
+    {
+      "paragraph": "P072",
+      "operation": "replace_exact_span",
+      "old": "discordant-cell model",
+      "new": "discordant-cell pattern",
+      "reason": "No separate fitted discordant-cell model exists."
+    },
+    {
+      "paragraph": "P072",
+      "operation": "replace_exact_span",
+      "old": "most of the log-odds contrasts observed in the actual data can be attributed to marginal changes.",
+      "new": "most of the real-data log-odds contrast is arithmetically reproduced by changing the marginals while holding the reference D fixed along this stated path.",
+      "reason": "Avoid causal attribution from path-dependent identity."
+    },
+    {
+      "paragraph": "P073",
+      "operation": "replace_exact_span",
+      "old": "after the two marginals are removed.",
+      "new": "after the two marginals are fixed.",
+      "reason": "Three free coordinates minus two fixed marginals leaves one association coordinate."
+    },
+    {
+      "paragraph": "P082",
+      "operation": "replace_exact_span",
+      "old": "Smoothing with Sherpa on a one dimensional ordering would necessitate a specified ordering of the current 2 x 2 grid (Canelli et al., 2026; Desai et al., 2025).",
+      "new": "Applying the helper’s ordered one-dimensional Sherpa smoothing to the current 2 × 2 grid would require a justified ordering or a separate two-dimensional kernel; neither is specified by that helper.",
+      "reason": "This exact software limitation is supported by helper audit, not these general articles."
+    },
+    {
+      "paragraph": "P082",
+      "operation": "replace_exact_span",
+      "old": "defer selection of a physically validated ordering.",
+      "new": "leave the physical two-dimensional source-correlation model unresolved.",
+      "reason": "An ordering alone cannot validate the covariance model."
+    },
+    {
+      "paragraph": "P085",
+      "operation": "replace_exact_span",
+      "old": "We use both bootstrap replicas and conditional Gaussian draws to examine the development of the estimator, however, the repeated full-experiment study is still a distinct validation task.",
+      "new": "We use bootstrap replicas and conditional Gaussian draws to check behavior within the stipulated covariance model; a repeated full-experiment coverage study remains a distinct validation task.",
+      "reason": "Explain conditional-model checks without claiming experimental coverage."
+    },
+    {
+      "paragraph": "P089",
+      "operation": "replace_exact_span",
+      "old": "the sum of each cell ordered by its value;",
+      "new": "the weighted cell sums in LL, LH, HL, HH order;",
+      "reason": "Maintain fixed cell order, not numerical sorting."
+    },
+    {
+      "paragraph": "P094",
+      "operation": "replace_exact_span",
+      "old": "The reduced records produced by the execution of this script provide the same projection as that selected by the authors.",
+      "new": "The script reconstructs this study’s fixed four-cell projection from the archived derived records.",
+      "reason": "Distinguish present projection from ATLAS original measurement; script consumes summaries."
+    },
+    {
+      "paragraph": "P028",
+      "operation": "replace_exact_span",
+      "old": "The Replica Covariance matrix utilizes the R-1 divisor for R replicas. Additionally, since the network ensemble estimates an ensemble average, there is another division by R in the contribution to the variance of this average. The released bootstrap input data consists of 100 replicas for real data and 25 replicas for pseudodata. For each sample, the MC training bootstrap uses 25 replicas, while the network ensemble contains 100 members. All calculations are performed according to the archived source documentation and the public one-dimensional helper program (Canelli et al., 2026). The following section defines how each of the above-mentioned parameters will be used in the joint comparisons.",
+      "new": "Replica covariance uses the R−1 divisor for R replicas. For the network-ensemble contribution, our implementation follows the public helper by dividing the sample covariance by R. We retain this as a conditional convention. ATLAS describes its nominal event weight as the median of 100 network weights (ATLAS Collaboration, 2024c); this calculation does not establish the sampling variance of that median. The data-bootstrap inputs contain 100 replicas for real data and 25 for pseudodata. Each sample has 25 MC-training bootstrap replicas and 100 network-ensemble members. The helper source and its audited hash are identified in Data and code availability. Applying these conventions to normalized four-cell replica shapes is a project-defined extension.",
+      "reason": "Distinguish the documented implementation from an unverified variance rationale for median weights; cite primary ATLAS paper and helper directly."
+    },
+    {
+      "paragraph": "P006",
+      "operation": "replace_exact_span",
+      "old": "will allow us",
+      "new": "allows us",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P008",
+      "operation": "replace_exact_span",
+      "old": "various types of collisions",
+      "new": "different collision energies and event samples",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P008",
+      "operation": "replace_exact_span",
+      "old": "This paper uses these existing measurements to investigate what the joint distribution of these variables will look like within the released OmniFold sample.",
+      "new": "These measurements provide context for this paper, which uses the released OmniFold sample to examine the joint distribution of mass and multiplicity.",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P009",
+      "operation": "replace_exact_span",
+      "old": "classified based on low/high mass.",
+      "new": "classified based on low/high mass and multiplicity.",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P010",
+      "operation": "replace_exact_span",
+      "old": "we will first provide",
+      "new": "we first provide",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P010",
+      "operation": "replace_exact_span",
+      "old": "This assessment will help determine",
+      "new": "This assessment helps determine",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P011",
+      "operation": "replace_exact_span",
+      "old": "I will answer two different questions.",
+      "new": "I answer two questions.",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P014",
+      "operation": "replace_exact_span",
+      "old": "The analysis will begin",
+      "new": "The analysis begins",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P014",
+      "operation": "replace_exact_span",
+      "old": "We will then use",
+      "new": "We then use",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P014",
+      "operation": "replace_exact_span",
+      "old": "will be considered as input",
+      "new": "are treated as inputs",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P014",
+      "operation": "replace_exact_span",
+      "old": "will remain reproducible",
+      "new": "remains reproducible",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P015",
+      "operation": "replace_exact_span",
+      "old": "derived record of records, we will be able to avoid",
+      "new": "archived derived records, we avoid",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P016",
+      "operation": "replace_exact_span",
+      "old": "We determine each of the four weighted cell totals based on their sum, then we present the differences between the similarly chosen shape functions.",
+      "new": "We normalize the four weighted cell totals by their sum, then compare shapes formed with the same selection.",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P018",
+      "operation": "replace_exact_span",
+      "old": "All code, tables and figures will use this ordering.",
+      "new": "All code, tables and figures use this ordering.",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P026",
+      "operation": "replace_exact_span",
+      "old": "I was able to locate the archived selection. There are 29 source covariance components.",
+      "new": "The archived calculation includes 29 source covariance components.",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P026",
+      "operation": "replace_exact_span",
+      "old": "These inventories will be recorded individually for use in the four-cell calculation.",
+      "new": "These inventories are recorded separately for the four-cell calculation.",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P037",
+      "operation": "replace_exact_span",
+      "old": "The frozen evidence package passed 12 checks. The original workflow passed 107 regression tests, and the updated four-cell-v1 release workflow passed 116 tests (GitHub Actions run 42456196595).",
+      "new": "The historical frozen evidence package passed 12 checks. The original workflow passed 107 regression tests, and the subsequent four-cell-v1 release run passed 116 tests (GitHub Actions run 42456196595).",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P037",
+      "operation": "replace_exact_span",
+      "old": "All the files and checks produced by these workflows will allow for reproduction of all of the quantities reported in this paper.",
+      "new": "These archived checks support reconstruction of the reported derived quantities; they do not rerun the experimental unfolding.",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P069",
+      "operation": "replace_exact_span",
+      "old": "the current four-cell-v1 workflow passed 116 tests",
+      "new": "the historical four-cell-v1 release workflow passed 116 tests",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P077",
+      "operation": "replace_exact_span",
+      "old": "Thus, the observed pattern of cells was determined by the total configuration of the nominal generator.",
+      "new": "This comparison assesses the nominal generator as a whole and does not isolate the effect of an individual modeling component.",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P085",
+      "operation": "replace_exact_span",
+      "old": "This pseudodata sample includes the target finite-MC uncertainty.",
+      "new": "Our conditional covariance includes the finite-MC uncertainty of the independent target sample.",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P088",
+      "operation": "replace_exact_span",
+      "old": "alternative dependency within-table",
+      "new": "alternative within-source correlations across the four cells",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P094",
+      "operation": "replace_exact_span",
+      "old": "https://github.com/DoorBlox/atlas-omnifold-research/tree/main/results/four-cell-v1",
+      "new": "https://github.com/DoorBlox/atlas-omnifold-research/tree/b7551bfae7e2c17b87a78bd1ece25007f3a58618/results/four-cell-v1",
+      "reason": "Clarify completed work, exact source/comparator meaning or historical bookkeeping while preserving the surrounding author text."
+    },
+    {
+      "paragraph": "P056",
+      "operation": "replace_exact_span",
+      "old": "As a result of this difference, the interpretation of the results of each comparison depends upon which coordinate (D) is being evaluated and what sequence of changes was used.",
+      "new": "The two comparisons therefore have different contributions along this path; another order of changes would give a different decomposition.",
+      "reason": "Keep the decomposition explicitly arithmetic and order-dependent."
+    },
+    {
+      "paragraph": "P033",
+      "operation": "replace_exact_span",
+      "old": "along the ordered bin coordinates.",
+      "new": "along the ordered bin coordinates (see Data and code availability).",
+      "reason": "Direct software provenance belongs to the helper citation, not the general guide."
+    },
+    {
+      "paragraph": "P082",
+      "operation": "replace_exact_span",
+      "old": "A publicly available one dimensional helper specifies replica treatment and signed shifts of its original projections.",
+      "new": "The audited one-dimensional helper specifies replica treatment and signed shifts of its original projections (see Data and code availability).",
+      "reason": "Direct source attribution for exact implementation claims."
+    },
+    {
+      "paragraph": "P056",
+      "operation": "replace_exact_span",
+      "old": "Thus, the arithmetic used in each comparison provides a different relative contribution from the two types of adjustments. ",
+      "new": "",
+      "reason": "Remove a repeated sentence after clarifying the two contributions and their path dependence."
+    },
+    {
+      "paragraph": "P002",
+      "operation": "replace_exact_span",
+      "old": "We examine",
+      "new": "This study examines",
+      "reason": "Apply the recovered abstract-local impersonal-style requirement while preserving the sentence content and authorial wording elsewhere."
+    },
+    {
+      "paragraph": "P002",
+      "operation": "replace_exact_span",
+      "old": "We provide",
+      "new": "The analysis provides",
+      "reason": "Apply the same abstract-local impersonal style; do not expand it into an unsupported global rewrite."
+    }
+  ]
+}

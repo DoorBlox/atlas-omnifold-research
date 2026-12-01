@@ -1,11 +1,21 @@
 # Selected manuscript custody and publication
 
-The owner explicitly authorized publication of the selected manuscript to this public repository on **2 December 2026**; see [AUTH-2026-12-02-MANUSCRIPT](../docs/AUTHORIZATIONS.md#auth-2026-12-02-manuscript). This supersedes the earlier default no-public-manuscript rule only for that selected file.
+The owner authorized the selected manuscript in this public repository on **2 December 2026** and continued with focused review/revision publication; see [AUTHORIZATIONS](../docs/AUTHORIZATIONS.md). The grant remains specific to this manuscript and its separately identified reviewed derivative.
 
-**Selected:** `ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx`. Historical expected SHA-256: `e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62`.
+## Preserved selected original
 
-**Current availability: missing. No DOCX has been uploaded here.** The repository has the identity and retrieval instructions, not reconstructible bytes. [Issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) records the exact source dependency.
+- File: [ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx](current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx).
+- SHA-256: `e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62`; size: **550,867 bytes**.
+- Received as the same filename with upload suffix `(1)`; byte identity matches exactly.
+- Inventory: 112 top-level paragraphs, three numerical tables, four embedded PNG figures, 14 references and one native OMML equation; other equations remain editable formatted Word text. Original rendering has 12 pages.
+- The original remains the author-selected baseline. It is not silently replaced by an assistant revision, v0.6 or the older school Google Doc.
 
-On receipt, verify the actual file/hash and compare any legitimate newer version before choosing a baseline. Preserve the received original, inspect its document metadata/content, register `manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx` in the canonical state/source catalog, publish through a focused PR, and verify remote bytes. A different file must not be silently relabeled as this one.
+Local source recovery and identity verification are complete. Consult the [actual-file verification record](../docs/reviews/2026-12-02-manuscript/verification.json) and live [issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) for remote-byte verification and closure; do not infer remote publication merely from this custody record.
 
-The older Google Doc article and assistant v0.6 are historical. Private chat archives, full draft backups, school records, other students' content and credentials are outside this grant. Do not add placeholder DOCX bytes or a fabricated review merely to satisfy a path check.
+## Separate reviewed candidate
+
+Candidate path: `manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx`. Exact candidate identity, render checks, scientific/citation review and edits are recorded in the [artifact registry](../docs/ARTIFACT_REGISTRY.md) and [review checkpoint](../docs/reviews/2026-12-02-manuscript/README.md). It remains **proposed for author/adviser review**, without accepted-version status or a journal-readiness claim.
+
+The public recovery bundle includes the exact registered selected original, reports and revision recipe. The separately named candidate binary is outside the current bundle allowlist; recover it from the verified GitHub revision and check its hash. Do not expand the allowlist to arbitrary manuscript/private binaries.
+
+Private chat archives, draft backups, school records, other students' content and credentials remain outside the grant. The final presentation is explicitly deferred; no deck is part of this checkpoint.

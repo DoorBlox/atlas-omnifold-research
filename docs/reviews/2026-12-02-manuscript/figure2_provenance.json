@@ -1,0 +1,34 @@
+{
+  "change": "Extend both panels to -3 percentage points; retain all 12 source values and comparator order",
+  "inputs": {
+    "results/four-cell-v1/tables/joint_cells.csv": "518b3988c658b4aaadd51286eb447debf0291fd8023a962a30b41aa1f2be326b",
+    "results/four-cell-v1/tables/marginal_association.csv": "1c45c4d4b8ba5f972e967e3b96c3bb4f0b047a002a6ccf1f895bc2e7599293a4"
+  },
+  "outputs": {
+    "figure2_signed_differences.png": "f99fad9dd9f43d0221378bcdc1ba48835e1387625e0f1238b58f7b863382305c",
+    "figure2_signed_differences.svg": "a6354b310e7fbcf8e601fa57c7ba68122b72a7aa479894c8a7894d0eea82261e"
+  },
+  "plotted_values_percentage_points": {
+    "real": {
+      "LL": -0.5447371317790162,
+      "LH": 0.912745668476421,
+      "HL": -0.9242881005310233,
+      "HH": 0.5562795638336171,
+      "Mass low": 0.3680085366974062,
+      "Tracks low": -1.4690252323100395
+    },
+    "pseudo": {
+      "LL": -1.2375502097867197,
+      "LH": -1.0600158715228722,
+      "HL": 1.0411901826672927,
+      "HH": 1.2563758986422924,
+      "Mass low": -2.2975660813095877,
+      "Tracks low": -0.19636002711943545
+    }
+  },
+  "axis_limits": [
+    -3.0,
+    2.0
+  ],
+  "matplotlib_version": "3.10.8"
+}

@@ -6,7 +6,7 @@
 
 **Project:** `DoorBlox/atlas-omnifold-research`. Independent descriptive four-cell secondary analysis of the 2024 ATLAS OmniFold Z+jets event-weight release.
 
-**Current objective:** Continue the source-to-claim author-manuscript review; prepare final KTI presentation only after the manuscript and actual brief are ready.
+**Current objective:** Review the separately identified manuscript revision with the author/adviser, resolve declarations and the actual KTI brief; keep final presentation production deferred.
 
 ## Recover authority
 
@@ -20,9 +20,9 @@ Resolve the live default-branch SHA and read dependent files at that same revisi
 
 **SHA-256:** `e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62`
 
-**Availability:** `missing`; source `manuscript-current`.
+**Availability:** `available`; source `manuscript-current`.
 
-Actual selected DOCX bytes are unavailable here. Obtain the exact author file; do not substitute assistant v0.6 or an unverified Google Docs copy.
+[Verified manuscript](manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx).
 
 Preserve the author's voice and identify revisions separately. Publication permission is limited by `AUTH-2026-12-02-MANUSCRIPT` in the authorization record.
 
@@ -34,12 +34,13 @@ Software and workflow checks do not establish scientific calibration or human ap
 
 ## Next action
 
-**W4-DOCX: Recover and verify the selected author DOCX (issue 8), then audit its paragraphs, citations, equations, tables and figures against the completed evidence map (issue 9)**
+**W4-REVIEW: Review the separately identified manuscript candidate with the author/adviser; resolve declarations and the current KTI brief before final presentation work**
 
-[Action issue](https://github.com/DoorBlox/atlas-omnifold-research/issues/8).
+[Action issue](https://github.com/DoorBlox/atlas-omnifold-research/issues/9).
 
-- **SOURCE-DOCX:** Only historical filename/hash are available; actual selected DOCX bytes have not been recovered. Next input: Author attaches the exact selected DOCX or supplies an independently authorized accessible file.
-- **PRESENTATION-REQUIREMENTS:** Final presentation duration, audience/language, rubric and current template are not established by available evidence. Next input: Obtain the actual presentation instructions before final deck production; evidence review and outline preparation can proceed.
+- **MANUSCRIPT-ACCEPTANCE:** The selected original has been recovered and audited; the separately identified revision is not yet accepted by the author or adviser. Next input: Author/adviser reviews the specific candidate and its edit ledger, then records any acceptance or requested changes.
+- **AUTHOR-DECLARATIONS:** Affiliation, contributions, funding/conflicts and applicable AI-assistance or submission declarations require author/adviser facts and approval. Next input: Provide or confirm those facts against the actual school or venue policy; do not invent them.
+- **PRESENTATION-REQUIREMENTS:** The exact presentation template is now accessible and fully inspected. It does not state the actual talk/Q&A allocation, hard final slide cap, assessment rubric, deadline or submission format; author/adviser acceptance is also still pending. Next input: Confirm the missing timing and assessment/submission requirements when available. Use the inspected template for later planning, but keep final deck production deferred as requested.
 
 Detailed work: [research plan](plans/RESEARCH_PLAN.md) and [issues](docs/ISSUE_REGISTER.md).
 
@@ -52,6 +53,12 @@ Detailed work: [research plan](plans/RESEARCH_PLAN.md) and [issues](docs/ISSUE_R
 - [Detailed scientific and reproducibility review](docs/reviews/2026-12-02/SCIENTIFIC_REVIEW.md)
 - [Released claim/evidence map](docs/reviews/2026-12-02/CLAIM_EVIDENCE_MAP.md)
 - [Primary metadata audit of all 14 DOI seeds](docs/reviews/2026-12-02/BIBLIOGRAPHY_METADATA_AUDIT.md)
+- [Actual selected-manuscript review and custody checkpoint](docs/reviews/2026-12-02-manuscript/README.md)
+- [Actual manuscript scientific audit](docs/reviews/2026-12-02-manuscript/SCIENTIFIC_AUDIT.md)
+- [Actual manuscript citation audit](docs/reviews/2026-12-02-manuscript/CITATION_AUDIT.md)
+- [Manuscript revision edit ledger](docs/reviews/2026-12-02-manuscript/EDIT_LEDGER.md)
+- [Manuscript verification evidence](docs/reviews/2026-12-02-manuscript/verification.json)
+- [Current source and presentation-template readiness](docs/reviews/2026-12-02-manuscript/SOURCE_READINESS.md)
 - [Capability observations](docs/migrations/2026-12-02/CAPABILITIES.json)
 - [Migration receipt](docs/migrations/2026-12-02/RECEIPT.md)
 - [Fresh-context recovery](docs/migrations/2026-12-02/RECOVERY_TEST.md)

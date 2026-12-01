@@ -1,16 +1,18 @@
 # Open questions and evidence dependencies
 
-This is a knowledge-question index, not another live task queue. Current next action is in [CURRENT_STATE](CURRENT_STATE.md); actionable records are linked below.
+This is a knowledge-question index, not another live task queue. The next action is in [CURRENT_STATE](CURRENT_STATE.md); actionable records are linked below.
 
 | Question | Current evidence | Resolution route |
 | --- | --- | --- |
-| Where are the actual selected DOCX bytes? | Historical filename/hash; inspected older school copy does not establish identity | Owner attachment or independently authorized source, then verify [issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) |
-| Are all current manuscript claims/citations supported? | Frozen release available; actual selected bibliography and text unavailable | Recover file, perform bidirectional source-to-claim audit in [issue 9](https://github.com/DoorBlox/atlas-omnifold-research/issues/9) |
-| Did the DOI seed list pass through v0.3, v0.6, or both? | Seed header says v0.3, later README/PR #7 said v0.6 | Compare actual earlier versions; preserve identifiers and mark intermediate lineage unresolved |
-| Is a unique 2D source-correlation model physically justified? | Four conditional alternatives; official 1D helper inspected; no official 2D recipe established | Domain/statistical evidence in [issue 2](https://github.com/DoorBlox/atlas-omnifold-research/issues/2) |
+| Has the exact selected DOCX been recovered? | **Yes**: actual attachment matches the historical hash; byte-exact original is registered | [Custody](ARTIFACT_REGISTRY.md); issue 8 closure follows actual remote-byte verification |
+| Is the reviewed candidate accepted? | Actual-file scientific/citation audits and focused corrections exist; original remains selected | Author/adviser reviews the specific candidate and [edit ledger](reviews/2026-12-02-manuscript/EDIT_LEDGER.md) in [issue 9](https://github.com/DoorBlox/atlas-omnifold-research/issues/9) |
+| Are actual citations internally complete? | All 14 bibliography entries are cited, all identified author–year citations resolve; static text has no verified live Zotero fields | [Citation audit](reviews/2026-12-02-manuscript/CITATION_AUDIT.md); obtain genuine manager export only if required |
+| Did the DOI seeds pass through v0.3, v0.6, or both? | Actual selected bibliography is now known, but historical seed header and later documentation still disagree about intermediate lineage | Compare earlier files only if this historical provenance question becomes necessary; retain identifiers |
+| Is the NN `/R` convention calibrated for the released median estimator? | Helper arithmetic is pinned; ATLAS describes median weights; the current model is explicitly conditional | Separate statistical/source investigation if inference is expanded; no silent divisor or release change |
+| Is a unique 2D source-correlation model physically justified? | Four conditional alternatives; official 1D helper inspected; no unique official 2D recipe established | Domain/statistical evidence in [issue 2](https://github.com/DoorBlox/atlas-omnifold-research/issues/2) |
 | Is repeated full-unfolding coverage established? | One known-target example and conditional diagnostics | Independent appropriate validation; G8/G15 remain unresolved |
-| Does the current KTI meet actual school/adviser expectations? | Private guidance inspected; administrative scope and older article need reconciliation | Owner/adviser decision and exact current manuscript; no public private-source dump |
-| What are final presentation requirements? | Final duration, audience/language, rubric and required template not established | Obtain actual instructions in [issue 10](https://github.com/DoorBlox/atlas-omnifold-research/issues/10) |
-| Is final journal compliance possible now? | No selected venue-specific authoritative guideline and no actual current DOCX in this session | Select appropriate scope and obtain guidelines; do not claim journal-ready status |
+| Does the current KTI meet actual school/adviser expectations? | Private guidance and relevant sources inspected; the candidate has not received human acceptance | Author/adviser decision against the current brief; no public private-source dump |
+| What final presentation requirements remain? | Exact template fully inspected after successful access retry; structure/design guidance known, but actual timing, hard final slide cap, rubric, deadline and submission format are unstated | Confirm only those missing brief details for [issue 10](https://github.com/DoorBlox/atlas-omnifold-research/issues/10); do not make the deck yet |
+| Is final journal compliance established? | No selected venue-specific guideline or complete approved author declarations | Obtain applicable guidelines and human facts if journal finalization is pursued; no journal-ready claim |
 
-For each resolution record source, date, actual observation, inference boundary and affected artifact/version. Do not erase the prior uncertainty from history.
+Record the source, date, observed evidence, inference boundary and affected version for each resolution. Earlier migration missing-source records remain historical, while current custody is recovered.

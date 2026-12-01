@@ -71,3 +71,14 @@ The research accumulated many append-only phase-7 reports during debugging. **Th
 
 - [Released claim/evidence map](reviews/2026-12-02/CLAIM_EVIDENCE_MAP.md) and [14-entry primary-source metadata audit](reviews/2026-12-02/BIBLIOGRAPHY_METADATA_AUDIT.md).
 - [No-history recovery test](migrations/2026-12-02/RECOVERY_TEST.md) with [raw response](migrations/2026-12-02/RECOVERY_REPORT.md).
+
+## Recovered-manuscript continuation records
+
+- [Actual-file checkpoint](reviews/2026-12-02-manuscript/README.md): exact selected-source custody, separate candidate and remaining decisions.
+- [Scientific audit](reviews/2026-12-02-manuscript/SCIENTIFIC_AUDIT.md): equations, numeric cells, comparator semantics and actual embedded figures.
+- [Citation audit](reviews/2026-12-02-manuscript/CITATION_AUDIT.md): all 14 actual references, bidirectional citations and precise support limits.
+- [Edit ledger](reviews/2026-12-02-manuscript/EDIT_LEDGER.md) and [verification](reviews/2026-12-02-manuscript/verification.json): deliberate changes, parent/candidate identities, preservation/render and actual publication evidence.
+
+These later records supersede the earlier missing-source limitation for current custody. Earlier reports remain unchanged evidence of what was known at their checkpoint.
+
+- [Current source/template readiness](reviews/2026-12-02-manuscript/SOURCE_READINESS.md): successful later access and confirmed requirements, with private source content excluded.

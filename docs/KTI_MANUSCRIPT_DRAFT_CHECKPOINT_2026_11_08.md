@@ -14,7 +14,7 @@ The user-supplied ChatGPT-session file **`Manuscript_Draft(1).docx`** is the com
 - **DOCX SHA-256:** `c2b64c4e9eb19f9da9f9fdcd431b3255cf99be55256299c40dfbc32ac56e457d` (local uploaded file `Manuscript_Draft(1).docx`, 551,763 bytes). This identifies the manuscript read at this checkpoint.
 - **Storage boundary:** The binary Word file was provided as a conversation attachment, **not uploaded to this public GitHub repository**. Its content must not be assumed recoverable from this checkpoint alone. To continue editing its layout or prose in a fresh environment, locate the conversation attachment or obtain the exact DOCX; compare its SHA-256 before claiming it is the same version.
 
-The Google Doc [79_Muhammad Wahid Hisyam](https://docs.google.com/document/d/1rTafCdT6ESCpH43HtrssArHpiUzVEhoYABzwQJewQ00/edit) has four tabs (RESEARCH PLAN, TARGET JOURNALS AND READING SOURCES, IMRAD, ARTICLE). Its **ARTICLE tab is an earlier working draft**, not a verified copy of this full Word manuscript. The prior bibliography/source audit deliberately did not overwrite ARTICLE. **No Google Doc edits were made for this GitHub checkpoint.**
+The Google Doc private school working document (source locator withheld) has four tabs (RESEARCH PLAN, TARGET JOURNALS AND READING SOURCES, IMRAD, ARTICLE). Its **ARTICLE tab is an earlier working draft**, not a verified copy of this full Word manuscript. The prior bibliography/source audit deliberately did not overwrite ARTICLE. **No Google Doc edits were made for this GitHub checkpoint.**
 
 ## 2. Frozen numerical results — unchanged
 
@@ -63,3 +63,6 @@ The Word draft has **three** numerical tables, even though an earlier blueprint 
 First read [master handoff](START_HERE_HANDOFF.md), the [canonical scope blueprint](../plans/KTI_DESCRIPTIVE_SCOPE_BLUEPRINT_2026_11_08.md), this checkpoint, and the [fixed evidence bundle](../results/four-cell-v1/README.md). **Work on manuscript review and submission readiness, not fresh large-scale extraction or an uncalibrated p-value.** If the Word attachment is unavailable, state that constraint and request the exact document rather than treating the older Google Doc ARTICLE as identical.
 
 **Verification for this checkpoint:** manuscript inventory and SHA were checked locally; numerical results, repo source and prior CI were inspected. GitHub changes here are documentation only; **no fresh CI success is claimed**.
+
+
+Privacy maintenance, 2026-12-02: private source locators and tab identifiers were removed from this historical record. Its substantive research decisions and historical execution claims are unchanged; retrieve private sources only through an owner-authorized route.

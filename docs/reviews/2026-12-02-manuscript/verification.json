@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Jakarta",
+  "baseline_revision": "b7551bfae7e2c17b87a78bd1ece25007f3a58618",
+  "baseline_changes_since_requested_migration_checkpoint": 0,
+  "original": {
+    "path": "manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx",
+    "sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
+    "bytes": 550867,
+    "historical_sha_match": true,
+    "upload_suffix_difference_only": true
+  },
+  "review_candidate": {
+    "path": "manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx",
+    "sha256": "07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6",
+    "bytes": 555652,
+    "author_adviser_acceptance": "PENDING"
+  },
+  "numerical_review": {
+    "word_table_values_passed": 56,
+    "word_table_values_checked": 56,
+    "variance_share_claims_passed": 7,
+    "variance_share_claims_checked": 7,
+    "frozen_release_payloads_passed": 13,
+    "frozen_release_payloads_checked": 13,
+    "independent_association_arithmetic": "PASS"
+  },
+  "preservation": {
+    "unchanged_word_tables": 3,
+    "unchanged_native_OMML_objects": 1,
+    "unchanged_other_figures": 3,
+    "unchanged_reference_entries": 14
+  },
+  "visual_qa": {
+    "status": "PASS",
+    "reviewer": "primary assistant",
+    "method": "render final DOCX, inspect every page image",
+    "rendered_pages": 13,
+    "inspected_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "checks": [
+      "edited run-boundary spacing",
+      "editable equation rendering",
+      "three complete tables",
+      "all four figures and captions",
+      "Figure 2 negative bar and label inside common axes",
+      "reference line wrapping",
+      "no clipped text or overlap observed"
+    ],
+    "rendered_pdf_sha256": "1169c476daa27b831195bd9fcc4c2f250f0ae9c277d91477816960f469bda798",
+    "page_image_sha256": {
+      "page-1.png": "049b9f76e52ce4f55ef124e775e71e5029761cad8325b8de2ac20fa47ae036d9",
+      "page-2.png": "3825cc5c2cc39010addb38138dae9d2d74f04a6b912b89b6b6f28b2858e626d4",
+      "page-3.png": "c09b63108c3d6a4628375066147bb2cad1f2d4d09f027a96da100e670bfe259b",
+      "page-4.png": "0e9987a2f664481797ebf672a8a13b483cb621a757b1481a763a30fe1a751d44",
+      "page-5.png": "e1ccf3dcfc3faf50a6a23db9a072d897e1cff8deb4e965a41c29116dcace7c4e",
+      "page-6.png": "30e05c9b7503910b54d5ffe6c14d80d73edb80e844cd5756566a59530369e796",
+      "page-7.png": "cc283cf1d2f7715ee1309e97ff0b28e31960497e95816d6a359f598f07d5650b",
+      "page-8.png": "d8c544e363e6de0ac75e5b90c9dc6c142e162a061aa48599f168dc933c5b3b9d",
+      "page-9.png": "a236f2a2aa5a746c758bcb06b187e4a40c7c7cb9e13ffa1412b29a891dc2befc",
+      "page-10.png": "7e82275217cf677cfe372ecebb8071b97024bae3a582925a1176eb8c708aa8be",
+      "page-11.png": "4424c368acb213302006d8528b3dc8bf0263abccbb84ec5bb62b727546ac09fc",
+      "page-12.png": "d508a3163da6116fb50f765413649e69b2eaa31a9f1ab5dc01109d133560b55b",
+      "page-13.png": "db4b932ebfc8b7a3f3e19cdb8a67f49ab211789efed151cd9030386c13d1bd44"
+    },
+    "render_artifacts": "local QA only; not published manuscript deliverables",
+    "last_abstract_edit_review": {
+      "changed_page": 1,
+      "changed_page_visually_reinspected": true,
+      "pages_2_through_13": "PNG bytes identical to the previously inspected pages",
+      "final_candidate_sha256": "07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6"
+    }
+  },
+  "build_dependencies": {
+    "python": "3.12.14",
+    "python_docx": "1.2.0",
+    "lxml": "6.1.1",
+    "matplotlib": "3.10.8"
+  },
+  "scope": {
+    "source_original_unchanged": true,
+    "frozen_numerical_release_changed": false,
+    "experimental_unfolding_rerun": false,
+    "new_presentation_created": false,
+    "private_source_publication": false,
+    "scientific_gates": {
+      "G5": "PROVISIONAL",
+      "G8": "UNVERIFIED",
+      "G11": "ONE_KNOWN_TARGET_CASE",
+      "G12": "UNVERIFIED",
+      "G15": "NO-GO"
+    }
+  },
+  "repository_checks": {
+    "status": "LOCAL_PASS_REMOTE_CI_PENDING",
+    "scientific_regressions": {
+      "status": "PASS",
+      "passed": 130,
+      "duration_seconds": 1.25,
+      "scope": "same 20 test modules as atlas-phase7-lite workflow",
+      "warning": "One runtime anyio plugin uses a deprecated pytest alias; no test failure"
+    },
+    "workflow_tests": {
+      "status": "PASS",
+      "passed": 35,
+      "duration_seconds": 0.5,
+      "command": "python -m pytest -q tests/test_project_workflow.py"
+    },
+    "legacy_docs": {
+      "status": "PASS",
+      "active_documents": 35,
+      "frozen_payloads": 13,
+      "command": "python scripts/validate_research_docs.py"
+    },
+    "adapter": {
+      "status": "PASS",
+      "command": "python scripts/project_workflow.py validate"
+    },
+    "isolated_recipe_rebuild": {
+      "status": "PASS",
+      "rebuilt_candidate_sha256": "07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6",
+      "separate_fresh_audit_directory": true,
+      "generated_evidence_byte_matches": {
+        "edit_ledger.json": true,
+        "figure2_provenance.json": true,
+        "structural_verification.json": true,
+        "figures/figure2_signed_differences.png": true,
+        "figures/figure2_signed_differences.svg": true
+      },
+      "published_evidence_overwrite_prevention": "Recipe now refuses an existing audit output directory and writes outside the recorded review by default"
+    },
+    "prepublication_recovery_bundle": {
+      "status": "PASS",
+      "sha256": "fa311fb030d153e9307177ed30413dacbe7a8d16476ce2c82048f2c0c3ce7eb3",
+      "entries": 181,
+      "original_hash_verified": true,
+      "reviewed_docx_excluded_as_documented": true,
+      "scope": "staged prepublication snapshot before this receipt update; final-head CI rebuild required"
+    }
+  },
+  "publication": {
+    "status": "NOT_YET_PUBLISHED",
+    "remote_original_hash_verified": false,
+    "remote_candidate_hash_verified": false
+  },
+  "recovery_bundle_scope": {
+    "selected_original_included": true,
+    "reviewed_docx_included": false,
+    "replacement_png_included": false,
+    "replacement_svg_and_recipe_included": true,
+    "candidate_recovery": "individual repository file or recipe rebuild with hash and render verification"
+  },
+  "repository_preservation": {
+    "baseline_tracked_paths_retained": 172,
+    "protected_paths_byte_identical": 87,
+    "protected_prefixes": [
+      "src/",
+      "tests/",
+      "results/",
+      "data/derived/",
+      ".github/"
+    ],
+    "changed_protected_paths": [],
+    "new_path_allowlist": "PASS",
+    "private_source_identifier_scan": "PASS"
+  },
+  "source_review_status": {
+    "exact_template": "READ_AFTER_ACCESS_RETRY",
+    "template_pages": 14,
+    "presentation_created": false,
+    "private_source_identifiers_published": false,
+    "requirements_missing_from_template": [
+      "total duration",
+      "question-period allocation",
+      "hard final slide limit",
+      "assessment rubric",
+      "current deadline",
+      "submission format"
+    ]
+  },
+  "revision_operations": {
+    "exact_span_or_sentence_changes": 54,
+    "original_paragraphs_changed": 28,
+    "inserted_provenance_paragraphs": 1,
+    "ledger_total": 55
+  },
+  "publication_preflight": {
+    "first_tree_attempt": "REJECTED_BY_AUTOMATIC_APPROVAL_REVIEW",
+    "reason": "A retained private school-document URL was present in the source catalog and artifact registry.",
+    "resolution": "Removed the private school-document locator from the current source catalog, artifact registry and four inherited historical documents; private tab identifiers were also removed. Non-identifying source roles and substantive historical claims remain. Git history was not rewritten.",
+    "new_attempt_requires": "Satisfied: current tracked Markdown/JSON locator scan, workflow validation and staged whitespace check passed; no private source locator in payload.",
+    "sanitized_files": [
+      "docs/SOURCES.json",
+      "docs/ARTIFACT_REGISTRY.md",
+      "plans/KTI_DESCRIPTIVE_SCOPE_BLUEPRINT_2026_11_08.md",
+      "plans/KTI_REVISED_SCOPE_PUBLICATION_BLUEPRINT_2026_11_08.md",
+      "docs/KTI_MANUSCRIPT_DRAFT_CHECKPOINT_2026_11_08.md",
+      "docs/HANDOFF_HISTORY.md"
+    ],
+    "fresh_scan": "PASS: no Google Docs/Drive private locators or the removed document identifier remain in current repository Markdown/JSON"
+  }
+}

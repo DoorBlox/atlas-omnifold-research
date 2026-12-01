@@ -35,7 +35,7 @@ The user's seven-page Executive Summary PDF was **fact-checked, not adopted**: [
 
 ## 2026-11-08 — Scope reconciliation and publication plan (canonical)
 
-The primary KTI is now a **descriptive, reproducible four-cell secondary analysis** with the canonical title *A Reproducible Four-Cell Analysis of Leading Charged-Jet Mass and Track Multiplicity in ATLAS 2024 OmniFold Z+Jets Data*. The [single canonical scope/publication blueprint](../plans/KTI_DESCRIPTIVE_SCOPE_BLUEPRINT_2026_11_08.md) records the two research questions and objectives, frozen ATLAS data and comparator distinctions, 29-source provisional covariance scope, internal gate meanings, exact scientific nonclaims, journal realism, manuscript architecture, work units B00–B08, dependencies, acceptance and rollback. The four tabs of the [school Google Doc](https://docs.google.com/document/d/1rTafCdT6ESCpH43HtrssArHpiUzVEhoYABzwQJewQ00/edit) were updated in place while preserving the school tables and guidance. The ARTICLE tab uses plain-language limitations, not G-code jargon. The older duplicate publication blueprint is a redirect to the canonical file. **Nov-18 numerical package done; full manuscript, Zotero audit, adviser review, visual figure/PDF QA and journal suitability are pending. G15 remains NO-GO.**
+The primary KTI is now a **descriptive, reproducible four-cell secondary analysis** with the canonical title *A Reproducible Four-Cell Analysis of Leading Charged-Jet Mass and Track Multiplicity in ATLAS 2024 OmniFold Z+Jets Data*. The [single canonical scope/publication blueprint](../plans/KTI_DESCRIPTIVE_SCOPE_BLUEPRINT_2026_11_08.md) records the two research questions and objectives, frozen ATLAS data and comparator distinctions, 29-source provisional covariance scope, internal gate meanings, exact scientific nonclaims, journal realism, manuscript architecture, work units B00–B08, dependencies, acceptance and rollback. The four tabs of the private school working document (source locator withheld) were updated in place while preserving the school tables and guidance. The ARTICLE tab uses plain-language limitations, not G-code jargon. The older duplicate publication blueprint is a redirect to the canonical file. **Nov-18 numerical package done; full manuscript, Zotero audit, adviser review, visual figure/PDF QA and journal suitability are pending. G15 remains NO-GO.**
 
 
 
@@ -386,3 +386,6 @@ At checkpoint time, latest repository HEAD prior to this handoff was `cd7773d179
 ---
 
 **Maintenance rule:** at the end of each substantial new milestone, update THIS document's top-level status, last successful run, superseded findings, and next actions. Keep historical evidence in the linked checkpoints. This handoff is a snapshot, not permission to bypass verification.
+
+
+Privacy maintenance, 2026-12-02: private source locators and tab identifiers were removed from this historical record. Its substantive research decisions and historical execution claims are unchanged; retrieve private sources only through an owner-authorized route.
