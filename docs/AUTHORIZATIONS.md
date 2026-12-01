@@ -47,6 +47,13 @@ These records preserve the owner's actual instructions. They are evidence of int
 - **Boundaries:** no new raw-data acquisition, calibrated inference, external messages, official submission, spending, deployment, approval bypass or invented personal facts. The user's willingness to paraphrase is permission for drafting, not a reason to alter numerical facts, obscure source attribution or make unsupported authorship/AI-use claims.
 - **Status:** active for this deadline completion and preparation task. No unattended work or guaranteed assessment outcome is implied.
 
+## AUTH-2026-12-02-AUTHOR-REWRITE
+
+- **Source:** after recovery of the finishing branch, the author explicitly says the generated manuscript will not be the submitted version, will be used to paraphrase the entire article from start to finish, and asks for guidance on what its contents mean.
+- **Scope:** explain the reference manuscript in order, clarify concepts and evidence, review the author's rewritten paragraphs for scientific meaning and consistency, and retain the existing learning/presentation materials as support.
+- **Decision:** the generated assessment manuscript is a reference draft, not an accepted submission. A future author-written version must be received and identified before it can be reviewed, selected or synchronized to other working documents.
+- **Continuity:** the existing permission for routine verified repository checkpoints remains; no public or school submission, invented acceptance or silent replacement of a manuscript follows from this tutoring request.
+
 ## What remains unchanged
 
 G5 PROVISIONAL; G8 UNVERIFIED; G11 one known-target case; G12 UNVERIFIED; G15 NO-GO for calibrated generator significance. These can be reexamined with evidence; a workflow approval, test badge or wording edit cannot upgrade them. Published numerical v1 and derived inputs remain frozen. No unattended assistant execution is configured or promised.

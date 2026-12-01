@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-12-02",
+  "timezone": "Asia/Jakarta",
+  "recovered_branch_revision": "ec2a216d0aa029543ceec633a99f6195cc254d3d",
+  "status": "EXISTING_NATIVE_DECK_RECOVERED_AND_VERIFIED",
+  "remote_mutations": "NONE",
+  "slide_count": 21,
+  "native_page_size_points": [
+    720,
+    405
+  ],
+  "checks": {
+    "ordered_slide_titles_match_public_plan": "21/21",
+    "English_speaker_notes_and_evidence_match_public_plan": "21/21",
+    "PPTX_export_contains_complete_speaker_notes": "21/21",
+    "visible_minimum_explicit_font_pt": 18,
+    "structural_checker": "PASS_0_issues",
+    "real_cell_percentages_match_frozen_release": "8/8 at 4 decimal places",
+    "marginal_bar_values_and_geometry": "PASS",
+    "conditional_SE_range_values_and_geometry": "PASS",
+    "PDF_export_and_render": "PASS_21_pages",
+    "all_rendered_pages_visually_inspected": "PASS_21_pages",
+    "new_visual_defects_requiring_repair": "NONE"
+  },
+  "max_native_geometry_error_pt": 0.01174064750604753,
+  "native_geometry_tolerance_pt": 0.013,
+  "source_hashes": {
+    "docs/presentations/2026-12-03/SLIDE_CONTENT.json": "f71441ce47d8d4c073900555e6ed0f78d4b4b46787fa1ad04791bd36bee7f2a2",
+    "docs/presentations/2026-12-03/SPEAKER_NOTES.md": "5448d07eefff9500181fefcf20c250db0fbee773582601e1ccea6ab08a38bdbe",
+    "results/four-cell-v1/tables/joint_cells.csv": "518b3988c658b4aaadd51286eb447debf0291fd8023a962a30b41aa1f2be326b",
+    "results/four-cell-v1/tables/marginal_association.csv": "1c45c4d4b8ba5f972e967e3b96c3bb4f0b047a002a6ccf1f895bc2e7599293a4",
+    "results/four-cell-v1/tables/scenario_sensitivity.csv": "f311bc4c298bd77e4facaf15e9c9d8641f3abdf7cf74fb95f97896c703840133"
+  },
+  "private_delivery": "Existing native deck plus downloaded PPTX and PDF retained outside public repository. Exact live route is supplied only to the owner.",
+  "limitations": [
+    "Author/adviser acceptance and true personal reflection remain unrecorded.",
+    "Actual talk and Q&A duration remain unknown; slide routes are rehearsal options.",
+    "Fresh visual QA concerns the native PDF export. PPTX content and notes were structurally verified; PowerPoint rendering may vary by installed fonts.",
+    "No raw-data or full unfolding rerun, calibrated inference, school submission or independent human review is claimed.",
+    "Original template, private file identifiers, account and folder routes, snapshots and exports are excluded from public Git."
+  ]
+}

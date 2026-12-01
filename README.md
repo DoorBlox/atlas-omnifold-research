@@ -41,7 +41,11 @@ The selected original was recovered on 2 December 2026 and its actual hash match
 
 This is a **descriptive secondary analysis**. The DD/Sherpa source model remains provisional (G5), repeated-unfolding coverage and a validated two-dimensional model remain unverified (G8/G12), and only one known-target pseudodata case has been checked (G11). **G15 stays NO-GO** for calibrated generator-compatibility significance.
 
-Read [current status](docs/RESEARCH_STATUS.md), [open issues](docs/ISSUE_REGISTER.md), [research plan](plans/RESEARCH_PLAN.md), [short handoff](docs/START_HERE_HANDOFF.md), and the [historical report index](docs/REPORT_REGISTER.md). All 14 actual manuscript references were reconciled with their citations; a genuine reference-manager export, author declarations and school/journal acceptance remain separate. The owner explicitly deferred final presentation production.
+Read [current status](docs/RESEARCH_STATUS.md), [open issues](docs/ISSUE_REGISTER.md), [research plan](plans/RESEARCH_PLAN.md), [short handoff](docs/START_HERE_HANDOFF.md), and the [historical report index](docs/REPORT_REGISTER.md). All 14 actual manuscript references were reconciled with their citations; a genuine reference-manager export, author declarations and school/journal acceptance remain separate. The later deadline-completion instruction superseded the earlier presentation deferral.
+
+## Assessment manuscript and presentation preparation
+
+The [completed preparation package](docs/finish/2026-12-02/README.md) contains the separately identified 13-page [assessment manuscript](manuscripts/revisions/2026-12-02-finish/ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.docx), [study guide](docs/finish/2026-12-02/STUDY_GUIDE.md), [decision map](docs/finish/2026-12-02/DECISION_MAP.md), [defense questions](docs/finish/2026-12-02/DEFENSE_QUESTIONS.md), and [presentation speaker notes](docs/presentations/2026-12-03/SPEAKER_NOTES.md). The editable 21-slide presentation remains in the owner's private project folder; its source template and identifying route are not published here. Author review, truthful declarations, timing and rehearsal remain separate from artifact preparation. The preserved original and frozen numerical release are unchanged.
 
 ## Durable workflow and current review
 

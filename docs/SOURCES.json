@@ -418,13 +418,13 @@
       "kind": "manuscript",
       "classification": "public",
       "access_status": "available_public",
-      "authority_role": "Separately identified finishing draft derived from the verified selected author manuscript; author acceptance remains open",
+      "authority_role": "Verified assistant-prepared reference for the author’s complete personal rewrite; explicitly not the intended submitted manuscript",
       "version_observed": "SHA-256 9f244dc0e5f23501d882e00be826d6cecc912e6415bfe4de50afe8b71aee91a9; 555866 bytes; 13-page visual QA passed; reviewed parent 07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6",
       "checked_at": "2026-12-02",
       "locators": [
         {
           "kind": "url",
-          "url": "https://github.com/DoorBlox/atlas-omnifold-research/blob/main/manuscripts/revisions/2026-12-02-finish/ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.docx"
+          "url": "https://github.com/DoorBlox/atlas-omnifold-research/blob/ec2a216d0aa029543ceec633a99f6195cc254d3d/manuscripts/revisions/2026-12-02-finish/ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.docx"
         },
         {
           "kind": "repo",
@@ -432,10 +432,12 @@
         }
       ],
       "limitations": [
+        "The author explicitly chose to paraphrase the full manuscript personally, with guided explanations; the generated reference is not the version they intend to submit.",
         "The original and earlier reviewed parent remain unchanged. This new draft does not become author-accepted or adviser-approved automatically.",
         "The recovery ZIP excludes separately named DOCX binaries. Recover this version from its recorded Git revision and verify its hash, or reconstruct the reviewed parent and then run the finishing recipe.",
         "Private school sources and unrelated material are not included. Unknown personal declarations remain in a separate checklist."
-      ]
+      ],
+      "publication_revision": "ec2a216d0aa029543ceec633a99f6195cc254d3d"
     },
     {
       "id": "presentation-working-deck",

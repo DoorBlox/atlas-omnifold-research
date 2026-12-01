@@ -6,7 +6,7 @@
 
 **Project:** `DoorBlox/atlas-omnifold-research`. Independent descriptive four-cell secondary analysis of the 2024 ATLAS OmniFold Z+jets event-weight release.
 
-**Current objective:** Review and rehearse the completed descriptive manuscript draft, English presentation and learning package for the imminent assessment; preserve the frozen results and scientific limits.
+**Current objective:** Guide the author through a complete personal rewrite of the reference manuscript, paragraph by paragraph, explaining and checking the scientific meaning; retain the prepared slides and learning package for rehearsal.
 
 ## Recover authority
 
@@ -34,11 +34,11 @@ Software and workflow checks do not establish scientific calibration or human ap
 
 ## Next action
 
-**W7-REHEARSE: Author reviews the completed manuscript and deck, practises the essential explanations and adapts the talk when timing is known**
+**W8-AUTHOR-REWRITE: Explain the reference title and abstract, then check the author’s own wording before proceeding through the manuscript in order**
 
-[Action issue](https://github.com/DoorBlox/atlas-omnifold-research/issues/10).
+[Action issue](https://github.com/DoorBlox/atlas-omnifold-research/issues/9).
 
-- **MANUSCRIPT-ACCEPTANCE:** The owner has authorized further drafting and presentation production. Actual acceptance of a specific revised manuscript or deck remains unrecorded; this does not block producing reviewable drafts. Next input: Author/adviser reviews the completed draft and records corrections or acceptance without treating software checks as scientific approval.
+- **AUTHOR-REWRITE:** The author explicitly says the assistant-generated assessment manuscript will not be the submitted version. It is a reference for a complete personal paraphrase, with guided explanations. Next input: Work through the text in order; receive and check the author’s rewritten paragraphs, then identify the actual new manuscript by its bytes and record any real acceptance or adviser decision.
 - **AUTHOR-DECLARATIONS:** Affiliation, contributions, funding/conflicts and applicable AI-assistance or submission declarations require author/adviser facts and approval. Next input: Provide or confirm those facts against the actual school or venue policy; do not invent them.
 - **PRESENTATION-REQUIREMENTS:** The applicable assessment notice, class context, 3 December presentation date and spoken English preference are now established. Actual talk/Q&A duration, hard slide cap and submission mechanics remain unknown. Next input: Prepare a modular core and backup slides now; adapt the timed route once the school confirms the allocation and submission steps.
 
@@ -69,6 +69,10 @@ Detailed work: [research plan](plans/RESEARCH_PLAN.md) and [issues](docs/ISSUE_R
 - [Completed presentation content and rehearsal routes](docs/finish/2026-12-02/SLIDES_READINESS.md)
 - [Native presentation verification](docs/finish/2026-12-02/SLIDES_VERIFICATION.json)
 - [Complete assessment package entry point](docs/finish/2026-12-02/README.md)
+- [Recovery of the saved finish branch and author rewriting decision](docs/finish/2026-12-02/RECOVERY_RECEIPT.md)
+- [Fresh manuscript byte numerical and visual verification](docs/finish/2026-12-02/RECOVERY_MANUSCRIPT_VERIFY.json)
+- [Fresh native presentation recovery and verification](docs/finish/2026-12-02/RECOVERY_SLIDES_VERIFY.json)
+- [Integrated learning and defence handbook](docs/finish/2026-12-02/LEARNING_HANDBOOK.md)
 - [Capability observations](docs/migrations/2026-12-02/CAPABILITIES.json)
 - [Migration receipt](docs/migrations/2026-12-02/RECEIPT.md)
 - [Fresh-context recovery](docs/migrations/2026-12-02/RECOVERY_TEST.md)

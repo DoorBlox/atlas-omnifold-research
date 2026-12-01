@@ -1,5 +1,7 @@
 # Selective project knowledge index
 
+For the current author-led rewrite, use the [integrated learning handbook](finish/2026-12-02/LEARNING_HANDBOOK.md) and [fresh finish-package recovery](finish/2026-12-02/RECOVERY_RECEIPT.md). The generated assessment manuscript is a reference; the author intends to submit a personal rewrite, which must be received and checked separately. The single current state specifies the next paragraph-level action.
+
 Start with [AGENTS](../AGENTS.md), [generated handoff](../CHATGPT_HANDOFF.md), and the **same revision** of [CURRENT_STATE](CURRENT_STATE.md). Load only the domain needed for the next task. Current task/ownership/blockers live in CURRENT_STATE; this index routes to evidence.
 
 | Need | Read | Authority / caution |

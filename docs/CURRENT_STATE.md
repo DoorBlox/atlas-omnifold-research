@@ -29,7 +29,7 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     "candidate_revision": "de5acfe9992bbb35330a62e34a50e0b42cabaa33"
   },
   "purpose": "Independent descriptive four-cell secondary analysis of the 2024 ATLAS OmniFold Z+jets event-weight release.",
-  "objective": "Review and rehearse the completed descriptive manuscript draft, English presentation and learning package for the imminent assessment; preserve the frozen results and scientific limits.",
+  "objective": "Guide the author through a complete personal rewrite of the reference manuscript, paragraph by paragraph, explaining and checking the scientific meaning; retain the prepared slides and learning package for rehearsal.",
   "selected_manuscript": {
     "filename": "ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx",
     "sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
@@ -46,16 +46,16 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     "G15": "NO-GO"
   },
   "next_action": {
-    "id": "W7-REHEARSE",
-    "title": "Author reviews the completed manuscript and deck, practises the essential explanations and adapts the talk when timing is known",
-    "issue_url": "https://github.com/DoorBlox/atlas-omnifold-research/issues/10"
+    "id": "W8-AUTHOR-REWRITE",
+    "title": "Explain the reference title and abstract, then check the author’s own wording before proceeding through the manuscript in order",
+    "issue_url": "https://github.com/DoorBlox/atlas-omnifold-research/issues/9"
   },
   "blockers": [
     {
-      "id": "MANUSCRIPT-ACCEPTANCE",
-      "source_id": "manuscript-review-candidate",
-      "why": "The owner has authorized further drafting and presentation production. Actual acceptance of a specific revised manuscript or deck remains unrecorded; this does not block producing reviewable drafts.",
-      "unblock": "Author/adviser reviews the completed draft and records corrections or acceptance without treating software checks as scientific approval."
+      "id": "AUTHOR-REWRITE",
+      "source_id": "manuscript-assessment-draft",
+      "why": "The author explicitly says the assistant-generated assessment manuscript will not be the submitted version. It is a reference for a complete personal paraphrase, with guided explanations.",
+      "unblock": "Work through the text in order; receive and check the author’s rewritten paragraphs, then identify the actual new manuscript by its bytes and record any real acceptance or adviser decision."
     },
     {
       "id": "AUTHOR-DECLARATIONS",
@@ -78,12 +78,12 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     },
     {
       "url": "https://github.com/DoorBlox/atlas-omnifold-research/issues/9",
-      "role": "Actual-manuscript audit and reviewed candidate; author/adviser acceptance and declarations remain",
+      "role": "Reference draft verified; author will rewrite the entire manuscript with guided explanations; truthful declarations and actual author/adviser decisions remain",
       "status": "open"
     },
     {
       "url": "https://github.com/DoorBlox/atlas-omnifold-research/issues/10",
-      "role": "English native deck created and all 21 slides visually checked; author review, unknown timing and rehearsal remain",
+      "role": "Existing 21-slide deck recovered and checked with notes; retain for rehearsal and reconcile with the author’s future rewritten manuscript",
       "status": "open"
     },
     {
@@ -189,6 +189,22 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     {
       "label": "Complete assessment package entry point",
       "path": "docs/finish/2026-12-02/README.md"
+    },
+    {
+      "label": "Recovery of the saved finish branch and author rewriting decision",
+      "path": "docs/finish/2026-12-02/RECOVERY_RECEIPT.md"
+    },
+    {
+      "label": "Fresh manuscript byte numerical and visual verification",
+      "path": "docs/finish/2026-12-02/RECOVERY_MANUSCRIPT_VERIFY.json"
+    },
+    {
+      "label": "Fresh native presentation recovery and verification",
+      "path": "docs/finish/2026-12-02/RECOVERY_SLIDES_VERIFY.json"
+    },
+    {
+      "label": "Integrated learning and defence handbook",
+      "path": "docs/finish/2026-12-02/LEARNING_HANDBOOK.md"
     }
   ],
   "ownership": [],
@@ -239,16 +255,24 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     "sha256": "9f244dc0e5f23501d882e00be826d6cecc912e6415bfe4de50afe8b71aee91a9",
     "bytes": 555866,
     "parent_sha256": "07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6",
-    "status": "complete_descriptive_draft_for_author_review",
+    "status": "reference_draft_for_author_paraphrase_not_submission",
     "rendered_pages": 13,
     "evidence": "docs/finish/2026-12-02/MANUSCRIPT_FINISH_SUMMARY.md",
-    "qa_status": "all_13_pages_visually_checked"
+    "qa_status": "all_13_pages_visually_checked",
+    "published_revision": "ec2a216d0aa029543ceec633a99f6195cc254d3d",
+    "fresh_recovery_verification": "docs/finish/2026-12-02/RECOVERY_MANUSCRIPT_VERIFY.json"
   },
   "learning_materials": {
     "study_guide": "docs/finish/2026-12-02/STUDY_GUIDE.md",
     "decision_map": "docs/finish/2026-12-02/DECISION_MAP.md",
     "practice_questions": "docs/finish/2026-12-02/DEFENSE_QUESTIONS.md",
-    "status": "prepared_reviewed_not_evidence_of_personal_mastery"
+    "status": "prepared_reviewed_not_evidence_of_personal_mastery",
+    "integrated_handbook": "docs/finish/2026-12-02/LEARNING_HANDBOOK.md",
+    "supplement": "docs/finish/2026-12-02/LEARNING_WALKTHROUGHS.md",
+    "practice_question_count": 44,
+    "handbook_docx": "docs/finish/2026-12-02/ATLAS_Defence_and_Learning_Guide.docx",
+    "handbook_sha256": "ab35623d341f2aee93de18fa6b3c44e40515371782d9708e628be96e09a2a29c",
+    "handbook_qa": "docs/finish/2026-12-02/LEARNING_HANDBOOK_QA.json"
   },
   "presentation": {
     "source_id": "presentation-working-deck",
@@ -263,7 +287,18 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     "public_content": "docs/presentations/2026-12-03/SLIDE_CONTENT.json",
     "public_notes": "docs/presentations/2026-12-03/SPEAKER_NOTES.md",
     "verification": "docs/finish/2026-12-02/SLIDES_VERIFICATION.json",
-    "private_route": "Exact working-deck route retained in the owner conversation, not public Git. Ask for that exact link only if editing the native deck requires it in a new context."
+    "private_route": "Existing deck recovered from the owner-authorized folder and exact link returned privately in the current conversation. Do not publish the Google file/folder/account identifiers. Reuse the existing deck.",
+    "fresh_recovery_verification": "docs/finish/2026-12-02/RECOVERY_SLIDES_VERIFY.json"
+  },
+  "finish_recovery": {
+    "observed_main_at_start": "c7cf3b5acb8a981cf0a06bebb34d6b3c39081fce",
+    "owner_identified_branch": "kti/finish-20261202",
+    "recovered_revision": "ec2a216d0aa029543ceec633a99f6195cc254d3d",
+    "ahead_of_starting_main": 1,
+    "existing_manuscript_and_native_deck_reused": true,
+    "manuscript_or_frozen_results_modified": false,
+    "author_submission_choice": "Personal rewrite; generated assessment draft is reference only",
+    "publication": "Inspect live branch/PR/main for the containing revision and exact-head CI; recovery is not human scientific approval"
   }
 }
 ```
@@ -288,3 +323,7 @@ The recovery bundle carries the exact selected original, public review records a
 ## Assessment draft and learning continuation
 
 The later owner request authorizes finishing the manuscript, English slides and explanation materials. The separately identified assessment draft is complete for the stated descriptive scope and has passed 13-page visual review. Its scientific numerical payloads remain unchanged. Read the [manuscript finishing record](finish/2026-12-02/MANUSCRIPT_FINISH_SUMMARY.md), [author facts checklist](finish/2026-12-02/MANUSCRIPT_AUTHOR_CHECKLIST.md), [study guide](finish/2026-12-02/STUDY_GUIDE.md), [decision map](finish/2026-12-02/DECISION_MAP.md) and [practice questions](finish/2026-12-02/DEFENSE_QUESTIONS.md). The latest explicit permission supersedes earlier slide-production deferral; it does not fabricate scientific or adviser acceptance.
+
+## Author rewriting decision
+
+The author has now explicitly chosen to rewrite the entire generated manuscript personally before submission and requests explanations of its meaning throughout. The generated assessment manuscript is therefore a reference draft, not the intended submission. Start with the exact title and abstract, explain each paragraph and its evidence, then check the author’s wording without changing numbers, definitions, citations or scientific limits. Preserve both earlier DOCX versions and record the future author-written version separately when it exists. The prepared presentation and learning materials remain useful; they do not establish acceptance or personal mastery.

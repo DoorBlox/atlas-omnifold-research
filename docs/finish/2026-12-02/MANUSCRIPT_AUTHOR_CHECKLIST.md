@@ -1,6 +1,6 @@
 # Author review before using the assessment draft
 
-The scientific draft is complete for its stated descriptive scope. It contains the introduction, research questions, materials and methods, results, discussion, limitations, conclusion, data and code availability, and references. This is a draft prepared for the author's review, not a record of adviser acceptance or an official submission.
+The scientific reference draft is complete for its stated descriptive scope. It contains the introduction, research questions, materials and methods, results, discussion, limitations, conclusion, data and code availability, and references. The author has explicitly chosen to paraphrase the full article personally before submission and requests guided explanations. This generated draft will serve as a reference; it is not the intended submitted version, a record of adviser acceptance or an official submission.
 
 The current manuscript uses the author name Muhammad Wahid Hisyam and class X-6, as supplied by the owner. The exact preserved original and reviewed parent remain separate. Review the new draft's edit ledger before adopting it as the version you will present.
 

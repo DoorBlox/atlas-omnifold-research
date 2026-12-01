@@ -1,0 +1,115 @@
+{
+  "checked_at": "2026-12-02",
+  "reviewer": "assistant manuscript recovery reviewer",
+  "source_revision": "ec2a216d0aa029543ceec633a99f6195cc254d3d",
+  "scope": "Verify the recovered assessment manuscript without revising it or promoting author/adviser acceptance.",
+  "status": "PASS",
+  "identities": {
+    "selected_original": {
+      "path": "manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx",
+      "sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
+      "bytes": 550867,
+      "expected_hash_match": true
+    },
+    "reviewed_parent": {
+      "path": "manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx",
+      "sha256": "07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6",
+      "bytes": 555652,
+      "expected_hash_match": true
+    },
+    "assessment_draft": {
+      "path": "manuscripts/revisions/2026-12-02-finish/ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.docx",
+      "sha256": "9f244dc0e5f23501d882e00be826d6cecc912e6415bfe4de50afe8b71aee91a9",
+      "bytes": 555866,
+      "expected_hash_match": true
+    }
+  },
+  "structural_preservation": {
+    "table_xml_unchanged": 3,
+    "embedded_figure_bytes_unchanged": 4,
+    "native_omml_equations_unchanged": 1,
+    "reference_paragraphs_xml_unchanged": 14
+  },
+  "numeric_checks": {
+    "manuscript_table_entries_matched_to_frozen_csv": 56,
+    "quoted_variance_shares_matched": 7,
+    "frozen_release_payload_hashes_matched": 13
+  },
+  "method_and_claim_checks": {
+    "mass_threshold": "10.594606399536133 GeV; low <, high >=",
+    "multiplicity_threshold": "11; low <=, high >",
+    "selection": "pT_trackj1 > 5 GeV",
+    "cell_order": "LL, LH, HL, HH (mass first)",
+    "weighted_median_and_integer_ties": "Checked against src/shape.py and src/phase7_covariance.py",
+    "real_reference": "Shared-event nominal generator; paired finite-MC covariance retained",
+    "pseudodata_reference": "Independent known-target truth; finite-reference uncertainty retained",
+    "nn_median_versus_divisor_limitation": "Present explicitly",
+    "path_dependent_log_odds_decomposition": "Present explicitly",
+    "repeated_unfolding_coverage": "Not claimed",
+    "calibrated_generator_significance_or_compatibility": "Not claimed"
+  },
+  "scientific_gates": {
+    "G5": "PROVISIONAL",
+    "G8": "UNVERIFIED",
+    "G11": "ONE_KNOWN_TARGET_CASE",
+    "G12": "UNVERIFIED",
+    "G15": "NO-GO"
+  },
+  "render": {
+    "fresh_render_completed": true,
+    "pages": 13,
+    "all_pages_visually_inspected": true,
+    "page_numbers_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "visual_review": "PASS",
+    "observations": [
+      "No clipped or overlapping text observed",
+      "Three tables and all four scientific figures readable",
+      "Native equation, inline indices and mathematical symbols readable",
+      "Figure 2 negative bar and label fully visible",
+      "All 14 reference entries present and readable"
+    ],
+    "page_sha256": {
+      "page-1.png": "7424f1bf190a2cea2302eee73e7e25a10026bbc1433d226dbd87dff1132c25b3",
+      "page-2.png": "0f4f360586802d8a4d405a510ee7a17536e2e184ca167a9b7e0b5eac6c0160b5",
+      "page-3.png": "d7e45b9a18199aed9a90159863525db249bd542a964a2379ae4208c60c209b11",
+      "page-4.png": "a2675046535876b3e4f4a3c51ef0a9b0dc2e0a6712115af2547281cab9ef86b1",
+      "page-5.png": "903dfeba151b079dab5670c250eb2c38ee7f0235f4ade1c477b9e20bbc9c0a0f",
+      "page-6.png": "30e05c9b7503910b54d5ffe6c14d80d73edb80e844cd5756566a59530369e796",
+      "page-7.png": "dd4241e0f22eea7f3c68cab0b86b92671a6ba0a40ef70cb68d82d5bda0eb75dc",
+      "page-8.png": "d8c544e363e6de0ac75e5b90c9dc6c142e162a061aa48599f168dc933c5b3b9d",
+      "page-9.png": "1fdd326c92c677e8cb3f0b4a73defb6d9b84cd1d304890367d7dbb27918c6cad",
+      "page-10.png": "977664d58d3aa0cbd29a7a5cf2443e800a22f423e873c674c5ec2833e8fe79b5",
+      "page-11.png": "be7dfe1e20a192750032f9ab72cf84daa7a98225fe4aa3378f1f2611c31f1446",
+      "page-12.png": "d9d80ed1c4c2fe70ee90e86603a58993b7ca9178532bae3674d49e4f1f40b846",
+      "page-13.png": "f88346f18479a1fbded6a3476da42f2bb4b4816a352274acc6f45ded4e739342"
+    },
+    "pdf_sha256": "d07e68bf1903fd4e627122099088f29e7dc766965c40d5f313d2d2d53bb937a6",
+    "matches_previous_page_hashes": true,
+    "render_artifacts": "Local QA only; not a changed manuscript version"
+  },
+  "needed_manuscript_corrections": [],
+  "document_modified": false,
+  "author_adviser_acceptance": "NOT_ESTABLISHED",
+  "declarations": "Actual facts and applicable policy remain in the existing author checklist; no declaration invented",
+  "official_submission": "NOT_PERFORMED",
+  "limitations": [
+    "This is a recovery, structural, numeric and visual check, not human scientific peer review.",
+    "Prior primary-source citation audit was read and reference/claim continuity checked; no new full-text audit of all 14 papers is claimed.",
+    "The experimental unfolding and raw multi-gigabyte archive extraction were not rerun.",
+    "Software checks and layout QA do not validate physical covariance or experimental coverage."
+  ]
+}

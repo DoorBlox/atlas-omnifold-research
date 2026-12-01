@@ -4,6 +4,8 @@ This continuation completes a manuscript draft and prepares the English presenta
 
 ## Start here
 
+**Latest author decision:** the generated manuscript is a reference for the author's complete personal rewrite, not the intended submission. Begin guided explanations with its title and abstract, then check the author's wording paragraph by paragraph. The [integrated learning handbook](LEARNING_HANDBOOK.md), also available as a [33-page Word handbook](ATLAS_Defence_and_Learning_Guide.docx), brings the existing guide, decisions and 44 practice questions into one document. Its [render and structural checks](LEARNING_HANDBOOK_QA.json) preserve the scope of verification. The [fresh recovery receipt](RECOVERY_RECEIPT.md) records the verified branch, manuscript and existing presentation.
+
 1. Read the first four sections of the [study guide](STUDY_GUIDE.md). Draw the grid and work the synthetic example by hand before adding advanced covariance details.
 2. Review the [complete manuscript draft](../../../manuscripts/revisions/2026-12-02-finish/ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.docx), or its [readable Markdown companion](../../../manuscripts/revisions/2026-12-02-finish/ATLAS_Four_Cell_KTI_Assessment_Draft_2026-12-02.md). Use the [author checklist](MANUSCRIPT_AUTHOR_CHECKLIST.md) for actual personal facts and approval.
 3. Rehearse using the presentation and its [speaker notes](../../../docs/presentations/2026-12-03/SPEAKER_NOTES.md). The private working deck belongs in the assigned project context; its identifying route is retained with the owner rather than exposed here.
