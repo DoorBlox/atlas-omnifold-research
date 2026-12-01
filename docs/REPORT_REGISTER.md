@@ -7,8 +7,8 @@ The research accumulated many append-only phase-7 reports during debugging. **Th
 | Path | Use |
 | --- | --- |
 | [README.md](../README.md) | 1-page public project overview |
-| [../CHATGPT_HANDOFF.md](../CHATGPT_HANDOFF.md) | Active short ChatGPT handoff; former START_HERE is a pointer |
-| [CURRENT_STATE.md](CURRENT_STATE.md) | Four-track research, science, writing and submission status |
+| [../CHATGPT_HANDOFF.md](../CHATGPT_HANDOFF.md) | Generated short view of CURRENT_STATE; former START_HERE is a pointer |
+| [CURRENT_STATE.md](CURRENT_STATE.md) | Sole structured current checkpoint, with source-dependent next actions |
 | [ARTIFACT_REGISTRY.md](ARTIFACT_REGISTRY.md) | SHA-identified author DOCX and private backup/recovery |
 | [DOCUMENTATION_PROTOCOL.md](DOCUMENTATION_PROTOCOL.md) | File ownership and update rules |
 | [RESEARCH_WORKFLOW.md](RESEARCH_WORKFLOW.md) / [WRITING_WORKFLOW.md](WRITING_WORKFLOW.md) | Research and author-led manuscript checklists |
@@ -55,3 +55,19 @@ The research accumulated many append-only phase-7 reports during debugging. **Th
 - **Historical reports:** retain original dated or `PHASE7_` names for provenance, index them here, and do not promote them as current working instructions.
 - **Git commits:** one coherent change per commit, e.g. `docs(research): consolidate current state and legacy handoff`, `docs(science): audit joint association parameterization`, `fix(repro): verify frozen release manifest`. Do not rewrite old public commit messages or force-push shared history to change their prose.
 - **New numerical releases:** `results/four-cell-v2/` only after changed inputs, equations, model, or figure source need a truly new release; explain the delta, produce new hashes and tests. Do not create a v2 merely because a school date has passed.
+
+## 2 December 2026 workflow and review records
+
+- [KTI evidence review](KTI_REVIEW_2026-12-02.md): public-repository findings and explicit source limitations; not a review of unseen manuscript bytes.
+- [Presentation readiness](PRESENTATION_READINESS.md): evidence/outline and dependencies; not a final deck.
+- [Migration receipt](migrations/2026-12-02/RECEIPT.md): exact preservation, publication, checks and recovery evidence; consult its stated status.
+- [Source catalog](SOURCES.json): actual access, historical identity, private source boundaries and missing-file routes.
+
+## 2 December review evidence
+
+- [Scientific and reproducibility review](reviews/2026-12-02/SCIENTIFIC_REVIEW.md), including numerical checks, interpretation and figure findings.
+- [Public-safe KTI source review](reviews/2026-12-02/KTI_SOURCE_REVIEW.md), with missing-input dependencies and presentation prerequisites.
+- [Machine-readable independent checks](reviews/2026-12-02/scientific_independent_checks.json) and [test/environment summary](reviews/2026-12-02/validation_summary.json).
+
+- [Released claim/evidence map](reviews/2026-12-02/CLAIM_EVIDENCE_MAP.md) and [14-entry primary-source metadata audit](reviews/2026-12-02/BIBLIOGRAPHY_METADATA_AUDIT.md).
+- [No-history recovery test](migrations/2026-12-02/RECOVERY_TEST.md) with [raw response](migrations/2026-12-02/RECOVERY_REPORT.md).

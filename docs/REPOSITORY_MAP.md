@@ -16,8 +16,8 @@ The codebase retains historical `phase7_` module names for compatibility; the pr
 | [results/four-cell-v1](../results/four-cell-v1) | Version-one four-cell numerical evidence | CSV/SVG contents retained, new release labels and manifest hashes verified |
 | [.github/workflows/atlas-phase7-lite.yml](../.github/workflows/atlas-phase7-lite.yml) | No-download derived regression workflow | Uses current four-cell-v1 output path and frozen v1/v2 inputs |
 | [.github/workflows/atlas-phase7.yml](../.github/workflows/atlas-phase7.yml) | Expensive full original-event workflow | Avoid without an explicit reason requiring new event moments |
-| [../CHATGPT_HANDOFF.md](../CHATGPT_HANDOFF.md) | One active ChatGPT continuation checkpoint | Replace after verified task, archive details |
-| [ARTIFACT_REGISTRY.md](ARTIFACT_REGISTRY.md) | Identity, custody and recovery for current author DOCX | Private bytes remain outside GitHub |
+| [../CHATGPT_HANDOFF.md](../CHATGPT_HANDOFF.md) | Generated view of the canonical CURRENT_STATE checkpoint | Regenerate from CURRENT_STATE after verified task, archive details |
+| [ARTIFACT_REGISTRY.md](ARTIFACT_REGISTRY.md) | Identity, custody and recovery for current author DOCX | Selected-file public placement authorized; bytes still missing, see [custody](../manuscripts/README.md) |
 | [docs/REPORT_REGISTER.md](REPORT_REGISTER.md) | Classifies 20+ historical method and manuscript reports | New issues belong in short current register |
 | [plans/RESEARCH_PLAN.md](../plans/RESEARCH_PLAN.md) | Current forward research plan | Keep binding scope and editorial tasks here |
 
@@ -26,3 +26,5 @@ The codebase retains historical `phase7_` module names for compatibility; the pr
 **Source precedence** when two manuscripts or external reports disagree: (1) immutable four-cell CSVs and SHA-256 manifest; (2) checked generator code + source snapshots; (3) previous numerical CI logs; (4) generated Methods/Results; (5) editable Word/Google Doc; (6) external Deep Research/example reports. A PDF report from Turnitin is evidence about that document's text matching/classification, **not physics evidence**.
 
 Repository history is public and should not be rewritten just to improve names. Historical documents are readable via the [report register](REPORT_REGISTER.md).
+
+The sole current checkpoint is [CURRENT_STATE](CURRENT_STATE.md); the root handoff is generated from it. [KNOWLEDGE_INDEX](KNOWLEDGE_INDEX.md), [SOURCES.json](SOURCES.json), [AUTHORIZATIONS](AUTHORIZATIONS.md) and [WORKFLOW_ADAPTER](WORKFLOW_ADAPTER.md) add selective retrieval, scoped authorization and mechanically checked recovery while retaining these scientific paths.

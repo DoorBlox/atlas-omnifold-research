@@ -1,6 +1,6 @@
 # ATLAS research: instructions for ChatGPT and contributors
 
-**Start:** [CHATGPT_HANDOFF.md](CHATGPT_HANDOFF.md) → [current state](docs/CURRENT_STATE.md) → [research plan](plans/RESEARCH_PLAN.md) → [artifact registry](docs/ARTIFACT_REGISTRY.md). Verify live GitHub branch, PRs and checked evidence before editing. Historical reports are useful evidence, not current instructions.
+**Start:** [generated CHATGPT_HANDOFF.md](CHATGPT_HANDOFF.md) → [single current checkpoint](docs/CURRENT_STATE.md) → [knowledge index](docs/KNOWLEDGE_INDEX.md) → relevant [research plan](plans/RESEARCH_PLAN.md) and [artifact registry](docs/ARTIFACT_REGISTRY.md). Read the same revision and [actual authorizations](docs/AUTHORIZATIONS.md). Verify live GitHub branch, PRs and checked evidence before editing. Historical reports are useful evidence, not current instructions.
 
 ## Locked science
 
@@ -15,10 +15,10 @@
 1. Recover current state from handoff, the live repo, relevant code/docs and the *actual* author-approved DOCX identified by hash.
 2. Pick one READY work unit, describe expected output, evidence and acceptance criteria; carry out routine scoped source/docs work without making the owner supervise GitHub.
 3. Use focused branches/PRs, review the changes, run targeted tests and exact-head CI once where sufficient, and report actual PASS/FAIL/NOT RUN.
-4. Update the single short [handoff](CHATGPT_HANDOFF.md) and [current state](docs/CURRENT_STATE.md) after completing the task, with an explicit next file-level action. Put detailed history in its named archive.
+4. Update the single authoritative [current state](docs/CURRENT_STATE.md), then regenerate the short [handoff](CHATGPT_HANDOFF.md) with `python scripts/project_workflow.py handoff --write`. Validate it and record exact evidence/next action. Put detailed history in dated receipts; never maintain a second current state.
 
 ## Authorship and safeguards
 
 The author's **self-rewritten, science-checked, Word-equation-formatted manuscript** is the current selected draft. Its filename/hash and location are in [ARTIFACT_REGISTRY](docs/ARTIFACT_REGISTRY.md). The older assistant v0.6 and Google Doc ARTICLE tab are historical drafts. Preserve the author's voice and **one question per paragraph**; use [WRITING_WORKFLOW](docs/WRITING_WORKFLOW.md) and [RESEARCH_WORKFLOW](docs/RESEARCH_WORKFLOW.md). Do not chase an AI-detector score or invent sources, physics, DOI records, permissions, reviewer decisions or publication results.
 
-No public manuscript upload, manuscript submission, scientific claim expansion, destructive operation or human sign-off is authorized by routine documentation maintenance. The assistant cannot work between chats without an explicit automation. [Documentation protocol](docs/DOCUMENTATION_PROTOCOL.md) governs preservation and precedence.
+The owner explicitly authorized this workflow migration, supported setup, focused PR publication and verified merge, and separately authorized public GitHub placement of the selected manuscript on 2 December 2026; [AUTHORIZATIONS](docs/AUTHORIZATIONS.md) records the source, conditions and limits. The selected DOCX must first be recovered and verified; older drafts cannot substitute. This grant excludes private chat/school material, other students’ information, spending, production deployment, external messages, official submission, destructive history and approval bypass. Scientific claim expansion requires evidence; human sign-off cannot be supplied by the assistant. No unattended assistant work is configured. [Documentation protocol](docs/DOCUMENTATION_PROTOCOL.md) and [adapter](docs/WORKFLOW_ADAPTER.md) govern preservation and recovery.

@@ -6,7 +6,7 @@
 
 | Question | Authoritative location |
 | --- | --- |
-| What does the current session need to do? | [root CHATGPT_HANDOFF](../CHATGPT_HANDOFF.md), *replace in place* |
+| What does the current session need to do? | [CURRENT_STATE](CURRENT_STATE.md), single structured checkpoint; [root CHATGPT_HANDOFF](../CHATGPT_HANDOFF.md) is its generated view |
 | What has actually been verified? | [CURRENT_STATE](CURRENT_STATE.md), live GitHub SHA/PR/CI and [frozen numerical evidence](../results/four-cell-v1/README.md) |
 | What work is ready, blocked or requires consent? | [RESEARCH_PLAN](../plans/RESEARCH_PLAN.md) and [ISSUE_REGISTER](ISSUE_REGISTER.md) |
 | What scientific design and method is accepted? | [DECISIONS](DECISIONS.md), [RESEARCH_WORKFLOW](RESEARCH_WORKFLOW.md) |
@@ -25,7 +25,7 @@ The original 3.7-kB handoff is retained as [historical text](START_HERE_PRE_CHAT
 | Edit Word | Record parent SHA, new SHA, changed sections, tables/figures/equations/citation integrity and render outcome | Substitute assistant-written v0.6 for the author's selected text |
 | Check bibliography | Match DOI metadata, actual cited claim and both directions of in-text/reference links | Equate 14 DOI seeds with completed Zotero verification |
 | Run CI | Capture exact PR head SHA, job/check name, count, failures and what was **NOT RUN** | Extrapolate numerical tests to experimental coverage |
-| Finish a task | Update CURRENT_STATE/plan/issues as needed, replace the root handoff once, preserve detailed evidence in named reports | Append another multi-page checkpoint to five files |
+| Finish a task | Update CURRENT_STATE/plan/issues as needed; generate the root handoff with `python scripts/project_workflow.py handoff --write`; preserve dated evidence | Edit the generated handoff independently or append competing checkpoints |
 | Adviser / submission decision | Record human decision, dated guideline, version identity and consequences | Invent approval, journal indexing, funding or AI disclosure |
 
 ## Status language
@@ -39,6 +39,6 @@ The original 3.7-kB handoff is retained as [historical text](START_HERE_PRE_CHAT
 
 Routine source/docs/testing work may proceed in focused GitHub PRs. Use one bounded task and one inspectable diff. For docs-only work run the [lightweight validator](../scripts/validate_research_docs.py); retain the existing scientific workflow for source/data updates. Do not rerun the original multi-gigabyte event extraction merely to update prose.
 
-Publishing an author DOCX to public GitHub, submitting to a journal, modifying scientific scope, approving declarations, changing private files or claiming validated inference require separate author/adviser decisions. A file hash is **identity evidence, not a recoverable backup**. Keep the author's private ZIP in a durable user-controlled location. No invisible background work or persistent shell state is assumed.
+The selected-author-DOCX public upload and verified workflow PR/merge now have explicit scoped permission in [AUTHORIZATIONS](AUTHORIZATIONS.md). Actual selected file bytes remain required; do not seek the same authorization again when its conditions still apply. Submission, unrelated private disclosure, declarations/human approval and unsupported scientific claim expansion remain outside that grant. A file hash is **identity evidence, not a recoverable backup**. Source retrieval limitations belong in [SOURCES.json](SOURCES.json). No invisible background work or persistent shell state is assumed.
 
 **Handoff template:** objective and authorization; frozen decisions; branch/PR/tested SHA and actual PASS/FAIL/NOT RUN; selected manuscript filename/hash and storage; unresolved scientific gates; a **single next file-level action**. Keep the handoff concise (prefer under 150 lines) and put history elsewhere.

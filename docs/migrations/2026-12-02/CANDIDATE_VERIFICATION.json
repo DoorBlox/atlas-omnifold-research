@@ -1,0 +1,105 @@
+{
+  "commit": "de5acfe9992bbb35330a62e34a50e0b42cabaa33",
+  "tree": "34b7f858cb42fb0cd5d63fc32f53b0376fdc2e17",
+  "tracked_file_count": 167,
+  "bundle_sha256": "e1980524c7e0b659316578183c65b00b4209829be8a0653c7a441fc39e0eb9a8",
+  "bundle_size_bytes": 516315,
+  "bundle_entry_count": 160,
+  "manifest_payload_count": 159,
+  "manifest_git_head": "de5acfe9992bbb35330a62e34a50e0b42cabaa33",
+  "manifest_working_tree_dirty": false,
+  "selected_manuscript": {
+    "availability": "missing",
+    "filename": "ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx",
+    "publication_authorization": "AUTH-2026-12-02-MANUSCRIPT",
+    "repository_path": null,
+    "sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
+    "source_id": "manuscript-current"
+  },
+  "checkout_docx_paths": [],
+  "nonrepository_payload_paths": [],
+  "published_payload_byte_mismatches": [],
+  "prohibited_filename_matches": [],
+  "sensitive_marker_matches": {},
+  "omitted_tracked_paths": [
+    ".gitignore",
+    "data/derived/phase7-v1/pseudo/pseudo_covariance_total.npy",
+    "data/derived/phase7-v1/pseudo/pseudo_source_covariances.npz",
+    "data/derived/phase7-v1/real/covariance_total.npy",
+    "data/derived/phase7-v1/real/source_covariances.npz",
+    "manuscripts/README.md",
+    "ops/archive-request.txt",
+    "ops/schema-request.txt",
+    "ops/v2-request.txt"
+  ],
+  "documentation_omission_finding": {
+    "path": "manuscripts/README.md",
+    "effect": "Public README and artifact-registry custody links point to a document not captured in the offline recovery bundle. Core source/authorization/checkpoint records remain included.",
+    "suggested_small_fix": "Explicitly allowlist manuscripts/README.md without widening the manuscript binary publication rule, or state this omission in recovery limitations.",
+    "candidate_modified": false
+  },
+  "limits": [
+    "This is published-artifact verification, not the separate no-history recovery test.",
+    "Scientific and workflow pytest suites were not rerun; no raw datasets downloaded.",
+    "Filename/content-marker inspection and exact published-payload equality do not constitute an unrestricted secrets audit.",
+    "Bundle explicitly omits .npy/.npz and does not replace the source repository or restore private sources."
+  ],
+  "checked_at": "2026-12-02",
+  "source": "Independent fresh published checkout, separate from no-history context recovery",
+  "commands": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/validate_research_docs.py",
+      "exit_code": 0,
+      "output": "PASS: 31 current docs, local links, manuscript identity, 13 pinned release hashes\nBOUNDARY: documentation checks do not prove scientific inference, reviewer approval or citation validity\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/project_workflow.py validate",
+      "exit_code": 0,
+      "output": "PASS: 31 current docs, local links, manuscript identity, 13 pinned release hashes\nBOUNDARY: documentation checks do not prove scientific inference, reviewer approval or citation validity\nPASS: project identity, state, sources, authorizations, gates and generated handoff\nBOUNDARY: Software and workflow checks do not establish scientific calibration or human approval.\n"
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/project_workflow.py preserve --manifest docs/migrations/2026-12-02/BASELINE.json",
+      "exit_code": 0,
+      "output": "PASS: 89 protected baseline files byte-for-byte; original paths retained\nBOUNDARY: Software and workflow checks do not establish scientific calibration or human approval.\n"
+    }
+  ],
+  "remote_ci": [
+    {
+      "workflow": "research-docs-integrity",
+      "run": 46705126440,
+      "conclusion": "success",
+      "tested_head": "de5acfe9992bbb35330a62e34a50e0b42cabaa33"
+    },
+    {
+      "workflow": "derived",
+      "run": 46705126400,
+      "conclusion": "success",
+      "tested_head": "de5acfe9992bbb35330a62e34a50e0b42cabaa33"
+    }
+  ],
+  "remote_recovery_artifact": {
+    "id": 15519010058,
+    "name": "atlas-recovery-1b177c6d890b7b769b8123b1986feef637018a49",
+    "workflow_run": 46705126440,
+    "head_sha": "de5acfe9992bbb35330a62e34a50e0b42cabaa33",
+    "size_bytes": 503631,
+    "digest": "sha256:9f414b909731b7a0670ee2813529cc3b9c323416d565c0e782ad9f1857b1a3b8",
+    "expired_at_inspection": false,
+    "expires_at": "2026-12-31T17:36:42Z",
+    "note": "Artifact is named after the PR merge-test checkout. Run metadata ties it to the exact candidate source head. Artifact transport digest and local inner ZIP digest are distinct objects."
+  },
+  "corrective_followup": {
+    "checked_at": "2026-12-02",
+    "bundle_bytes": 542957,
+    "bundle_sha256": "daf3db2e27ac91a828b6f1340e5d731c2e6cb553202e70c8fd5dab643535594d",
+    "archive_entries": 166,
+    "custody_readme_present_and_exact": true,
+    "docx_count": 0,
+    "offline_validation_exit_code": 0,
+    "offline_validation_output": "PASS: 35 current docs, local links, manuscript identity, 13 pinned release hashes\nBOUNDARY: documentation checks do not prove scientific inference, reviewer approval or citation validity\nPASS: project identity, state, sources, authorizations, gates and generated handoff\nBOUNDARY: Software and workflow checks do not establish scientific calibration or human approval.\n",
+    "note": "This prepublication checkpoint includes the pending-verification sentence later replaced with this successful result; final published CI rebuilds/checks the final text.",
+    "regression_test_result": "35 passed in 0.49s",
+    "protected_files_unchanged": 89,
+    "scope": "Exact custody README allowlist and mandatory disk/archive presence; unrelated manuscript files remain excluded"
+  }
+}

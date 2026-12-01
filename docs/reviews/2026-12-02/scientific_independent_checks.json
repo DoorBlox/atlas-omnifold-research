@@ -1,0 +1,97 @@
+{
+  "base_commit": "09cad08589b4245479069e5b0f673444ed53a046",
+  "release_files_sha256_checked": {
+    "MANUSCRIPT_RESULTS.md": true,
+    "README.md": true,
+    "checks.json": true,
+    "figures/fig1_joint_shapes.svg": true,
+    "figures/fig2_cell_and_marginal_differences.svg": true,
+    "figures/fig3_joint_source_variance.svg": true,
+    "figures/fig4_correlation_sensitivity.svg": true,
+    "results.json": true,
+    "tables/covariance_matrix.csv": true,
+    "tables/joint_cells.csv": true,
+    "tables/marginal_association.csv": true,
+    "tables/scenario_sensitivity.csv": true,
+    "tables/source_variance.csv": true
+  },
+  "mathematical_checks": {
+    "real": {
+      "unfolded_sum": 1.0,
+      "reference_sum": 1.0,
+      "delta_M_N_D_L": [
+        0.003680085366974062,
+        -0.014690252323100395,
+        -0.00016851611111462494,
+        -0.05973347757837999
+      ],
+      "scenario_checks": {
+        "both_fully_correlated": {
+          "rank": 3,
+          "null_residual": 3.5236570605778894e-19,
+          "minimum_eigenvalue": 4.4789921437211897e-20,
+          "uncalibrated_quadratic_reproduced": 1.6141886754930077
+        },
+        "dd_decorrelated_sherpa_correlated": {
+          "rank": 3,
+          "null_residual": 3.7947076036992655e-19,
+          "minimum_eigenvalue": -2.062076856082926e-21,
+          "uncalibrated_quadratic_reproduced": 1.4367767821895707
+        },
+        "dd_correlated_sherpa_decorrelated": {
+          "rank": 3,
+          "null_residual": 3.6591823321385775e-19,
+          "minimum_eigenvalue": -5.717472393966527e-21,
+          "uncalibrated_quadratic_reproduced": 1.576264764776595
+        },
+        "both_four_bin_decorrelated": {
+          "rank": 3,
+          "null_residual": 3.7947076036992655e-19,
+          "minimum_eigenvalue": -5.082197683525802e-21,
+          "uncalibrated_quadratic_reproduced": 1.32762861995095
+        }
+      }
+    },
+    "pseudo": {
+      "unfolded_sum": 0.9999999999999999,
+      "reference_sum": 1.0,
+      "delta_M_N_D_L": [
+        -0.022975660813095877,
+        -0.0019636002711943545,
+        0.0014603767959295855,
+        0.0522361447975217
+      ],
+      "scenario_checks": {
+        "both_fully_correlated": {
+          "rank": 3,
+          "null_residual": 2.019326546254252e-18,
+          "minimum_eigenvalue": -1.2005185338341704e-20,
+          "uncalibrated_quadratic_reproduced": 1.7896615262363336
+        },
+        "dd_decorrelated_sherpa_correlated": {
+          "rank": 3,
+          "null_residual": 1.9651164376299768e-18,
+          "minimum_eigenvalue": -2.230385543243899e-20,
+          "uncalibrated_quadratic_reproduced": 1.7449876805906557
+        },
+        "dd_correlated_sherpa_decorrelated": {
+          "rank": 3,
+          "null_residual": 1.9651164376299768e-18,
+          "minimum_eigenvalue": -4.885909909800447e-20,
+          "uncalibrated_quadratic_reproduced": 2.1469727444881417
+        },
+        "both_four_bin_decorrelated": {
+          "rank": 3,
+          "null_residual": 1.9786689647860456e-18,
+          "minimum_eigenvalue": -1.7575933655526732e-20,
+          "uncalibrated_quadratic_reproduced": 2.565134968999064
+        }
+      }
+    }
+  },
+  "notes": [
+    "Independent calculations from committed tables, not a full-unfolding or physical-coverage validation",
+    "No project source files or frozen output files changed"
+  ],
+  "target_only_log_odds_standard_error": 0.0013423359141068556
+}

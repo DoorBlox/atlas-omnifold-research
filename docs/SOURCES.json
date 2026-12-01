@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "release-v1",
+      "title": "Four-cell version-one numerical release",
+      "kind": "repository",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Pinned numerical evidence",
+      "version_observed": "four-cell-v1; discovery 09cad08589b4245479069e5b0f673444ed53a046",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "repo",
+          "path": "results/four-cell-v1/manifest.json"
+        }
+      ],
+      "limitations": [
+        "13 pinned payload hashes; software reproducibility does not establish scientific calibration"
+      ]
+    },
+    {
+      "id": "moments-v1",
+      "title": "Frozen real/pseudodata cell and covariance snapshot",
+      "kind": "repository",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Executed derived source snapshot",
+      "version_observed": "phase7-v1",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "repo",
+          "path": "data/derived/phase7-v1"
+        },
+        {
+          "kind": "repo",
+          "path": "docs/DERIVED_SNAPSHOT.md"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "id": "moments-v2",
+      "title": "Signed first, second and mixed moments",
+      "kind": "repository",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Paired and independent-reference calculations",
+      "version_observed": "phase7-v2",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "repo",
+          "path": "data/derived/phase7-v2/moments.json"
+        },
+        {
+          "kind": "repo",
+          "path": "data/derived/phase7-v2/provenance.json"
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "id": "primary-paper",
+      "title": "ATLAS 2024 OmniFold Z+jets paper",
+      "kind": "primary_publication",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Primary measurement and method context",
+      "version_observed": "Phys. Rev. Lett. 133, 261803; DOI 10.1103/PhysRevLett.133.261803",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "url",
+          "url": "https://doi.org/10.1103/PhysRevLett.133.261803"
+        },
+        {
+          "kind": "url",
+          "url": "https://arxiv.org/abs/2405.20041"
+        }
+      ],
+      "limitations": [
+        "Use the actual paper for each claimed method; no official 2D recipe inferred from a 1D example"
+      ]
+    },
+    {
+      "id": "primary-weights",
+      "title": "2024 Zenodo event-weight release",
+      "kind": "dataset",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Original data provenance",
+      "version_observed": "DOI 10.5281/zenodo.11507450",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "url",
+          "url": "https://doi.org/10.5281/zenodo.11507450"
+        }
+      ],
+      "limitations": [
+        "Metadata refreshed; full multi-GB raw archive not redownloaded for migration",
+        "Distinct from later CERN Open Data products"
+      ]
+    },
+    {
+      "id": "helper-audit",
+      "title": "Official helper and notebook method audit",
+      "kind": "repository",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Hash-pinned source-method observations",
+      "version_observed": "Historical source audit retained",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "repo",
+          "path": "docs/PHASE7_PRIMARY_SOURCE_COVARIANCE_AUDIT.md"
+        },
+        {
+          "kind": "repo",
+          "path": "docs/PHASE7_NOTEBOOK_METHOD_RECONCILIATION.md"
+        }
+      ],
+      "limitations": [
+        "Later successful retrieval supersedes older missing-helper checkpoints; not approval of an official 2D covariance"
+      ]
+    },
+    {
+      "id": "manuscript-current",
+      "title": "Selected author manuscript",
+      "kind": "manuscript",
+      "classification": "private",
+      "access_status": "missing",
+      "authority_role": "Authorial wording and current manuscript identity",
+      "version_observed": "ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx; historical expected SHA-256 e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "owner_attachment",
+          "instruction": "Attach the exact selected DOCX or provide an independently authorized accessible original. Verify the expected hash; compare any legitimate newer version rather than substituting an older draft."
+        }
+      ],
+      "limitations": [
+        "Only historical identity was available; actual bytes not reviewed or uploaded",
+        "AUTH-2026-12-02-MANUSCRIPT authorizes selected-file publication after identity verification; this is not evidence it occurred"
+      ]
+    },
+    {
+      "id": "manuscript-history",
+      "title": "Earlier manuscripts and review artifacts",
+      "kind": "metadata",
+      "classification": "private",
+      "access_status": "metadata_only",
+      "authority_role": "Historical lineage and earlier reviews",
+      "version_observed": "Prior conversation filenames/hashes",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "repo",
+          "path": "docs/ARTIFACT_REGISTRY.md",
+          "role": "metadata"
+        },
+        {
+          "kind": "owner_attachment",
+          "instruction": "Owner may supply the private manuscript archive or individual historical review files when a comparison needs them."
+        }
+      ],
+      "limitations": [
+        "Do not publish chat archives or unrelated private manuscript variants under the selected-file authorization",
+        "Assistant-generated reviews are not independent human or journal decisions"
+      ]
+    },
+    {
+      "id": "school-working-doc",
+      "title": "Older author school working document",
+      "kind": "private_external",
+      "classification": "private",
+      "access_status": "inspected_private",
+      "authority_role": "Historical plan/article context; does not control selected manuscript",
+      "version_observed": "Google document modified before the recorded selected DOCX",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "url",
+          "url": "https://docs.google.com/document/d/1rTafCdT6ESCpH43HtrssArHpiUzVEhoYABzwQJewQ00/edit"
+        }
+      ],
+      "limitations": [
+        "This location was already linked by the existing public artifact registry",
+        "Content was read through authorized access; no private text imported into GitHub",
+        "Recheck current permission and version; not synchronized to the selected DOCX"
+      ]
+    },
+    {
+      "id": "school-requirements",
+      "title": "Author-provided school KTI guidance",
+      "kind": "private_external",
+      "classification": "private",
+      "access_status": "inspected_private",
+      "authority_role": "School/adviser scope and format requirements",
+      "version_observed": "Available project guidance and template reviewed in owner session",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "owner_attachment",
+          "instruction": "Ask the owner for the applicable school guidance or an approved exact-file route. Keep private files and third-party details out of the public repository."
+        }
+      ],
+      "limitations": [
+        "Private detailed review remains with the owner; no private school source copied here",
+        "Final presentation duration/rubric/template still unestablished",
+        "School guidance is not adviser approval of this particular analysis"
+      ]
+    },
+    {
+      "id": "school-register",
+      "title": "Author-specific KTI tracker context",
+      "kind": "private_external",
+      "classification": "private",
+      "access_status": "partial",
+      "authority_role": "Administrative bookkeeping and current adviser context",
+      "version_observed": "Relevant author entry inspected; linked source folder denied",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "owner_attachment",
+          "instruction": "Owner supplies an approved exact source or relevant author-only export. Respect per-file permissions and do not use alternate access to bypass a denied folder."
+        }
+      ],
+      "limitations": [
+        "No third-party rows, grades, comments, account identifiers or new private source URLs are published here",
+        "Older administrative scope needs reconciliation with current four-cell study"
+      ]
+    },
+    {
+      "id": "doi-seeds",
+      "title": "Historical reference import candidates",
+      "kind": "repository",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Candidate identifiers only",
+      "version_observed": "File header says v0.3; later documentation said v0.6; intermediate lineage unresolved",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "repo",
+          "path": "references/doi-seeds.txt"
+        },
+        {
+          "kind": "repo",
+          "path": "references/README.md"
+        }
+      ],
+      "limitations": [
+        "Not a Zotero export or a verified source-to-claim bibliography",
+        "The selected manuscript actual reference list is unavailable until its bytes are recovered"
+      ]
+    },
+    {
+      "id": "workflow-kit",
+      "title": "Project Workflow migration kit",
+      "kind": "repository",
+      "classification": "private",
+      "access_status": "inspected_private",
+      "authority_role": "Procedural guidance, not project facts",
+      "version_observed": "Pinned c7d01e095dd14d7a2026781baa33ff87ffc386a5",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "url",
+          "url": "https://github.com/DoorBlox/workflow-template/blob/c7d01e095dd14d7a2026781baa33ff87ffc386a5/START_HERE.md"
+        }
+      ],
+      "limitations": [
+        "Inspected through authorized GitHub connection; anonymous clone did not authenticate",
+        "Adapter implements equivalent acceptance in retained canonical paths; no kit source copied wholesale",
+        "Kit repository visibility verified private; use the authorized DoorBlox connector. This public project contains its own adapter and records, not a copied private kit payload."
+      ]
+    },
+    {
+      "id": "bibliography-metadata-audit",
+      "title": "Primary metadata audit of all 14 DOI seeds",
+      "kind": "report",
+      "classification": "public",
+      "access_status": "available_public",
+      "authority_role": "Bibliographic identity and published/preprint distinctions; no manuscript claim verification",
+      "version_observed": "2026-12-02 audit of unchanged seed blob d561935ce2c2586f79d1331b307edf32ba06acaa",
+      "checked_at": "2026-12-02",
+      "locators": [
+        {
+          "kind": "repo",
+          "path": "docs/reviews/2026-12-02/BIBLIOGRAPHY_METADATA_AUDIT.md"
+        }
+      ],
+      "limitations": [
+        "13 journal articles and one dataset matched to primary records",
+        "Current selected DOCX unavailable; actual bibliography, cited passages and Zotero fields remain unverified",
+        "Historical v0.3/v0.6 seed-lineage descriptions remain inconsistent",
+        "Preprint fields for entries 4, 11 and 12 not fully established in the bounded audit"
+      ]
+    }
+  ]
+}

@@ -25,7 +25,17 @@ ACTIVE = [
     "docs/PROJECT_HISTORY.md", "docs/RESEARCH_STATUS.md",
     "docs/MANUSCRIPT_REVIEW.md", "docs/REPORT_REGISTER.md",
     "docs/ISSUE_REGISTER.md", "plans/RESEARCH_PLAN.md",
-    "references/README.md",
+    "references/README.md", "docs/KNOWLEDGE_INDEX.md", "docs/AUTHORIZATIONS.md",
+    "docs/OPEN_QUESTIONS.md", "docs/WORKFLOW_ADAPTER.md", "docs/RESUME_PROMPT.md",
+    "docs/KTI_REVIEW_2026-12-02.md", "docs/PRESENTATION_READINESS.md",
+    "docs/migrations/2026-12-02/PRESERVATION.md", "docs/migrations/2026-12-02/RECEIPT.md",
+    "plans/WORKFLOW_MIGRATION_2026-12-02.md", "manuscripts/README.md",
+    "docs/reviews/2026-12-02/SCIENTIFIC_REVIEW.md",
+    "docs/reviews/2026-12-02/KTI_SOURCE_REVIEW.md",
+    "docs/reviews/2026-12-02/CLAIM_EVIDENCE_MAP.md",
+    "docs/reviews/2026-12-02/BIBLIOGRAPHY_METADATA_AUDIT.md",
+    "docs/migrations/2026-12-02/RECOVERY_TEST.md",
+    "docs/migrations/2026-12-02/RECOVERY_REPORT.md",
 ]
 REQUIRED_HISTORY = [
     "docs/HANDOFF_HISTORY.md",
@@ -95,7 +105,7 @@ def main() -> int:
             raise SystemExit(f"Frozen release checksum mismatch: {rel}")
 
     if (ROOT / CURRENT_MANUSCRIPT).exists():
-        raise SystemExit("Author-selected private DOCX unexpectedly placed in public repository root")
+        raise SystemExit("Selected DOCX must use its registered manuscripts/ path, not the repository root")
     print(f"PASS: {len(ACTIVE)} current docs, local links, manuscript identity, 13 pinned release hashes")
     print("BOUNDARY: documentation checks do not prove scientific inference, reviewer approval or citation validity")
     return 0
