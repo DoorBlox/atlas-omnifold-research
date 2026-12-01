@@ -105,7 +105,7 @@
     }
   },
   "repository_checks": {
-    "status": "LOCAL_PASS_REMOTE_CI_PENDING",
+    "status": "LOCAL_AND_PUBLISHED_CANDIDATE_CI_PASS",
     "scientific_regressions": {
       "status": "PASS",
       "passed": 130,
@@ -149,12 +149,39 @@
       "original_hash_verified": true,
       "reviewed_docx_excluded_as_documented": true,
       "scope": "staged prepublication snapshot before this receipt update; final-head CI rebuild required"
+    },
+    "published_candidate_ci": {
+      "revision": "8d1d75db1260636d211ed8fe59c68cac8fd8cbe8",
+      "runs": [
+        {
+          "id": 46721863461,
+          "name": "Research documentation integrity",
+          "conclusion": "success",
+          "url": "https://github.com/DoorBlox/atlas-omnifold-research/actions/runs/46721863461"
+        },
+        {
+          "id": 46721863385,
+          "name": "ATLAS Phase 7 lightweight scientific checks",
+          "conclusion": "success",
+          "url": "https://github.com/DoorBlox/atlas-omnifold-research/actions/runs/46721863385"
+        }
+      ]
     }
   },
   "publication": {
-    "status": "NOT_YET_PUBLISHED",
-    "remote_original_hash_verified": false,
-    "remote_candidate_hash_verified": false
+    "status": "PUBLISHED_CANDIDATE_REMOTE_BYTES_VERIFIED",
+    "revision": "8d1d75db1260636d211ed8fe59c68cac8fd8cbe8",
+    "tree": "7d32a8bd8516431cd1dbbac7f221211969e60591",
+    "pull_request": 13,
+    "url": "https://github.com/DoorBlox/atlas-omnifold-research/pull/13",
+    "remote_original_hash_verified": true,
+    "remote_candidate_hash_verified": true,
+    "readback_method": "anonymous git fetch of exact revision; git show of both blobs; SHA-256 and full-byte comparison with local verified files",
+    "issue_8_state": "closed",
+    "issue_8_closed_at_utc": "2026-12-01T19:05:20Z",
+    "issue_9_state": "open",
+    "issue_10_state": "open_deferred",
+    "merge_status": "Not asserted by this candidate receipt; inspect live PR/main"
   },
   "recovery_bundle_scope": {
     "selected_original_included": true,
@@ -211,5 +238,28 @@
       "docs/HANDOFF_HISTORY.md"
     ],
     "fresh_scan": "PASS: no Google Docs/Drive private locators or the removed document identifier remain in current repository Markdown/JSON"
+  },
+  "merge_requirements_observed": {
+    "rulesets": [],
+    "classic_protection_read": "403 Resource not accessible by integration",
+    "branch_metadata_at_publication": "protected=false",
+    "method": "Use ordinary GitHub merge with expected head SHA after both exact-head workflows pass; no protection change or bypass",
+    "final_head_ci": "REQUIRED_AFTER_RECEIPT_COMMIT"
+  },
+  "independent_published_recovery": {
+    "status": "PASS_WITH_RECORDED_LIMITATIONS",
+    "tested_revision": "8d1d75db1260636d211ed8fe59c68cac8fd8cbe8",
+    "tested_tree": "7d32a8bd8516431cd1dbbac7f221211969e60591",
+    "report": "docs/reviews/2026-12-02-manuscript/PUBLISHED_RECOVERY.md",
+    "receipt": "docs/reviews/2026-12-02-manuscript/published_recovery.json",
+    "report_sha256": "e159070519c24f1420c7be0c28df0cde82c7e5c19f500d1015fc345496300ea7",
+    "git_free_recovery": "PASS",
+    "bundle_sha256": "836bf3fd292794f7a5e3b9809f3bdf0a7c21ae6d9ff6433f54cbd76558b08649",
+    "scope": "Independent assistant fresh checkout and Git-free recovery at C1; no human approval, private source reread, rendering or CI attestation by that reviewer"
+  },
+  "followup_resolutions": {
+    "initial_publication_status": "Superseded here by observed remote bytes, both successful C1 workflows and issue8 closure.",
+    "candidate_main_url": "Current catalog/review links now pin the tested C1 revision; file bytes unchanged.",
+    "final_head_requirement": "Only documentation/evidence is added after C1; recheck all final-head workflows before ordinary merge."
   }
 }

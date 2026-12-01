@@ -145,9 +145,10 @@
       ],
       "limitations": [
         "The preserved selected original remains the authorial baseline; the reviewed derivative is separately identified and not author/adviser accepted.",
-        "Catalog availability records the registered public repository artifact at the containing revision; actual remote readback and publication status are recorded in the manuscript verification receipt.",
+        "The original and reviewed derivative were fetched from the recorded published revision and match their expected hashes; details are in the manuscript verification receipt.",
         "No private chat archive, school source or unrelated manuscript is included under this grant."
-      ]
+      ],
+      "publication_revision": "8d1d75db1260636d211ed8fe59c68cac8fd8cbe8"
     },
     {
       "id": "manuscript-history",
@@ -190,7 +191,7 @@
         }
       ],
       "limitations": [
-        "This location was already linked by the existing public artifact registry",
+        "A private locator existed in earlier history; it is withheld from the current public records. Prior linkage is not permission to publish private source material.",
         "Content was read through authorized access; no private text imported into GitHub",
         "Recheck current permission and version; not synchronized to the selected DOCX"
       ]
@@ -316,7 +317,7 @@
       "locators": [
         {
           "kind": "url",
-          "url": "https://github.com/DoorBlox/atlas-omnifold-research/blob/main/manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx"
+          "url": "https://github.com/DoorBlox/atlas-omnifold-research/blob/8d1d75db1260636d211ed8fe59c68cac8fd8cbe8/manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx"
         },
         {
           "kind": "repo",
@@ -325,9 +326,10 @@
       ],
       "limitations": [
         "The candidate is not the selected canonical original and has not been accepted by the author/adviser.",
-        "Candidate identity, structural preservation and rendered pages were checked locally. Actual remote publication/readback evidence belongs to the manuscript verification record and is not inferred from this source entry.",
+        "Candidate identity, structural preservation and rendered pages were checked; remote original/candidate bytes were also verified at the recorded publication revision. Acceptance remains open.",
         "The recovery ZIP excludes this separately named binary; recover it from the verified GitHub revision or rebuild using the public revision recipe and preserved original."
-      ]
+      ],
+      "publication_revision": "8d1d75db1260636d211ed8fe59c68cac8fd8cbe8"
     },
     {
       "id": "actual-manuscript-review",

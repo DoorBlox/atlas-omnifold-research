@@ -59,6 +59,7 @@ Detailed work: [research plan](plans/RESEARCH_PLAN.md) and [issues](docs/ISSUE_R
 - [Manuscript revision edit ledger](docs/reviews/2026-12-02-manuscript/EDIT_LEDGER.md)
 - [Manuscript verification evidence](docs/reviews/2026-12-02-manuscript/verification.json)
 - [Current source and presentation-template readiness](docs/reviews/2026-12-02-manuscript/SOURCE_READINESS.md)
+- [Independent published manuscript recovery](docs/reviews/2026-12-02-manuscript/PUBLISHED_RECOVERY.md)
 - [Capability observations](docs/migrations/2026-12-02/CAPABILITIES.json)
 - [Migration receipt](docs/migrations/2026-12-02/RECEIPT.md)
 - [Fresh-context recovery](docs/migrations/2026-12-02/RECOVERY_TEST.md)

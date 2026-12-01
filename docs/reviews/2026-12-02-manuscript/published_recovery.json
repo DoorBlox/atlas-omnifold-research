@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "status": "PASS_WITH_RECORDED_LIMITATIONS",
+  "reviewer_role": "independent assistant recovery reviewer; not human scientific peer review",
+  "repository": "DoorBlox/atlas-omnifold-research",
+  "tested_revision": "8d1d75db1260636d211ed8fe59c68cac8fd8cbe8",
+  "tested_tree": "7d32a8bd8516431cd1dbbac7f221211969e60591",
+  "remote_ref_observed_at_utc": "2026-12-01T19:05:55Z",
+  "remote_refs": {
+    "refs/pull/13/head": "8d1d75db1260636d211ed8fe59c68cac8fd8cbe8",
+    "refs/heads/main": "b7551bfae7e2c17b87a78bd1ece25007f3a58618"
+  },
+  "identity_source": "same-revision repository state, catalog, custody and review evidence; checked against fetched Git blobs",
+  "artifacts": {
+    "original": {
+      "path": "manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx",
+      "sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
+      "sha256_match": true,
+      "bytes": 550867,
+      "git_blob": "c0bcf6951ec5370325a802ebf632f72f06ca8b21",
+      "fetched_blob_equals_worktree": true,
+      "top_level_paragraphs": 112,
+      "tables": 3,
+      "native_omml": 1
+    },
+    "review_candidate": {
+      "path": "manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx",
+      "sha256": "07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6",
+      "sha256_match": true,
+      "bytes": 555652,
+      "git_blob": "181c111a5916a73bfaf5c9d41b372da03b44ae36",
+      "fetched_blob_equals_worktree": true,
+      "top_level_paragraphs": 113,
+      "tables": 3,
+      "native_omml": 1
+    }
+  },
+  "structural_preservation": {
+    "unchanged_tables": 3,
+    "unchanged_omml_objects": 1,
+    "unchanged_figures": 3,
+    "unchanged_reference_paragraphs": 14,
+    "changed_docx_members": [
+      "docProps/core.xml",
+      "word/_rels/document.xml.rels",
+      "word/document.xml",
+      "word/media/image2.png"
+    ]
+  },
+  "frozen_evidence": {
+    "payloads_checked": 13,
+    "payloads_passed": 13,
+    "manifest_sha256": "3fb4a62502be28a12f3b08d58799b02185f562d29a8769577cd99d76b37389e3",
+    "v2_moments_sha256": "a6cd9e96d7bb105948735043959f2360f3213944d5f8ead64f422dc8cf618619",
+    "baseline_paths_retained": 172,
+    "protected_paths_unchanged": 87
+  },
+  "checks": {
+    "checkout_validate": "PASS",
+    "recovery_bundle_build": "PASS",
+    "recovery_bundle_check": "PASS",
+    "extracted_git_free_validate": "PASS",
+    "extracted_bundle_check": "PASS",
+    "all_command_exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scientific_suite": "NOT_RUN",
+    "fresh_render_qa": "NOT_RUN",
+    "live_ci": "NOT_CHECKED_BY_THIS_REVIEWER",
+    "live_issue_state": "NOT_CHECKED_BY_THIS_REVIEWER"
+  },
+  "bundle": {
+    "sha256": "836bf3fd292794f7a5e3b9809f3bdf0a7c21ae6d9ff6433f54cbd76558b08649",
+    "bytes": 1168606,
+    "archive_entries": 181,
+    "payload_entries": 180,
+    "recorded_revision": "8d1d75db1260636d211ed8fe59c68cac8fd8cbe8",
+    "recorded_dirty": false,
+    "original_included": true,
+    "original_sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
+    "candidate_included": false,
+    "replacement_png_included": false,
+    "replacement_svg_included": true,
+    "recipe_included": true,
+    "git_metadata_included": false
+  },
+  "privacy": {
+    "scope": "current tracked payload and DOCX XML/relationships; not Git history",
+    "tracked_files_scanned": 189,
+    "docx_text_members_scanned": 34,
+    "real_google_or_library_locators_found": 0,
+    "synthetic_fixture_matches": 1,
+    "synthetic_fixture_path": "tests/test_project_workflow.py",
+    "recognized_credential_markers_found": 0,
+    "limitation": "bounded pattern scan; not proof against every opaque identifier"
+  },
+  "scientific_gates": {
+    "G5": "PROVISIONAL",
+    "G8": "UNVERIFIED",
+    "G11": "ONE_KNOWN_TARGET_CASE",
+    "G12": "UNVERIFIED",
+    "G15": "NO-GO"
+  },
+  "next_action": "W4-REVIEW: exact candidate author/adviser review, genuine declarations and applicable KTI requirements; final presentation deferred",
+  "remaining_blockers": [
+    "MANUSCRIPT-ACCEPTANCE",
+    "AUTHOR-DECLARATIONS",
+    "PRESENTATION-REQUIREMENTS"
+  ],
+  "publication_record_at_tested_commit": "NOT_YET_PUBLISHED / LOCAL_PASS_REMOTE_CI_PENDING; historical initial-candidate state, requiring evidence-bound follow-up",
+  "candidate_main_url_limitation": {
+    "observed": true,
+    "resolution_in_preparation_reported_by_integrator": "pin candidate links to tested published commit",
+    "followup_changes_verified": false
+  },
+  "private_source_access": "prior inspected/partial status recovered from repository records; no fresh private-source access attempted",
+  "repository_mutations": false,
+  "final_worktree_clean": true,
+  "report_sha256": "e159070519c24f1420c7be0c28df0cde82c7e5c19f500d1015fc345496300ea7"
+}

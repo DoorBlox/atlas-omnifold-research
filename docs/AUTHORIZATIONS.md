@@ -20,7 +20,7 @@ These records preserve the owner's actual instructions. They are evidence of int
 - **Supersession:** this is the explicit separate grant required by the earlier default “no public manuscript upload” instruction. Do not ask for that same permission again merely because the chat changes.
 - **Excluded:** private chat ZIP/MHTML, unrelated draft archives, school source documents, tracker contents, other students' information, credentials, or unverified substitute manuscripts.
 - **Status:** active
-- **Execution:** the owner supplied the exact selected DOCX on 2 December 2026; its historical hash matches and the byte-exact original is registered at `manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx`. Local custody is verified. Actual publication, remote-byte verification and issue closure must be read from the [review verification record](reviews/2026-12-02-manuscript/verification.json) and live [issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8), not inferred from this authorization.
+- **Execution:** the owner supplied the exact selected DOCX on 2 December 2026; its historical hash matches and the byte-exact original is registered at `manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx`. Publication and remote-byte verification were executed at `8d1d75db1260636d211ed8fe59c68cac8fd8cbe8` in PR 13; issue 8 is closed. The [review verification record](reviews/2026-12-02-manuscript/verification.json) records the observed evidence separately from this authorization.
 
 ## AUTH-2026-12-02-KTI-REVIEW
 

@@ -11,7 +11,7 @@ The actual selected author manuscript has been recovered and reviewed. Its SHA-2
 | `ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx` | `e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62` | 550867 | Immutable selected author original |
 | `ATLAS_Four_Cell_Reviewed_2026-12-02.docx` | `07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6` | 555652 | Dated focused review candidate, awaiting author/adviser acceptance |
 
-The [original](../../../manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx) is retained byte for byte. The [review candidate](https://github.com/DoorBlox/atlas-omnifold-research/blob/main/manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx) is separately named. Publication custody and execution evidence are recorded in [verification.json](verification.json); a candidate is not an accepted submission.
+The [original](../../../manuscripts/current/ATLAS_Four_Cell_Science_Checked_Formatted_Equations.docx) is retained byte for byte. The [review candidate](https://github.com/DoorBlox/atlas-omnifold-research/blob/8d1d75db1260636d211ed8fe59c68cac8fd8cbe8/manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx) is separately named. Publication custody and execution evidence are recorded in [verification.json](verification.json); a candidate is not an accepted submission.
 
 ## Review evidence
 
@@ -57,3 +57,9 @@ The recipe refuses the wrong parent hash, an existing output, or overwriting the
 The existing recovery bundle includes the verified original, review text/JSON, replacement SVG, recipe and frozen data. Its current allowlist excludes the reviewed DOCX and PNG. Obtain the candidate individually from the repository, or rebuild and recheck it. Do not describe the bundle as containing every binary derivative.
 
 Next work is the author's review of this dated candidate, completion of genuine authorship/declaration inputs, and reconciliation of the actual presentation brief. The final deck remains deferred under issue #10. Private school sources, chat archives and unrelated files are not part of the manuscript publication grant.
+
+## Published candidate checkpoint
+
+Both manuscript files were fetched and byte-verified at `8d1d75db1260636d211ed8fe59c68cac8fd8cbe8` (tree `7d32a8bd8516431cd1dbbac7f221211969e60591`) in [PR 13](https://github.com/DoorBlox/atlas-omnifold-research/pull/13). Both workflows passed at that exact head. Issue 8 is closed; issues 9 and 10 retain their stated remaining scope. The follow-up documentation checkpoint records this completed evidence without changing either manuscript. Read the live PR/main revision for final merge state.
+
+The [independent published-checkout recovery report](PUBLISHED_RECOVERY.md) and [machine receipt](published_recovery.json) verify exact remote manuscript identities, frozen evidence, privacy boundaries, and recovery from an extracted copy without Git metadata. They attest C1; this follow-up records subsequent issue/CI observations separately and pins candidate links to C1.

@@ -73,8 +73,8 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
   "open_issues": [
     {
       "url": "https://github.com/DoorBlox/atlas-omnifold-research/issues/8",
-      "role": "Exact selected DOCX recovered; close only after remote original-byte verification",
-      "status": "open"
+      "role": "Exact selected original recovered, published in PR13 and remote bytes verified at 8d1d75db1260636d211ed8fe59c68cac8fd8cbe8",
+      "status": "closed"
     },
     {
       "url": "https://github.com/DoorBlox/atlas-omnifold-research/issues/9",
@@ -149,6 +149,10 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     {
       "label": "Current source and presentation-template readiness",
       "path": "docs/reviews/2026-12-02-manuscript/SOURCE_READINESS.md"
+    },
+    {
+      "label": "Independent published manuscript recovery",
+      "path": "docs/reviews/2026-12-02-manuscript/PUBLISHED_RECOVERY.md"
     }
   ],
   "ownership": [],
@@ -164,13 +168,23 @@ This is the **single authoritative current checkpoint**. Edit the structured rec
     "source_id": "manuscript-review-candidate",
     "repository_path": "manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-12-02.docx",
     "sha256": "07ed04929173747a10b86015fa1a303238a76cecf29cfe0c54d43cbb643664a6",
-    "status": "prepared_for_review_not_author_accepted",
+    "status": "published_review_candidate_not_author_accepted",
     "parent_sha256": "e4d3e49b19e0c683bff7340769d4c646f2c1b13791551a941308aeb0182f8e62",
     "evidence": "docs/reviews/2026-12-02-manuscript/README.md",
     "verification": "docs/reviews/2026-12-02-manuscript/verification.json",
     "bytes": 555652,
     "qa_status": "render_review_pass_13_pages",
-    "rendered_pages": 13
+    "rendered_pages": 13,
+    "published_revision": "8d1d75db1260636d211ed8fe59c68cac8fd8cbe8"
+  },
+  "review_publication": {
+    "revision": "8d1d75db1260636d211ed8fe59c68cac8fd8cbe8",
+    "tree": "7d32a8bd8516431cd1dbbac7f221211969e60591",
+    "pull_request": "https://github.com/DoorBlox/atlas-omnifold-research/pull/13",
+    "original_and_candidate_remote_hashes_verified": true,
+    "issue_8": "closed",
+    "evidence": "docs/reviews/2026-12-02-manuscript/verification.json",
+    "merge_status": "Read live PR/main; this record attests the reviewed candidate, not a future merge"
   }
 }
 ```
@@ -186,7 +200,7 @@ The revision at `manuscripts/revisions/2026-12-02/ATLAS_Four_Cell_Reviewed_2026-
 
 The study remains a descriptive secondary analysis of the 2024 ATLAS OmniFold release. Selection `pT_trackj1 > 5 GeV`, mass boundary `10.594606399536133 GeV`, multiplicity boundary `11`, cell order LL/LH/HL/HH (mass first). Mass low uses `<` the boundary; multiplicity low uses `≤ 11`. Real unfolded data use the paired/shared-event nominal-generator comparator; pseudodata use independent known-target truth. Numerical authority remains [the frozen release](../results/four-cell-v1/manifest.json), source moments and checked code. The reviewed manuscript explicitly distinguishes the implemented NN covariance `/R` convention from ATLAS's median-weight estimator. No numerical release or scientific gate is changed by that clarification.
 
-[Issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) is ready to close after actual remote-byte verification. [Issue 9](https://github.com/DoorBlox/atlas-omnifold-research/issues/9) continues through candidate acceptance, declarations and applicable requirements. [Issue 10](https://github.com/DoorBlox/atlas-omnifold-research/issues/10) is explicitly deferred: the owner said not to make the presentation first. Private school files and source extracts remain outside the public repository.
+[Issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) is closed after both original and candidate were read back from published revision `8d1d75db1260636d211ed8fe59c68cac8fd8cbe8` and their bytes/hashes verified. [Issue 9](https://github.com/DoorBlox/atlas-omnifold-research/issues/9) continues through candidate acceptance, declarations and applicable requirements. [Issue 10](https://github.com/DoorBlox/atlas-omnifold-research/issues/10) is explicitly deferred: the owner said not to make the presentation first. Private school files and source extracts remain outside the public repository.
 
 After the owner requested another access attempt, all three supplied folders became accessible, and the exact presentation template was fully inspected. Earlier 404/sign-in/empty-listing observations are historical access states, not current blockers. The template contains 14 pages in a 16:9 format with a research-presentation structure and design/citation guidance; it does not establish a mandatory 14-slide final deck or supply the missing timing, rubric, deadline or submission instructions. See the [public-safe source readiness record](reviews/2026-12-02-manuscript/SOURCE_READINESS.md) and [presentation readiness](PRESENTATION_READINESS.md). No template bytes, private file identifiers or school-source extracts are published here.
 

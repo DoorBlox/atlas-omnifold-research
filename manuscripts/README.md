@@ -10,7 +10,7 @@ The owner authorized the selected manuscript in this public repository on **2 De
 - Inventory: 112 top-level paragraphs, three numerical tables, four embedded PNG figures, 14 references and one native OMML equation; other equations remain editable formatted Word text. Original rendering has 12 pages.
 - The original remains the author-selected baseline. It is not silently replaced by an assistant revision, v0.6 or the older school Google Doc.
 
-Local source recovery and identity verification are complete. Consult the [actual-file verification record](../docs/reviews/2026-12-02-manuscript/verification.json) and live [issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) for remote-byte verification and closure; do not infer remote publication merely from this custody record.
+Source recovery and remote identity verification are complete. Both files were fetched from published revision `8d1d75db1260636d211ed8fe59c68cac8fd8cbe8` in [PR 13](https://github.com/DoorBlox/atlas-omnifold-research/pull/13) and match the hashes and sizes below. [Issue 8](https://github.com/DoorBlox/atlas-omnifold-research/issues/8) is closed. The [verification record](../docs/reviews/2026-12-02-manuscript/verification.json) records exact evidence; author/adviser acceptance remains separate.
 
 ## Separate reviewed candidate
 

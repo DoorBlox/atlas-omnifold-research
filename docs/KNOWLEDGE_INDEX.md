@@ -34,3 +34,5 @@ Read the [actual-file checkpoint](reviews/2026-12-02-manuscript/README.md), [sci
 The recovery bundle carries the original and public revision recipe/reports, while the separately named candidate DOCX must be retrieved from GitHub. Do not repeat the completed migration or re-request the already supplied selected manuscript unless its registered source is actually unavailable.
 
 The exact presentation template and all three newly supplied folders became accessible on the later authorized retry. Use the [source-readiness record](reviews/2026-12-02-manuscript/SOURCE_READINESS.md) and [presentation readiness](PRESENTATION_READINESS.md) for observed requirements; earlier access failures are historical, and final deck production remains deferred.
+
+- [Independent published-manuscript recovery](reviews/2026-12-02-manuscript/PUBLISHED_RECOVERY.md): exact C1 checkout and Git-free recovery, identities, boundaries and limits.
