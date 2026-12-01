@@ -5,9 +5,11 @@ not illustrative values in an external Deep Research report.
 """
 from __future__ import annotations
 
+import copy
 import csv
 import hashlib
 import json
+import math
 import shutil
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -21,6 +23,81 @@ from src.phase7_kti_bundle import generate
 ROOT = Path(__file__).resolve().parents[1]
 V1 = ROOT / "data/derived/phase7-v1"
 V2 = ROOT / "data/derived/phase7-v2"
+RESULTS_ROUNDOFF_PATH = ("source_accounting", "pseudo", "notebook_1d_trace_share")
+
+
+def assert_release_results_match(expected, actual, path=()):
+    """Keep JSON structure/types exact; allow one ULP at one observed scalar.
+
+    The frozen pseudo notebook trace share differs by one binary64 ULP on
+    supported NumPy/Python runtimes. No other JSON value receives a tolerance.
+    Frozen release bytes and both manifests' hashes are checked separately.
+    """
+    assert type(expected) is type(actual), (path, type(expected), type(actual))
+    if isinstance(expected, dict):
+        assert expected.keys() == actual.keys(), (path, expected.keys(), actual.keys())
+        for key in expected:
+            assert_release_results_match(expected[key], actual[key], path + (key,))
+    elif isinstance(expected, list):
+        assert len(expected) == len(actual), (path, len(expected), len(actual))
+        for index, (a, b) in enumerate(zip(expected, actual)):
+            assert_release_results_match(a, b, path + (index,))
+    elif path == RESULTS_ROUNDOFF_PATH:
+        assert isinstance(expected, float), (path, type(expected))
+        assert math.isfinite(expected) and math.isfinite(actual), (path, expected, actual)
+        assert abs(expected - actual) <= math.ulp(expected), (path, expected, actual)
+    else:
+        assert expected == actual, (path, expected, actual)
+
+
+@pytest.mark.parametrize("direction", [-math.inf, None, math.inf])
+def test_release_results_accept_only_adjacent_trace_share_roundoff(direction):
+    frozen = json.loads((ROOT / "results/four-cell-v1/results.json").read_text())
+    rebuilt = copy.deepcopy(frozen)
+    if direction is not None:
+        value = rebuilt["source_accounting"]["pseudo"]["notebook_1d_trace_share"]
+        rebuilt["source_accounting"]["pseudo"]["notebook_1d_trace_share"] = math.nextafter(
+            value, direction)
+    assert_release_results_match(frozen, rebuilt)
+
+
+@pytest.mark.parametrize("mutation", [
+    "trace_plus_two_ulps", "trace_minus_two_ulps", "real_trace_one_ulp",
+    "measurement_one_ulp", "missing_key", "extra_key", "reordered_list",
+    "integer_to_float", "boolean_to_integer", "trace_nan", "trace_infinity",
+])
+def test_release_results_reject_other_drift_and_schema_changes(mutation):
+    frozen = json.loads((ROOT / "results/four-cell-v1/results.json").read_text())
+    rebuilt = copy.deepcopy(frozen)
+    pseudo = rebuilt["source_accounting"]["pseudo"]
+    if mutation in {"trace_plus_two_ulps", "trace_minus_two_ulps"}:
+        direction = math.inf if mutation == "trace_plus_two_ulps" else -math.inf
+        value = pseudo["notebook_1d_trace_share"]
+        pseudo["notebook_1d_trace_share"] = math.nextafter(
+            math.nextafter(value, direction), direction)
+    elif mutation == "real_trace_one_ulp":
+        real = rebuilt["source_accounting"]["real"]
+        real["notebook_1d_trace_share"] = math.nextafter(
+            real["notebook_1d_trace_share"], math.inf)
+    elif mutation == "measurement_one_ulp":
+        values = rebuilt["samples"]["real"]["measurement"]
+        values[0] = math.nextafter(values[0], math.inf)
+    elif mutation == "missing_key":
+        del rebuilt["G15"]
+    elif mutation == "extra_key":
+        pseudo["unexpected"] = 0
+    elif mutation == "reordered_list":
+        rebuilt["scenario_order"].reverse()
+    elif mutation == "integer_to_float":
+        rebuilt["bin_spec"]["tracks_star"] = 11.0
+    elif mutation == "boolean_to_integer":
+        pseudo["official_2d_model_verified"] = 0
+    elif mutation == "trace_nan":
+        pseudo["notebook_1d_trace_share"] = math.nan
+    elif mutation == "trace_infinity":
+        pseudo["notebook_1d_trace_share"] = math.inf
+    with pytest.raises(AssertionError):
+        assert_release_results_match(frozen, rebuilt)
 
 
 def read_rows(path: Path) -> list[dict[str, str]]:
@@ -193,9 +270,10 @@ def test_repository_four_cell_release_matches_generated_manifest(bundle):
     The original release preserves immutable scientific CSVs and their hashes.
     Three derived floating-point CSVs vary in the least significant serialized decimals across environments
     or summation orders. Require identical cells, labels, shape, and numerical
-    values at much tighter precision than any manuscript rounding.
+    values at much tighter precision than any manuscript rounding. One named
+    results.json trace-share scalar may vary by at most one ULP; all other JSON
+    keys, types, ordering of lists, and values must remain exactly identical.
     """
-    import math
     out, _ = bundle
     stored = ROOT / "results" / "four-cell-v1"
     manifest = json.loads((stored / "manifest.json").read_text(encoding="utf-8"))
@@ -215,6 +293,9 @@ def test_repository_four_cell_release_matches_generated_manifest(bundle):
         assert hashlib.sha256(frozen).hexdigest() == expected_digest
         assert hashlib.sha256(generated).hexdigest() == rebuilt["files"][relative]
         if generated == frozen:
+            continue
+        if relative == "results.json":
+            assert_release_results_match(json.loads(frozen), json.loads(generated))
             continue
         assert relative in numerically_stable_csv, (
             f"Unexpected drift in exact release file {relative}"
